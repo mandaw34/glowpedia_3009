@@ -1,0 +1,725 @@
+{
+  "ingredients": [
+    {
+      "avoid_with": [
+        "Vitamin C murni (asam askorbat) dosis tinggi dalam satu langkah"
+      ],
+      "benefits": [
+        "Menyamarkan noda hitam",
+        "Mengurangi tampilan pori",
+        "Menenangkan kemerahan"
+      ],
+      "caution": "Mulai dari konsentrasi rendah bila kulit sensitif.",
+      "concentration": "2-5%",
+      "function": "Mencerahkan, mengontrol minyak, dan memperkuat skin barrier.",
+      "id": "ing-niacinamide",
+      "inci_name": "Niacinamide (Vitamin B3)",
+      "name": "Niacinamide",
+      "suitable_for": [
+        "Kulit berminyak",
+        "Kulit berjerawat",
+        "Kulit sensitif"
+      ],
+      "usage_note": "Umumnya aman dipakai pagi dan malam."
+    },
+    {
+      "avoid_with": [
+        "AHA / BHA kuat",
+        "Vitamin C dalam rutinitas yang sama"
+      ],
+      "benefits": [
+        "Anti-aging",
+        "Menghaluskan tekstur",
+        "Membantu jerawat"
+      ],
+      "caution": "Tidak untuk ibu hamil / menyusui. Bisa menyebabkan iritasi dan purging di awal.",
+      "concentration": "0,1-1%",
+      "function": "Mempercepat regenerasi kulit, mengurangi garis halus dan jerawat.",
+      "id": "ing-retinol",
+      "inci_name": "Retinol (Vitamin A)",
+      "name": "Retinol",
+      "suitable_for": [
+        "Kulit dewasa",
+        "Kulit berjerawat"
+      ],
+      "usage_note": "Pakai malam hari, mulai 2-3 kali seminggu. Wajib sunscreen di pagi hari."
+    },
+    {
+      "avoid_with": [],
+      "benefits": [
+        "Hidrasi intens",
+        "Kulit tampak plump",
+        "Mengurangi garis halus karena dehidrasi"
+      ],
+      "caution": "Di udara sangat kering, tanpa moisturizer bisa terasa menarik.",
+      "concentration": "0,1-2%",
+      "function": "Menarik dan menahan air agar kulit lembap dan kenyal.",
+      "id": "ing-hyaluronic-acid",
+      "inci_name": "Sodium Hyaluronate",
+      "name": "Hyaluronic Acid",
+      "suitable_for": [
+        "Semua jenis kulit",
+        "Kulit kering"
+      ],
+      "usage_note": "Pakai di kulit sedikit lembap, lalu kunci dengan moisturizer."
+    },
+    {
+      "avoid_with": [
+        "Retinol di rutinitas yang sama",
+        "AHA kuat"
+      ],
+      "benefits": [
+        "Membantu jerawat dan komedo",
+        "Mengontrol minyak",
+        "Menghaluskan tekstur"
+      ],
+      "caution": "Bisa mengeringkan kulit; pakai sunscreen di pagi hari.",
+      "concentration": "0,5-2%",
+      "function": "Membersihkan pori dari dalam dan mengangkat sel kulit mati.",
+      "id": "ing-salicylic-acid",
+      "inci_name": "Salicylic Acid (BHA)",
+      "name": "Salicylic Acid",
+      "suitable_for": [
+        "Kulit berminyak",
+        "Kulit berjerawat"
+      ],
+      "usage_note": "Pakai 2-3 kali seminggu, mulai dari konsentrasi rendah."
+    },
+    {
+      "avoid_with": [
+        "Niacinamide dosis tinggi dalam satu langkah",
+        "Retinol di rutinitas yang sama"
+      ],
+      "benefits": [
+        "Mencerahkan kulit kusam",
+        "Menyamarkan noda",
+        "Melindungi dari radikal bebas"
+      ],
+      "caution": "Bisa mengiritasi kulit sensitif; simpan jauh dari cahaya dan panas.",
+      "concentration": "5-20%",
+      "function": "Antioksidan yang mencerahkan dan membantu produksi kolagen.",
+      "id": "ing-vitamin-c",
+      "inci_name": "Ascorbic Acid",
+      "name": "Vitamin C",
+      "suitable_for": [
+        "Kulit kusam",
+        "Kulit berflek"
+      ],
+      "usage_note": "Paling efektif dipakai pagi hari sebelum sunscreen."
+    },
+    {
+      "avoid_with": [],
+      "benefits": [
+        "Mengurangi kulit kering",
+        "Menenangkan kulit sensitif",
+        "Menjaga kelembapan"
+      ],
+      "caution": "Umumnya sangat aman.",
+      "concentration": "Tidak ada patokan umum",
+      "function": "Memperbaiki dan menjaga skin barrier.",
+      "id": "ing-ceramide",
+      "inci_name": "Ceramide NP / AP / EOP",
+      "name": "Ceramide",
+      "suitable_for": [
+        "Kulit kering",
+        "Kulit sensitif",
+        "Kulit ber-eksim"
+      ],
+      "usage_note": "Cocok dipakai pagi dan malam, terutama setelah bahan aktif kuat."
+    },
+    {
+      "avoid_with": [],
+      "benefits": [
+        "Mengurangi kemerahan",
+        "Menenangkan jerawat meradang",
+        "Membantu skin barrier"
+      ],
+      "caution": "Umumnya sangat aman.",
+      "concentration": "Tidak ada patokan umum",
+      "function": "Menenangkan kulit dan membantu penyembuhan.",
+      "id": "ing-centella",
+      "inci_name": "Centella Asiatica Extract (Cica)",
+      "name": "Centella Asiatica",
+      "suitable_for": [
+        "Kulit sensitif",
+        "Kulit berjerawat"
+      ],
+      "usage_note": "Cocok dipakai pagi dan malam."
+    },
+    {
+      "avoid_with": [],
+      "benefits": [
+        "Hidrasi",
+        "Menenangkan iritasi",
+        "Membantu penyembuhan kulit"
+      ],
+      "caution": "Umumnya sangat aman.",
+      "concentration": "1-5%",
+      "function": "Melembapkan dan menenangkan kulit.",
+      "id": "ing-panthenol",
+      "inci_name": "Panthenol",
+      "name": "Panthenol (Pro-Vitamin B5)",
+      "suitable_for": [
+        "Semua jenis kulit",
+        "Kulit sensitif"
+      ],
+      "usage_note": "Cocok dipakai pagi dan malam."
+    },
+    {
+      "avoid_with": [
+        "AHA / BHA kuat di rutinitas yang sama"
+      ],
+      "benefits": [
+        "Membantu rosacea dan jerawat",
+        "Mencerahkan noda",
+        "Menghaluskan tekstur"
+      ],
+      "caution": "Awal pemakaian bisa terasa gatal ringan.",
+      "concentration": "10-20%",
+      "function": "Mengurangi kemerahan, jerawat, dan noda hitam.",
+      "id": "ing-azelaic-acid",
+      "inci_name": "Azelaic Acid",
+      "name": "Azelaic Acid",
+      "suitable_for": [
+        "Kulit sensitif",
+        "Kulit berjerawat",
+        "Kulit rosacea"
+      ],
+      "usage_note": "Pakai pagi atau malam sesuai toleransi kulit."
+    },
+    {
+      "avoid_with": [
+        "Retinol",
+        "Salicylic Acid di rutinitas yang sama"
+      ],
+      "benefits": [
+        "Mencerahkan kulit kusam",
+        "Menghaluskan tekstur",
+        "Membantu noda"
+      ],
+      "caution": "Tidak untuk kulit sangat sensitif atau sedang iritasi.",
+      "concentration": "5-10%",
+      "function": "Eksfoliasi permukaan kulit agar lebih cerah dan halus.",
+      "id": "ing-glycolic-acid",
+      "inci_name": "Glycolic Acid (AHA)",
+      "name": "Glycolic Acid",
+      "suitable_for": [
+        "Kulit normal",
+        "Kulit kusam"
+      ],
+      "usage_note": "Pakai malam hari 2-3 kali seminggu. Wajib sunscreen."
+    },
+    {
+      "avoid_with": [
+        "Vitamin C murni dalam satu langkah"
+      ],
+      "benefits": [
+        "Anti-aging",
+        "Mengencangkan",
+        "Menghaluskan garis halus"
+      ],
+      "caution": "Umumnya aman; hasil terlihat bertahap.",
+      "concentration": "Tidak ada patokan umum",
+      "function": "Mendukung produksi kolagen dan elastisitas kulit.",
+      "id": "ing-peptide",
+      "inci_name": "Palmitoyl Tripeptide / Copper Peptide",
+      "name": "Peptide",
+      "suitable_for": [
+        "Kulit dewasa",
+        "Semua jenis kulit"
+      ],
+      "usage_note": "Pakai pagi dan/atau malam."
+    },
+    {
+      "avoid_with": [],
+      "benefits": [
+        "Hidrasi ringan",
+        "Menjaga skin barrier",
+        "Tidak berminyak"
+      ],
+      "caution": "Umumnya sangat aman.",
+      "concentration": "Tidak ada patokan umum",
+      "function": "Melembapkan ringan tanpa menyumbat pori.",
+      "id": "ing-squalane",
+      "inci_name": "Squalane",
+      "name": "Squalane",
+      "suitable_for": [
+        "Semua jenis kulit",
+        "Kulit berminyak"
+      ],
+      "usage_note": "Pakai sebagai step terakhir sebelum sunscreen / setelah moisturizer."
+    }
+  ],
+  "makeup_guide": [
+    {
+      "category": "Wajah",
+      "coverage": "Sheer / Medium / Full",
+      "finish": "Matte / Dewy / Satin",
+      "function": "Meratakan warna kulit dan menjadi dasar makeup.",
+      "how_to": "Aplikasikan tipis dari tengah wajah ke arah luar dengan sponge lembap atau brush.",
+      "id": "mk-foundation",
+      "name": "Foundation",
+      "shade_tip": "Coba di rahang, bukan di punggung tangan. Shade yang tepat menyatu tanpa garis batas."
+    },
+    {
+      "category": "Wajah",
+      "coverage": "Medium / Full",
+      "finish": "Matte / Natural",
+      "function": "Menutupi noda, bekas jerawat, dan lingkaran hitam di bawah mata.",
+      "how_to": "Totol sedikit, diamkan 30 detik, lalu tap-tap hingga menyatu.",
+      "id": "mk-concealer",
+      "name": "Concealer",
+      "shade_tip": "Untuk bawah mata pilih 1 tingkat lebih terang dari foundation; untuk noda pilih sama dengan warna kulit."
+    },
+    {
+      "category": "Wajah",
+      "coverage": "Sheer",
+      "finish": "Matte / Translucent",
+      "function": "Mengunci foundation dan mengurangi kilap.",
+      "how_to": "Sapukan tipis dengan brush besar, fokus di area T-zone.",
+      "id": "mk-powder",
+      "name": "Bedak (Powder)",
+      "shade_tip": "Translucent aman untuk semua warna kulit; bedak berwarna harus senada dengan foundation."
+    },
+    {
+      "category": "Wajah",
+      "coverage": "Sheer / Medium",
+      "finish": "Matte / Shimmer",
+      "function": "Memberi warna segar dan dimensi pada pipi.",
+      "how_to": "Aplikasikan di tulang pipi ke arah pelipis, lalu baurkan.",
+      "id": "mk-blush",
+      "name": "Blush",
+      "shade_tip": "Kulit cerah: pink muda. Kulit medium: peach / coral. Kulit gelap: berry / terracotta."
+    },
+    {
+      "category": "Wajah",
+      "coverage": "Sheer / Medium",
+      "finish": "Matte / Shimmer",
+      "function": "Memberi efek hangat seperti habis berjemur dan membentuk wajah.",
+      "how_to": "Sapukan di dahi, tulang pipi, dan rahang membentuk angka 3.",
+      "id": "mk-bronzer",
+      "name": "Bronzer",
+      "shade_tip": "Pilih 1-2 tingkat lebih gelap dari kulit, dengan undertone hangat."
+    },
+    {
+      "category": "Mata",
+      "coverage": "Sheer / Medium",
+      "finish": "Matte / Shimmer / Glitter",
+      "function": "Memberi warna dan dimensi pada kelopak mata.",
+      "how_to": "Mulai dari warna transisi matte, lalu tambah warna gelap di sudut luar.",
+      "id": "mk-eyeshadow",
+      "name": "Eyeshadow",
+      "shade_tip": "Warna netral cokelat aman untuk pemula; shimmer di tengah kelopak memberi kesan mata lebih hidup."
+    },
+    {
+      "category": "Mata",
+      "coverage": "Full",
+      "finish": "Matte",
+      "function": "Menegaskan garis mata dan membuat mata terlihat lebih besar.",
+      "how_to": "Tarik garis tipis sedekat mungkin dengan bulu mata, dari dalam ke luar.",
+      "id": "mk-eyeliner",
+      "name": "Eyeliner",
+      "shade_tip": "Hitam paling tegas; cokelat lebih lembut untuk pemakaian sehari-hari."
+    },
+    {
+      "category": "Mata",
+      "coverage": "Medium / Full",
+      "finish": "Natural / Dramatic",
+      "function": "Memanjangkan, menebalkan, dan melentikkan bulu mata.",
+      "how_to": "Sikat dari akar ke ujung dengan gerakan zig-zag, 1-2 lapis.",
+      "id": "mk-mascara",
+      "name": "Mascara",
+      "shade_tip": "Hitam cocok untuk hampir semua orang; cokelat cocok untuk tampilan natural."
+    },
+    {
+      "category": "Bibir",
+      "coverage": "Medium / Full",
+      "finish": "Matte / Satin / Glossy",
+      "function": "Memberi warna dan karakter pada bibir.",
+      "how_to": "Mulai dari tengah bibir atas, lalu ratakan ke sudut bibir.",
+      "id": "mk-lipstick",
+      "name": "Lipstick",
+      "shade_tip": "Undertone dingin: pink / berry / merah biru. Undertone hangat: coral / oranye / merah bata."
+    },
+    {
+      "category": "Bibir",
+      "coverage": "Sheer / Medium",
+      "finish": "Natural / Glossy",
+      "function": "Memberi warna bibir yang ringan dan tahan lama seperti stain.",
+      "how_to": "Oles tipis di tengah bibir lalu ratakan dengan jari.",
+      "id": "mk-lip-tint",
+      "name": "Lip Tint",
+      "shade_tip": "Cocok untuk tampilan natural; lapisi lip balm agar bibir tidak kering."
+    }
+  ],
+  "skincare_guide": [
+    {
+      "function": "Membersihkan kotoran, minyak, dan sisa makeup.",
+      "how_to": "Usapkan lembut 30-60 detik, lalu bilas dengan air.",
+      "id": "sk-cleanser",
+      "name": "Cleanser",
+      "skin_type": "Semua jenis kulit",
+      "step_am": 1,
+      "step_pm": 1
+    },
+    {
+      "function": "Menyeimbangkan kulit setelah cuci muka dan menyiapkan kulit untuk step berikutnya.",
+      "how_to": "Tuang ke telapak tangan, tepuk lembut ke wajah.",
+      "id": "sk-toner",
+      "name": "Toner",
+      "skin_type": "Semua jenis kulit",
+      "step_am": 2,
+      "step_pm": 2
+    },
+    {
+      "function": "Memberi hidrasi awal dan membantu penyerapan serum.",
+      "how_to": "Tepuk lembut ke wajah hingga meresap.",
+      "id": "sk-essence",
+      "name": "Essence",
+      "skin_type": "Kulit kering / dehidrasi",
+      "step_am": 3,
+      "step_pm": 3
+    },
+    {
+      "function": "Memberi bahan aktif terkonsentrasi sesuai masalah kulit.",
+      "how_to": "Pakai 2-3 tetes, tekan lembut ke wajah.",
+      "id": "sk-serum",
+      "name": "Serum",
+      "skin_type": "Sesuai masalah kulit",
+      "step_am": 4,
+      "step_pm": 4
+    },
+    {
+      "function": "Melembapkan area mata yang tipis dan sensitif.",
+      "how_to": "Totol sedikit dengan jari manis, tap lembut.",
+      "id": "sk-eye-cream",
+      "name": "Eye Cream",
+      "skin_type": "Semua jenis kulit",
+      "step_am": 5,
+      "step_pm": 5
+    },
+    {
+      "function": "Mengunci hidrasi dan menjaga skin barrier.",
+      "how_to": "Ratakan ke seluruh wajah dan leher.",
+      "id": "sk-moisturizer",
+      "name": "Moisturizer",
+      "skin_type": "Semua jenis kulit",
+      "step_am": 6,
+      "step_pm": 6
+    },
+    {
+      "function": "Melindungi kulit dari sinar UV.",
+      "how_to": "Pakai 2 ruas jari, terakhir di pagi hari. Reapply tiap 2-3 jam saat di luar.",
+      "id": "sk-sunscreen",
+      "name": "Sunscreen",
+      "skin_type": "Semua jenis kulit",
+      "step_am": 7,
+      "step_pm": null
+    },
+    {
+      "function": "Mengangkat sel kulit mati agar kulit lebih halus dan cerah.",
+      "how_to": "Pakai 2-3 kali seminggu di malam hari, setelah toner.",
+      "id": "sk-exfoliator",
+      "name": "Exfoliator (AHA / BHA)",
+      "skin_type": "Kulit kusam / bertekstur",
+      "step_am": null,
+      "step_pm": 0
+    },
+    {
+      "function": "Perawatan tambahan untuk hidrasi atau masalah kulit tertentu.",
+      "how_to": "Pakai 1-2 kali seminggu sesuai jenis masker.",
+      "id": "sk-face-mask",
+      "name": "Face Mask",
+      "skin_type": "Sesuai kebutuhan",
+      "step_am": null,
+      "step_pm": 0
+    },
+    {
+      "function": "Melembapkan dan melindungi bibir dari kering.",
+      "how_to": "Oles tipis kapan saja bibir terasa kering.",
+      "id": "sk-lip-balm",
+      "name": "Lip Balm",
+      "skin_type": "Semua jenis kulit",
+      "step_am": 8,
+      "step_pm": 7
+    }
+  ],
+  "source_note": "Konten kurasi Glowpedia (Bahasa Indonesia) untuk Makeup Guide, Skincare Guide, Ingredient Library, Skin Profiles, dan Concerns. Product Reference memakai Makeup API, bukan file ini. Rekomendasi bersifat edukasi, bukan diagnosis medis.",
+  "updated": "2026-12-02",
+  "version": 3,
+  "skin_profiles": [
+    {
+      "id": "skin-oily",
+      "name": "Berminyak",
+      "description": "Kulit cepat mengilap, terutama di T-zone, dan pori tampak lebih besar.",
+      "characteristics": [
+        "Cepat mengilap setelah cuci muka",
+        "Pori tampak besar",
+        "Rentan komedo dan jerawat"
+      ],
+      "recommended_ingredients": [
+        "ing-niacinamide",
+        "ing-salicylic-acid",
+        "ing-azelaic-acid",
+        "ing-squalane"
+      ],
+      "avoid_ingredients": [
+        "ing-glycolic-acid"
+      ],
+      "skincare_focus": [
+        "Cleanser lembut 2x sehari",
+        "Exfoliator BHA 2-3x seminggu",
+        "Moisturizer gel ringan",
+        "Sunscreen matte"
+      ],
+      "makeup_tips": "Pilih finish matte, foundation oil-free, dan kunci dengan bedak. Hindari produk terlalu dewy.",
+      "recommended_product_types": [
+        "foundation",
+        "powder",
+        "blush",
+        "lipstick"
+      ],
+      "recommended_brands": [
+        "clinique",
+        "nyx",
+        "maybelline"
+      ],
+      "brand_note": "Brand di atas diambil dari Makeup API berdasarkan ketersediaan produknya, bukan klaim medis."
+    },
+    {
+      "id": "skin-dry",
+      "name": "Kering",
+      "description": "Kulit terasa kencang, mudah mengelupas, dan tampak kusam.",
+      "characteristics": [
+        "Terasa kencang setelah cuci muka",
+        "Mudah mengelupas",
+        "Garis halus lebih terlihat"
+      ],
+      "recommended_ingredients": [
+        "ing-hyaluronic-acid",
+        "ing-ceramide",
+        "ing-panthenol",
+        "ing-squalane",
+        "ing-peptide"
+      ],
+      "avoid_ingredients": [
+        "ing-salicylic-acid",
+        "ing-glycolic-acid"
+      ],
+      "skincare_focus": [
+        "Cleanser hydrating",
+        "Essence dan serum hydrating",
+        "Moisturizer kaya",
+        "Sunscreen hydrating"
+      ],
+      "makeup_tips": "Pilih finish dewy/satin, foundation hydrating, dan cream blush. Hindari bedak berlebihan.",
+      "recommended_product_types": [
+        "foundation",
+        "blush",
+        "lipstick",
+        "eyeshadow"
+      ],
+      "recommended_brands": [
+        "clinique",
+        "l'oreal",
+        "revlon"
+      ],
+      "brand_note": "Brand di atas diambil dari Makeup API berdasarkan ketersediaan produknya, bukan klaim medis."
+    },
+    {
+      "id": "skin-combination",
+      "name": "Kombinasi",
+      "description": "T-zone berminyak, pipi normal atau kering.",
+      "characteristics": [
+        "T-zone mengilap",
+        "Pipi normal atau kering",
+        "Pori besar di hidung"
+      ],
+      "recommended_ingredients": [
+        "ing-niacinamide",
+        "ing-hyaluronic-acid",
+        "ing-ceramide"
+      ],
+      "avoid_ingredients": [],
+      "skincare_focus": [
+        "Cleanser seimbang",
+        "Serum sesuai area",
+        "Moisturizer ringan di T-zone, lebih kaya di pipi"
+      ],
+      "makeup_tips": "Matte di T-zone, dewy di pipi. Bedak hanya di area yang mengilap.",
+      "recommended_product_types": [
+        "foundation",
+        "powder",
+        "blush",
+        "lipstick"
+      ],
+      "recommended_brands": [
+        "nyx",
+        "maybelline",
+        "covergirl"
+      ],
+      "brand_note": "Brand di atas diambil dari Makeup API berdasarkan ketersediaan produknya, bukan klaim medis."
+    },
+    {
+      "id": "skin-sensitive",
+      "name": "Sensitif",
+      "description": "Kulit mudah merah, perih, atau bereaksi terhadap produk baru.",
+      "characteristics": [
+        "Mudah kemerahan",
+        "Terasa perih saat pakai produk baru",
+        "Rentan iritasi"
+      ],
+      "recommended_ingredients": [
+        "ing-centella",
+        "ing-panthenol",
+        "ing-ceramide",
+        "ing-azelaic-acid"
+      ],
+      "avoid_ingredients": [
+        "ing-retinol",
+        "ing-glycolic-acid",
+        "ing-salicylic-acid"
+      ],
+      "skincare_focus": [
+        "Cleanser sangat lembut",
+        "Produk fragrance-free",
+        "Patch test sebelum pakai produk baru",
+        "Sunscreen mineral"
+      ],
+      "makeup_tips": "Pilih produk hypoallergenic dan fragrance-free. Hindari makeup dengan alkohol dan pewangi kuat.",
+      "recommended_product_types": [
+        "foundation",
+        "powder",
+        "blush",
+        "lipstick"
+      ],
+      "recommended_brands": [
+        "clinique",
+        "covergirl",
+        "e.l.f."
+      ],
+      "brand_note": "Brand di atas diambil dari Makeup API berdasarkan ketersediaan produknya, bukan klaim medis."
+    },
+    {
+      "id": "skin-normal",
+      "name": "Normal",
+      "description": "Kulit seimbang, jarang bermasalah, dan terasa nyaman.",
+      "characteristics": [
+        "Jarang berjerawat",
+        "Tidak terlalu berminyak atau kering",
+        "Tekstur halus"
+      ],
+      "recommended_ingredients": [
+        "ing-niacinamide",
+        "ing-hyaluronic-acid",
+        "ing-vitamin-c",
+        "ing-peptide"
+      ],
+      "avoid_ingredients": [],
+      "skincare_focus": [
+        "Rutinitas dasar yang konsisten",
+        "Sunscreen setiap pagi",
+        "Hidrasi cukup"
+      ],
+      "makeup_tips": "Hampir semua finish cocok. Pilih sesuai hasil akhir yang diinginkan: matte untuk formal, dewy untuk natural.",
+      "recommended_product_types": [
+        "foundation",
+        "blush",
+        "eyeshadow",
+        "lipstick",
+        "mascara"
+      ],
+      "recommended_brands": [
+        "nyx",
+        "maybelline",
+        "clinique",
+        "revlon"
+      ],
+      "brand_note": "Brand di atas diambil dari Makeup API berdasarkan ketersediaan produknya, bukan klaim medis."
+    }
+  ],
+  "concerns": [
+    {
+      "id": "concern-acne",
+      "name": "Jerawat",
+      "recommended_ingredients": [
+        "ing-salicylic-acid",
+        "ing-niacinamide",
+        "ing-azelaic-acid"
+      ],
+      "avoid_ingredients": [
+        "ing-glycolic-acid"
+      ],
+      "note": "Fokus ke pembersih pori dan anti-inflamasi, jangan eksfoliasi berlebihan."
+    },
+    {
+      "id": "concern-dull",
+      "name": "Kulit kusam",
+      "recommended_ingredients": [
+        "ing-vitamin-c",
+        "ing-niacinamide",
+        "ing-glycolic-acid"
+      ],
+      "avoid_ingredients": [],
+      "note": "Fokus ke pencerah dan eksfoliasi ringan."
+    },
+    {
+      "id": "concern-dryness",
+      "name": "Kering / dehidrasi",
+      "recommended_ingredients": [
+        "ing-hyaluronic-acid",
+        "ing-ceramide",
+        "ing-squalane"
+      ],
+      "avoid_ingredients": [
+        "ing-salicylic-acid"
+      ],
+      "note": "Fokus ke hidrasi berlapis dan kunci dengan moisturizer."
+    },
+    {
+      "id": "concern-aging",
+      "name": "Penuaan / garis halus",
+      "recommended_ingredients": [
+        "ing-retinol",
+        "ing-peptide",
+        "ing-vitamin-c"
+      ],
+      "avoid_ingredients": [],
+      "note": "Retinol hanya malam hari, wajib sunscreen di pagi hari."
+    },
+    {
+      "id": "concern-redness",
+      "name": "Kemerahan / sensitif",
+      "recommended_ingredients": [
+        "ing-centella",
+        "ing-panthenol",
+        "ing-azelaic-acid"
+      ],
+      "avoid_ingredients": [
+        "ing-retinol"
+      ],
+      "note": "Fokus ke penenang kulit, hindari bahan aktif keras."
+    },
+    {
+      "id": "concern-pores",
+      "name": "Pori besar",
+      "recommended_ingredients": [
+        "ing-niacinamide",
+        "ing-salicylic-acid"
+      ],
+      "avoid_ingredients": [],
+      "note": "Niacinamide dan BHA membantu tampilan pori."
+    },
+    {
+      "id": "concern-dark-spots",
+      "name": "Noda hitam / bekas jerawat",
+      "recommended_ingredients": [
+        "ing-niacinamide",
+        "ing-vitamin-c",
+        "ing-azelaic-acid"
+      ],
+      "avoid_ingredients": [],
+      "note": "Fokus ke pencerah dan sunscreen agar noda tidak makin gelap."
+    }
+  ]
+}
