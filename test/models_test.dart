@@ -2,8 +2,6 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:glowpedia_3009/models/content_models.dart';
 import 'package:glowpedia_3009/models/makeup_product.dart';
 
-
-
 void main() {
   group('MakeupProduct.fromJson (Makeup API)', () {
     test('produk Maybelline id 97 ter-parse lengkap', () {
@@ -27,9 +25,7 @@ void main() {
           {'hex_value': '#D65F84', 'colour_name': 'Pink Charge '},
         ],
       };
-
       final product = MakeupProduct.fromJson(json);
-
       expect(product.id, 97);
       expect(product.brand, 'maybelline');
       expect(product.priceRaw, '12.99');
@@ -40,7 +36,8 @@ void main() {
       expect(product.productColors.length, 2);
       expect(product.productColors.first.hexValue, '#AC7773');
       expect(product.productColors.first.colourName, 'Nude Thrill');
-      expect(product.displayPrice, '12.99');
+      expect(product.displayPrice, 'Rp214.335');
+      expect(product.displayPriceIdr, 'Rp214.335');
     });
 
     test('harga angka, rating angka, dan field null ditangani', () {
@@ -61,9 +58,7 @@ void main() {
         'tag_list': <String>['Vegan'],
         'product_colors': null,
       };
-
       final product = MakeupProduct.fromJson(json);
-
       expect(product.price, 5.5);
       expect(product.priceRaw, '5.5');
       expect(product.rating, 4.5);
@@ -71,7 +66,8 @@ void main() {
       expect(product.description, '');
       expect(product.tagList, <String>['Vegan']);
       expect(product.productColors, isEmpty);
-      expect(product.displayPrice, '5.5');
+      expect(product.displayPrice, 'Rp90.750');
+      expect(product.displayPriceIdr, 'Rp90.750');
     });
 
     test('produk tanpa harga menampilkan "-"', () {
@@ -85,11 +81,10 @@ void main() {
         'tag_list': null,
         'product_colors': <Map<String, dynamic>>[],
       };
-
       final product = MakeupProduct.fromJson(json);
-
       expect(product.price, isNull);
       expect(product.displayPrice, '-');
+      expect(product.displayPriceIdr, '-');
     });
   });
 
@@ -109,9 +104,7 @@ void main() {
         'usage_note': 'Umumnya aman dipakai pagi dan malam.',
         'caution': 'Mulai dari konsentrasi rendah bila kulit sensitif.',
       };
-
       final ingredient = Ingredient.fromJson(json);
-
       expect(ingredient.id, 'ing-niacinamide');
       expect(ingredient.name, 'Niacinamide');
       expect(ingredient.inciName, 'Niacinamide (Vitamin B3)');
@@ -140,10 +133,8 @@ void main() {
         'step_am': 7,
         'step_pm': null,
       };
-
       final cleanser = SkincareGuide.fromJson(cleanserJson);
       final sunscreen = SkincareGuide.fromJson(sunscreenJson);
-
       expect(cleanser.stepAm, 1);
       expect(cleanser.stepPm, 1);
       expect(sunscreen.stepAm, 7);
@@ -167,9 +158,7 @@ void main() {
         'recommended_brands': <String>['clinique', 'nyx', 'maybelline'],
         'brand_note': 'Brand diambil dari Makeup API.',
       };
-
       final profile = SkinProfile.fromJson(json);
-
       expect(profile.name, 'Berminyak');
       expect(
           profile.recommendedBrands, <String>['clinique', 'nyx', 'maybelline']);
@@ -229,9 +218,7 @@ void main() {
           }
         ],
       };
-
       final content = GlowpediaContent.fromJson(json);
-
       expect(content.version, 3);
       expect(content.ingredients.length, 1);
       expect(content.makeupGuide.first.name, 'Foundation');

@@ -4,7 +4,6 @@ import 'package:http/http.dart' as http;
 
 import '../models/makeup_product.dart';
 
-// service untuk ambil produk dari makeup api
 class MakeupApiService {
   MakeupApiService({http.Client? client}) : _client = client ?? http.Client();
 
@@ -12,6 +11,20 @@ class MakeupApiService {
 
   static const String baseUrl =
       'https://makeup-api.herokuapp.com/api/v1/products.json';
+
+  static const Set<String> _brandsWithWorkingImages = {
+    'maybelline',
+    'covergirl',
+    'revlon',
+    "l'oreal",
+    'physicians formula',
+    'e.l.f.',
+    'cargo cosmetics',
+    'almay',
+    'milani',
+    'wet n wild',
+    'pacifica',
+  };
 
   Future<List<MakeupProduct>> fetchProducts({
     String? brand,
@@ -37,9 +50,12 @@ class MakeupApiService {
     if (data is! List) {
       throw Exception('Format data produk tidak dikenali');
     }
-    return data
+    final products = data
         .whereType<Map<String, dynamic>>()
         .map(MakeupProduct.fromJson)
+        .toList();
+    return products
+        .where((p) => _brandsWithWorkingImages.contains(p.brand.toLowerCase()))
         .toList();
   }
 }

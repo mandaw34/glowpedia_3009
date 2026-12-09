@@ -64,9 +64,7 @@ class MakeupProduct {
   final int id;
   final String brand;
   final String name;
-
   final String priceRaw;
-
   final double? price;
   final String? priceSign;
   final String? currency;
@@ -74,18 +72,27 @@ class MakeupProduct {
   final String productLink;
   final String websiteLink;
   final String description;
-
-  /// rating API
   final double? rating;
   final String category;
   final String productType;
   final List<String> tagList;
-
-  /// varian shade: 
   final List<ProductColor> productColors;
 
-  /// Harga untuk ditampilkan, mis. "12.99" atau "-" bila tidak ada.
-  String get displayPrice => price == null ? '-' : priceRaw;
+  static const double usdToIdr = 16500;
+
+  String get displayPrice {
+    if (price == null || price == 0) return '-';
+    final rupiah = (price! * usdToIdr).round();
+    final digits = rupiah.toString();
+    final buf = StringBuffer();
+    for (var i = 0; i < digits.length; i++) {
+      if (i > 0 && (digits.length - i) % 3 == 0) buf.write('.');
+      buf.write(digits[i]);
+    }
+    return 'Rp$buf';
+  }
+
+  String get displayPriceIdr => displayPrice;
 
   Map<String, dynamic> toJson() => <String, dynamic>{
         'id': id,

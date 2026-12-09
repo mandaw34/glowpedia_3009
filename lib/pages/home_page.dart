@@ -1,0 +1,154 @@
+import 'package:flutter/material.dart';
+
+import '../services/content_service.dart';
+import '../services/makeup_api_service.dart';
+import 'content_list_page.dart';
+import 'product_list_page.dart';
+
+class HomePage extends StatelessWidget {
+  HomePage({
+    super.key,
+    MakeupApiService? apiService,
+    ContentService? contentService,
+  })  : apiService = apiService ?? MakeupApiService(),
+        contentService = contentService ?? ContentService();
+
+  final MakeupApiService apiService;
+  final ContentService contentService;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: const Text('Glowpedia 3009'),
+      ),
+      body: ListView(
+        padding: const EdgeInsets.all(16),
+        children: <Widget>[
+          Container(
+            padding: const EdgeInsets.all(16),
+            decoration: BoxDecoration(
+              gradient: const LinearGradient(
+                colors: <Color>[
+                  Color(0xFFFFFFFF),
+                  Color(0xFFE8E8E8),
+                  Color(0xFFC0C0C0),
+                ],
+                begin: Alignment.topLeft,
+                end: Alignment.bottomRight,
+              ),
+              borderRadius: BorderRadius.circular(16),
+              border: Border.all(color: const Color(0xFFE0E0E0)),
+            ),
+            child: const Column(
+              children: <Widget>[
+                Text(
+                  'Your Makeup & Skincare Companion',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(
+                    fontSize: 18,
+                    fontWeight: FontWeight.bold,
+                    color: Color(0xFF2B2B2B),
+                  ),
+                ),
+                SizedBox(height: 4),
+                Text(
+                  'Panduan makeup, skincare, ingredients, dan referensi produk.',
+                  textAlign: TextAlign.center,
+                  style: TextStyle(color: Color(0xFF555555)),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(height: 16),
+          _SectionCard(
+            icon: Icons.face,
+            title: 'Makeup Guide',
+            subtitle: 'Jenis makeup, fungsi, finish, dan shade.',
+            onTap: () => _openContent(context, ContentSection.makeupGuide),
+          ),
+          _SectionCard(
+            icon: Icons.spa,
+            title: 'Skincare Guide',
+            subtitle: 'Jenis skincare dan urutan pemakaian.',
+            onTap: () => _openContent(context, ContentSection.skincareGuide),
+          ),
+          _SectionCard(
+            icon: Icons.science,
+            title: 'Ingredient Library',
+            subtitle: 'Niacinamide, Retinol, Hyaluronic Acid, dan lainnya.',
+            onTap: () => _openContent(context, ContentSection.ingredients),
+          ),
+          _SectionCard(
+            icon: Icons.shopping_bag,
+            title: 'Product Reference',
+            subtitle: 'Referensi produk dari berbagai brand.',
+            onTap: () {
+              Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (context) => ProductListPage(apiService: apiService),
+                ),
+              );
+            },
+          ),
+        ],
+      ),
+    );
+  }
+
+  void _openContent(BuildContext context, ContentSection section) {
+    Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (context) => ContentListPage(
+          contentService: contentService,
+          section: section,
+        ),
+      ),
+    );
+  }
+}
+
+class _SectionCard extends StatelessWidget {
+  const _SectionCard({
+    required this.icon,
+    required this.title,
+    required this.subtitle,
+    required this.onTap,
+  });
+
+  final IconData icon;
+  final String title;
+  final String subtitle;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return Card(
+      color: Colors.white,
+      margin: const EdgeInsets.only(bottom: 12),
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(16),
+        side: const BorderSide(color: Color(0xFFE0E0E0)),
+      ),
+      child: ListTile(
+        leading: CircleAvatar(
+          backgroundColor: const Color(0xFFF9C5D5),
+          child: Icon(icon, size: 24, color: const Color(0xFF2B2B2B)),
+        ),
+        title: Text(
+          title,
+          style: const TextStyle(color: Color(0xFF2B2B2B)),
+        ),
+        subtitle: Text(
+          subtitle,
+          style: const TextStyle(color: Color(0xFF555555)),
+        ),
+        trailing: const Icon(
+          Icons.chevron_right,
+          color: Color(0xFF2B2B2B),
+        ),
+        onTap: onTap,
+      ),
+    );
+  }
+}
