@@ -1,4 +1,88 @@
 {
+  "concerns": [
+    {
+      "avoid_ingredients": [
+        "ing-glycolic-acid"
+      ],
+      "id": "concern-acne",
+      "name": "Jerawat",
+      "note": "Fokus ke pembersih pori dan anti-inflamasi, jangan eksfoliasi berlebihan.",
+      "recommended_ingredients": [
+        "ing-salicylic-acid",
+        "ing-niacinamide",
+        "ing-azelaic-acid"
+      ]
+    },
+    {
+      "avoid_ingredients": [],
+      "id": "concern-dull",
+      "name": "Kulit kusam",
+      "note": "Fokus ke pencerah dan eksfoliasi ringan.",
+      "recommended_ingredients": [
+        "ing-vitamin-c",
+        "ing-niacinamide",
+        "ing-glycolic-acid"
+      ]
+    },
+    {
+      "avoid_ingredients": [
+        "ing-salicylic-acid"
+      ],
+      "id": "concern-dryness",
+      "name": "Kering / dehidrasi",
+      "note": "Fokus ke hidrasi berlapis dan kunci dengan moisturizer.",
+      "recommended_ingredients": [
+        "ing-hyaluronic-acid",
+        "ing-ceramide",
+        "ing-squalane"
+      ]
+    },
+    {
+      "avoid_ingredients": [],
+      "id": "concern-aging",
+      "name": "Penuaan / garis halus",
+      "note": "Retinol hanya malam hari, wajib sunscreen di pagi hari.",
+      "recommended_ingredients": [
+        "ing-retinol",
+        "ing-peptide",
+        "ing-vitamin-c"
+      ]
+    },
+    {
+      "avoid_ingredients": [
+        "ing-retinol"
+      ],
+      "id": "concern-redness",
+      "name": "Kemerahan / sensitif",
+      "note": "Fokus ke penenang kulit, hindari bahan aktif keras.",
+      "recommended_ingredients": [
+        "ing-centella",
+        "ing-panthenol",
+        "ing-azelaic-acid"
+      ]
+    },
+    {
+      "avoid_ingredients": [],
+      "id": "concern-pores",
+      "name": "Pori besar",
+      "note": "Niacinamide dan BHA membantu tampilan pori.",
+      "recommended_ingredients": [
+        "ing-niacinamide",
+        "ing-salicylic-acid"
+      ]
+    },
+    {
+      "avoid_ingredients": [],
+      "id": "concern-dark-spots",
+      "name": "Noda hitam / bekas jerawat",
+      "note": "Fokus ke pencerah dan sunscreen agar noda tidak makin gelap.",
+      "recommended_ingredients": [
+        "ing-niacinamide",
+        "ing-vitamin-c",
+        "ing-azelaic-acid"
+      ]
+    }
+  ],
   "ingredients": [
     {
       "avoid_with": [
@@ -250,6 +334,3115 @@
       "usage_note": "Pakai sebagai step terakhir sebelum sunscreen / setelah moisturizer."
     }
   ],
+  "local_products": [
+    {
+      "brand": "Wardah",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness"
+      ],
+      "description": "Pembersih wajah bertekstur gel lembut untuk membersihkan kulit sambil membantu menjaga rasa lembap setelah dibilas.",
+      "how_to_use": "Basahi wajah, pijat gel secukupnya hingga berbusa ringan, lalu bilas dan gunakan pagi serta malam.",
+      "id": "local-wardah-hydra-rose-nmf-amino-pentavitin-gel-cleanser",
+      "image_url": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/medium/catalog-image/MTA-18327937/wardah_wardah_hydra_rose_nmf_amino_-_pentavitin_barrier_replenish_ph_5-5_gel_cleanser_100ml_full03_g5z02et.jpg",
+      "ingredient_ids": [],
+      "key_ingredients": [
+        "NMF Amino",
+        "Pentavitin"
+      ],
+      "name": "Hydra Rose NMF Amino + Pentavitin Barrier Replenish pH 5.5 Gel Cleanser",
+      "price_idr": 43500,
+      "product_type": "cleanser",
+      "source_url": "https://www.beautyhaul.com/product/detail/hydra-rose-nmf-amino-pentavitin-barrier-replenish-ph-55-gel-cleanser",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-normal",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "Wardah",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-pores"
+      ],
+      "description": "Toner ringan dengan glycolic acid dan niacinamide untuk menyegarkan kulit setelah dibersihkan dan membantu tampilan kulit lebih cerah.",
+      "how_to_use": "Tuang secukupnya ke kapas atau telapak tangan, usapkan atau tepuk lembut ke wajah setelah membersihkan wajah.",
+      "id": "local-wardah-glycolic-acid-niacinamide-adv-brightening-hydrating-toner",
+      "image_url": "https://img.lazcdn.com/g/p/859fba6f79f281b44714e1dd5f823b36.jpg_720x720q80.jpg_.webp",
+      "ingredient_ids": [
+        "ing-glycolic-acid",
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Glycolic Acid",
+        "Niacinamide"
+      ],
+      "name": "Glycolic Acid Niacinamide ADV Brightening Hydrating Toner",
+      "price_idr": 31000,
+      "product_type": "toner",
+      "source_url": "https://www.tokopedia.com/watsons-indonesia-official-store/wardah-glycolic-acid-niacinamide-adv-brightening-hydrating-toner-125ml-1729865574194185497",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-combination",
+        "skin-oily"
+      ]
+    },
+    {
+      "brand": "Wardah",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-dryness"
+      ],
+      "description": "Essence toner bertekstur ringan dengan alpha arbutin dan niacinamide untuk membantu hidrasi dan tampilan kulit yang lebih cerah merata.",
+      "how_to_use": "Tepuk lembut beberapa tetes ke wajah dan leher setelah toner, pagi dan malam, sebelum serum.",
+      "id": "local-wardah-alpha-arbutin-translussence-illuminating-essence-toner",
+      "image_url": "https://cdn.beautyhaul.com/assets/uploads/products/thumbs/800x800/WAR-ESS-00197_%283%29.png",
+      "ingredient_ids": [
+        "ing-niacinamide",
+        "ing-hyaluronic-acid"
+      ],
+      "key_ingredients": [
+        "Alpha Arbutin",
+        "Niacinamide",
+        "Sodium Hyaluronate"
+      ],
+      "name": "Alpha Arbutin Translussence Illuminating Essence Toner",
+      "price_idr": 87500,
+      "product_type": "essence",
+      "source_url": "https://www.watsons.co.id/en/wardah-crystal-secret-pure-treatment-essence-50ml/p/BP_15115",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-dry",
+        "skin-combination",
+        "skin-oily"
+      ]
+    },
+    {
+      "brand": "Wardah",
+      "category": "skincare",
+      "concerns": [
+        "concern-aging",
+        "concern-dryness",
+        "concern-pores"
+      ],
+      "description": "Serum malam dengan retinol microcapsule, ceramide, dan peptide untuk merawat tampilan garis halus dan tekstur kulit.",
+      "how_to_use": "Gunakan 2-3 tetes pada malam hari setelah toner, mulai beberapa kali seminggu, dan gunakan sunscreen pada pagi hari.",
+      "id": "local-wardah-renew-you-1-retinol-microcapsule-ceramide-serum",
+      "image_url": "https://nihonmart.id/pub/media/catalog/product/cache/8cc0c777b547a72d2fa57eaca3b68497/r/e/renew_you_retinol_microcapsule_ceramide_cell_renewal_serum_-_var-min.png",
+      "ingredient_ids": [
+        "ing-retinol",
+        "ing-ceramide",
+        "ing-peptide",
+        "ing-hyaluronic-acid"
+      ],
+      "key_ingredients": [
+        "Retinol",
+        "Ceramide",
+        "Matrixyl Peptide",
+        "Hyaluronic Acid"
+      ],
+      "name": "Renew You 1% Retinol Microcapsule Ceramide Cell Renewal Serum",
+      "price_idr": 113000,
+      "product_type": "serum",
+      "source_url": "https://www.beautyhaul.com/product/detail/renew-you-1-retinol-microcapsule-ceramide-cell-renewal-serum",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-dry",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "Wardah",
+      "category": "skincare",
+      "concerns": [
+        "concern-redness",
+        "concern-acne",
+        "concern-dryness"
+      ],
+      "description": "Pelembap gel ringan dengan cica, panthenol, dan ceramide untuk membantu kulit terasa tenang dan lembap tanpa rasa berat.",
+      "how_to_use": "Oleskan merata setelah serum pada pagi dan malam hari, lalu lanjutkan sunscreen pada pagi hari.",
+      "id": "local-wardah-cica-complex-panthenol-ceramide-calm-soothe-gel-moisturizer",
+      "image_url": "https://bimg.akulaku.net/goods/spu/961659ca70f1403ab0828d527048c99f9269.jpg?w=726&q=80&fit=1",
+      "ingredient_ids": [
+        "ing-centella",
+        "ing-panthenol",
+        "ing-ceramide",
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Cica Complex",
+        "Panthenol",
+        "Ceramide",
+        "Niacinamide"
+      ],
+      "name": "Cica Complex + Panthenol Ceramide Calm & Soothe Gel Moisturizer",
+      "price_idr": 121000,
+      "product_type": "moisturizer",
+      "source_url": "https://www.beautyhaul.com/product/detail/cica-complex-panthenol-ceramide-calm-soothe-gel-moisturizer-30-g",
+      "suitable_skin_types": [
+        "skin-sensitive",
+        "skin-oily",
+        "skin-combination",
+        "skin-normal",
+        "skin-dry"
+      ]
+    },
+    {
+      "brand": "Wardah",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots"
+      ],
+      "description": "Sunscreen serum ringan dengan hasil akhir matte halus untuk membantu melindungi kulit dari paparan sinar UV sehari-hari.",
+      "how_to_use": "Aplikasikan merata pada wajah dan leher sebagai langkah terakhir pagi hari dan ulangi pemakaian bila diperlukan.",
+      "id": "local-wardah-uv-shield-airy-smooth-sunscreen-serum-spf-50",
+      "image_url": "https://img.id.my-best.com/product_images/90c60104cbad5603d02fe602f0f6053d.png?ixlib=rails-4.3.1&q=70&lossless=0&w=800&h=800&fit=clip&s=28da2989cd2784d73ae0f2a1351f87de",
+      "ingredient_ids": [
+        "ing-centella"
+      ],
+      "key_ingredients": [
+        "Centella"
+      ],
+      "name": "UV Shield Airy Smooth Sunscreen Serum SPF 50 PA++++",
+      "price_idr": 41000,
+      "product_type": "sunscreen",
+      "source_url": "https://www.beautyhaul.com/product/detail/wardah-uv-shield-airy-smooth-sunscreen-serum-spf-50-pa",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Wardah",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-pores"
+      ],
+      "description": "Toner eksfoliasi dengan AHA, PHA, dan phyto-enzyme untuk membantu mengangkat sel kulit mati dan membuat tekstur terasa lebih halus.",
+      "how_to_use": "Gunakan pada malam hari beberapa kali seminggu setelah membersihkan wajah, hindari area mata, dan gunakan sunscreen pada pagi hari.",
+      "id": "local-wardah-3-aha-pha-phyto-enzyme-exfoliating-clarifying-toner",
+      "image_url": "https://cdn.beautyhaul.com/assets/uploads/products/thumbs/800x800/WAR-TON-00279_%283%29.png",
+      "ingredient_ids": [],
+      "key_ingredients": [
+        "AHA",
+        "PHA",
+        "Phyto-Enzyme",
+        "Allantoin"
+      ],
+      "name": "3% AHA-PHA Phyto-Enzyme Exfoliating & Clarifying Toner",
+      "price_idr": 102000,
+      "product_type": "exfoliator",
+      "source_url": "https://www.sociolla.com/182-toner/98602-3percent-aha-pha-phyto-enzyme-exfoliating-and-clarifying-toner?redirect=true&size=100ml",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-combination",
+        "skin-oily"
+      ]
+    },
+    {
+      "brand": "Wardah",
+      "category": "skincare",
+      "concerns": [
+        "concern-pores",
+        "concern-dull",
+        "concern-acne"
+      ],
+      "description": "Masker clay bilas dengan kaolin dan niacinamide untuk membantu menyerap minyak berlebih dan membersihkan tampilan pori.",
+      "how_to_use": "Oleskan tipis pada wajah bersih, diamkan sesuai petunjuk kemasan, lalu bilas hingga bersih satu kali seminggu.",
+      "id": "local-wardah-lightening-blue-clay-mask",
+      "image_url": "https://cdn.happyfresh.com/t/s_wide,c_fit/spree/images/attachments/450a05a4e208201adc435839b04e36bb0a243e15-original.jpg",
+      "ingredient_ids": [
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Kaolin Mineral Clay",
+        "Advanced Niacinamide"
+      ],
+      "name": "Lightening Blue Clay Mask",
+      "price_idr": 22500,
+      "product_type": "face mask",
+      "source_url": "https://www.tokopedia.com/guardian-officia/wardah-lightening-blue-clay-mask-50ml",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Wardah",
+      "category": "skincare",
+      "concerns": [
+        "concern-aging",
+        "concern-dryness"
+      ],
+      "description": "Krim mata dengan peptide, bakuchiol, dan niacinamide untuk merawat area sekitar mata agar terasa lembap dan tampak lebih segar.",
+      "how_to_use": "Tepuk lembut seukuran biji beras di sekitar mata dengan jari manis pada pagi dan malam hari.",
+      "id": "local-wardah-renew-you-anti-aging-eye-cream",
+      "image_url": "https://favo.id/cdn/shop/products/WARWAJ1024_Wardah-Renew-You-Anti-Aging-Eye-Cream---10-mL.jpg?v=1757321321&width=352",
+      "ingredient_ids": [
+        "ing-peptide",
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Peptide Matrixyl",
+        "Bakuchiol",
+        "Niacinamide",
+        "Bisabolol"
+      ],
+      "name": "Renew You Anti Aging Eye Cream",
+      "price_idr": 95000,
+      "product_type": "eye cream",
+      "source_url": "https://www.watsons.co.id/en/wardah-renew-you-anti-aging-eye-cream-10ml/p/BP_82920",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-oily"
+      ]
+    },
+    {
+      "brand": "Wardah",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-redness"
+      ],
+      "description": "Gel totol untuk area berjerawat dengan BHA yang membantu merawat tampilan jerawat dan kemerahan setempat.",
+      "how_to_use": "Oleskan tipis hanya pada area berjerawat setelah membersihkan wajah, sesuai kebutuhan.",
+      "id": "local-wardah-acnederm-acne-spot-treatment-gel",
+      "image_url": "https://d2jlkn4m127vak.cloudfront.net/medias/products/thumbnail-1648519426.png",
+      "ingredient_ids": [
+        "ing-salicylic-acid"
+      ],
+      "key_ingredients": [
+        "BHA (Salicylic Acid)",
+        "Willowherb Extract"
+      ],
+      "name": "Acnederm Acne Spot Treatment Gel",
+      "price_idr": 19700,
+      "product_type": "spot treatment",
+      "source_url": "https://www.halodoc.com/obat-dan-vitamin/wardah-acnederm-spot-treatment-gel-15-ml",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "Emina",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dryness"
+      ],
+      "description": "Pembersih wajah dengan niacinamide dan ceramide untuk membersihkan kulit sambil membantu wajah terasa segar dan tidak kering.",
+      "how_to_use": "Pijat lembut pada wajah basah hingga berbusa, bilas hingga bersih, dan gunakan pagi serta malam.",
+      "id": "local-emina-bright-stuff-niacinamide-oxy-ceramide-brightening-facial-cleanser",
+      "image_url": "https://cdn.beautyhaul.com/assets/uploads/products/thumbs/800x800/EMI-FAW-00100_%281%29.webp",
+      "ingredient_ids": [
+        "ing-niacinamide",
+        "ing-ceramide"
+      ],
+      "key_ingredients": [
+        "Niacinamide",
+        "Oxy Ceramide"
+      ],
+      "name": "Bright Stuff Niacinamide Oxy Ceramide Brightening Facial Cleanser",
+      "price_idr": 35000,
+      "product_type": "cleanser",
+      "source_url": "https://www.sociolla.com/face-wash/10292-bright-stuff-face-wash",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-combination",
+        "skin-oily",
+        "skin-dry"
+      ]
+    },
+    {
+      "brand": "Emina",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-redness",
+        "concern-pores"
+      ],
+      "description": "Toner cair dengan BHA, panthenol, dan zinc gluconate untuk membantu kulit berjerawat terasa lebih tenang dan segar.",
+      "how_to_use": "Tepuk atau usapkan lembut setelah membersihkan wajah, pagi dan malam, sebelum serum.",
+      "id": "local-emina-cicapro-bha-acne-soothing-toner",
+      "image_url": "https://cdn.beautyhaul.com/assets/uploads/products/thumbs/400x400/EMI-TON-00174.001_s_%281%29_.webp",
+      "ingredient_ids": [
+        "ing-salicylic-acid",
+        "ing-panthenol",
+        "ing-centella"
+      ],
+      "key_ingredients": [
+        "Salicylic Acid 0.5%",
+        "Panthenol 1%",
+        "Zinc Gluconate"
+      ],
+      "name": "CicaPro BHA Acne Soothing Toner",
+      "price_idr": 37000,
+      "product_type": "toner",
+      "source_url": "https://www.tokopedia.com/watsons-indonesia-official-store/emina-cicapro-bha-acne-soothing-toner-100ml-1735141592610604313",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "Emina",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness",
+        "concern-dull"
+      ],
+      "description": "Toner essence ringan seperti air dengan ekstrak kacang polong alami dan vitamin B3 untuk membantu hidrasi dan kesegaran kulit.",
+      "how_to_use": "Tepuk lembut ke wajah setelah membersihkan wajah dan sebelum serum, pagi dan malam.",
+      "id": "local-emina-natura-pal-toner-essence",
+      "image_url": "https://editorial.femaledaily.com/wp-content/uploads/2022/01/Toner-emina-edit.jpg",
+      "ingredient_ids": [
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Natural Pea Extract",
+        "Vitamin B3 (Niacinamide)"
+      ],
+      "name": "Natura Pal Toner Essence",
+      "price_idr": 48200,
+      "product_type": "essence",
+      "source_url": "https://www.tokopedia.com/dandan/emina-natura-pal-toner-essence-100ml-430906",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-dry"
+      ]
+    },
+    {
+      "brand": "Emina",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots"
+      ],
+      "description": "Serum ringan dengan niacinamide dan ekstrak summer plum untuk membantu tampilan kulit kusam terlihat lebih cerah dan lembap.",
+      "how_to_use": "Oleskan secukupnya pada wajah bersih dan tepuk lembut, pagi dan malam, sebelum pelembap.",
+      "id": "local-emina-bright-stuff-face-serum",
+      "image_url": "https://img.lazcdn.com/g/p/8bf5e69a189fe6445ae9949ce00ddf1e.jpg_2200x2200q80.jpg_.webp",
+      "ingredient_ids": [
+        "ing-niacinamide",
+        "ing-hyaluronic-acid"
+      ],
+      "key_ingredients": [
+        "Niacinamide",
+        "Summer Plum Extract",
+        "Sodium Hyaluronate"
+      ],
+      "name": "Bright Stuff Face Serum",
+      "price_idr": 18000,
+      "product_type": "serum",
+      "source_url": "https://www.beautyhaul.com/product/detail/bright-stuff-face-serum-2",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-sensitive",
+        "skin-normal",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "Emina",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness",
+        "concern-redness"
+      ],
+      "description": "Pelembap gel seringan air dengan ceramide dan beta glucan untuk membantu menjaga kelembapan dan kenyamanan skin barrier.",
+      "how_to_use": "Oleskan merata setelah serum pada pagi dan malam hari, lalu gunakan sunscreen pada pagi hari.",
+      "id": "local-emina-water-barrier-balancing-gel-moisturizer",
+      "image_url": "https://down-id.img.susercontent.com/file/id-11134207-7rbk5-m8zm1qv4ytql85@resize_w423_nl.webp",
+      "ingredient_ids": [
+        "ing-ceramide"
+      ],
+      "key_ingredients": [
+        "Ceramide",
+        "Beta Glucan 2.5%"
+      ],
+      "name": "Water Barrier Balancing Gel Moisturizer",
+      "price_idr": 43000,
+      "product_type": "moisturizer",
+      "source_url": "https://www.watsons.co.id/en/emina-water-barrier-balancing-gel-moisturizer-30g/p/BP_44249",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-normal",
+        "skin-combination",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "Emina",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-dryness"
+      ],
+      "description": "Sunscreen SPF 50 PA++++ untuk membantu melindungi kulit dari sinar UV dengan rasa lembap yang nyaman dipakai harian.",
+      "how_to_use": "Aplikasikan merata pada wajah dan leher sebagai langkah terakhir pagi hari dan ulangi saat beraktivitas di luar ruangan.",
+      "id": "local-emina-sun-battle-spf-50-barrier-hydraburst-sunscreen",
+      "image_url": "https://down-id.img.susercontent.com/file/sg-11134253-822yf-mi77g38kv2148f@resize_w320_nl.webp",
+      "ingredient_ids": [],
+      "key_ingredients": [],
+      "name": "Sun Battle SPF 50 PA++++ Barrier Hydraburst Sunscreen",
+      "price_idr": 45000,
+      "product_type": "sunscreen",
+      "source_url": "https://www.beautyhaul.com/product/detail/emina-sun-battle-spf-50-pa-barrier-hydraburst-sunscreen-30-ml",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-dry",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "Emina",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-pores",
+        "concern-acne"
+      ],
+      "description": "Larutan peeling malam dengan AHA, BHA, PHA, dan enzim bromelain untuk membantu mengangkat sel kulit mati dan menghaluskan tekstur.",
+      "how_to_use": "Gunakan 3-4 tetes hanya pada malam hari sesuai petunjuk kemasan, hindari area mata dan bibir, lalu gunakan sunscreen pagi harinya.",
+      "id": "local-emina-pro-peeling-solution",
+      "image_url": "https://cdn.beautyhaul.com/assets/uploads/products/thumbs/400x400/EMI-FSE-00178.001_a_%282%29_.webp",
+      "ingredient_ids": [],
+      "key_ingredients": [
+        "AHA",
+        "BHA",
+        "PHA",
+        "Bromelain Enzyme"
+      ],
+      "name": "Pro Peeling Solution",
+      "price_idr": 43000,
+      "product_type": "exfoliator",
+      "source_url": "https://www.beautyhaul.com/product/skincare/treatment/23",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-combination",
+        "skin-oily"
+      ]
+    },
+    {
+      "brand": "Emina",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dryness"
+      ],
+      "description": "Sheet mask essence dengan ekstrak summer plum dan vitamin B3 untuk membantu kulit terasa lembap dan tampak lebih segar.",
+      "how_to_use": "Tempelkan pada wajah bersih selama 15-20 menit, lepaskan, lalu tepuk sisa essence hingga meresap.",
+      "id": "local-emina-bright-stuff-essence-sheet-mask",
+      "image_url": "https://cdn.beautyhaul.com/assets/uploads/products/thumbs/800x800/SLIDE_4-_%2863%29.webp",
+      "ingredient_ids": [
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Summer Plum Extract",
+        "Vitamin B3 (Niacinamide)"
+      ],
+      "name": "Bright Stuff Essence Sheet Mask",
+      "price_idr": 12000,
+      "product_type": "face mask",
+      "source_url": "https://www.halodoc.com/obat-dan-vitamin/emina-bright-stuff-essence-sheet-mask-23-g",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-dry",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "Emina",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-redness"
+      ],
+      "description": "Gel totol untuk area berjerawat yang membantu merawat tampilan jerawat, kemerahan, dan tekstur kulit setempat.",
+      "how_to_use": "Oleskan tipis hanya pada titik berjerawat setelah membersihkan wajah, pagi dan malam sesuai kebutuhan.",
+      "id": "local-emina-ms-pimple-acne-solution-spot-gel",
+      "image_url": "https://imgcdn.femaledaily.com/2020/09/ms-pimple-acne-spot-gel-container-7-1000-e1600096133269.jpg",
+      "ingredient_ids": [],
+      "key_ingredients": [],
+      "name": "Ms. Pimple Acne Solution Spot Gel",
+      "price_idr": 38500,
+      "product_type": "spot treatment",
+      "source_url": "https://www.beautyhaul.com/product/detail/ms-pimple-acne-solution-spot-gel-15ml/r/0/",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal",
+        "skin-dry"
+      ]
+    },
+    {
+      "brand": "Emina",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness"
+      ],
+      "description": "Masker bibir dengan shea butter dan minyak alami untuk membantu bibir terasa lebih lembap, halus, dan kenyal.",
+      "how_to_use": "Oleskan lapisan tipis pada bibir sebelum tidur atau saat bibir terasa kering, lalu bersihkan sisa produk bila perlu.",
+      "id": "local-emina-lip-mask-watermelon-sorbet",
+      "image_url": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full//catalog-image/104/MTA-133248866/emina_emina_lip_mask_9gr_full02.jpg",
+      "ingredient_ids": [],
+      "key_ingredients": [
+        "Shea Butter",
+        "Natural Oils"
+      ],
+      "name": "Lip Mask Watermelon Sorbet",
+      "price_idr": 47500,
+      "product_type": "lip balm",
+      "source_url": "https://www.watsons.co.id/id/emina-lip-mask-watermelon-sorbet-9g/p/BP_85172",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-dry",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "Somethinc",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-redness"
+      ],
+      "description": "Pembersih wajah bertekstur jelly dengan pH rendah untuk membersihkan kotoran dan minyak berlebih dengan rasa yang tetap nyaman.",
+      "how_to_use": "Basahi wajah, pijat cleanser dengan gerakan memutar selama sekitar 10 detik, lalu bilas; gunakan pagi dan malam.",
+      "id": "local-somethinc-low-ph-gentle-jelly-cleanser",
+      "image_url": "https://images.somethinc.com/uploads/products/thumbs/500x500/Jelly_Cleanser.jpg",
+      "ingredient_ids": [
+        "ing-centella"
+      ],
+      "key_ingredients": [
+        "Japanese Mugwort",
+        "Tea Tree",
+        "Centella Asiatica",
+        "Peppermint"
+      ],
+      "name": "Low pH Gentle Jelly Cleanser",
+      "price_idr": 62000,
+      "product_type": "cleanser",
+      "source_url": "https://www.somethinc.com/id/product/detail/low-ph-gentle-jelly-cleanser",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Somethinc",
+      "category": "skincare",
+      "concerns": [
+        "concern-redness",
+        "concern-dryness",
+        "concern-dull"
+      ],
+      "description": "Toner harian dengan PHA 3% untuk membantu mengangkat sel kulit mati secara lembut sambil menjaga kulit terasa tenang dan lembap.",
+      "how_to_use": "Setelah cleansing, tuang ke kapas atau telapak tangan lalu usap atau tepuk lembut ke wajah dan leher pagi dan malam.",
+      "id": "local-somethinc-calm-down-pha-3-soothing-everyday-toner",
+      "image_url": "https://images.somethinc.com/uploads/products/thumbs/500x500/Skincare_-_Toner_-_Calm_Down.jpg",
+      "ingredient_ids": [
+        "ing-centella"
+      ],
+      "key_ingredients": [
+        "PHA (Gluconolactone)",
+        "Madecassoside",
+        "Centella Asiatica"
+      ],
+      "name": "Calm Down! PHA 3% Soothing Everyday Toner",
+      "price_idr": 174000,
+      "product_type": "toner",
+      "source_url": "https://www.somethinc.com/id/product/detail/calm-down-pha-3-soothing-everyday-toner",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-sensitive",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "Somethinc",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-pores",
+        "concern-acne",
+        "concern-dark-spots"
+      ],
+      "description": "Toner eksfoliasi dengan AHA, BHA, dan PHA untuk membantu membersihkan pori dan menghaluskan tekstur kulit yang kusam.",
+      "how_to_use": "Usapkan dengan kapas ke wajah dan leher pada malam hari, mulai beberapa kali seminggu sesuai toleransi kulit.",
+      "id": "local-somethinc-skinglow-aha-bha-pha-exfoliating-toner",
+      "image_url": "https://images.somethinc.com/uploads/products/thumbs/500x500/Skincare_-_Toner_-_Skin_Glow.jpg",
+      "ingredient_ids": [
+        "ing-glycolic-acid",
+        "ing-salicylic-acid"
+      ],
+      "key_ingredients": [
+        "Glycolic Acid",
+        "Salicylic Acid",
+        "Lactobionic Acid",
+        "Chamomile"
+      ],
+      "name": "SKINGLOW AHA BHA PHA Exfoliating Toner",
+      "price_idr": 174000,
+      "product_type": "exfoliator",
+      "source_url": "https://www.somethinc.com/id/product/detail/skinglow-aha-bha-pha-exfoliating-toner",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Somethinc",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness",
+        "concern-redness"
+      ],
+      "description": "Serum hidrasi dengan sembilan jenis hyaluronic acid dan vitamin B5 untuk membantu kulit terasa lebih lembap dan kenyal.",
+      "how_to_use": "Oleskan beberapa tetes ke wajah dan leher yang bersih pagi dan malam sebelum moisturizer.",
+      "id": "local-somethinc-hyaluronic-9-advanced-b5-serum",
+      "image_url": "https://images.somethinc.com/uploads/products/thumbs/500x500/Skincare_-_Serum_-_Hyaluronic9%2B.jpg",
+      "ingredient_ids": [
+        "ing-hyaluronic-acid",
+        "ing-panthenol",
+        "ing-squalane"
+      ],
+      "key_ingredients": [
+        "Hyaluronic Acid",
+        "Panthenol",
+        "Squalane"
+      ],
+      "name": "Hyaluronic 9+ Advanced + B5 Serum",
+      "price_idr": 179000,
+      "product_type": "serum",
+      "source_url": "https://www.somethinc.com/id/product/detail/hyaluronic9-advanced-b5-serum",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-sensitive",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Somethinc",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-pores"
+      ],
+      "description": "Serum pencerah lembut dengan niacinamide dan alpha arbutin untuk membantu tampilan kulit lebih merata dan bercahaya.",
+      "how_to_use": "Oleskan ke wajah dan leher yang bersih setiap pagi dan malam sebelum moisturizer.",
+      "id": "local-somethinc-gentle-bright-niacinamide-alpha-arbutin-serum",
+      "image_url": "https://images.somethinc.com/uploads/products/thumbs/500x500/Gentle_Bright.jpg",
+      "ingredient_ids": [
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Niacinamide",
+        "Alpha Arbutin"
+      ],
+      "name": "Gentle Bright Niacinamide + Alpha Arbutin Serum",
+      "price_idr": 179000,
+      "product_type": "serum",
+      "source_url": "https://www.somethinc.com/id/product/detail/gentle-bright-niacinamide-alpha-arbutin-serum",
+      "suitable_skin_types": [
+        "skin-sensitive",
+        "skin-normal",
+        "skin-combination",
+        "skin-dry"
+      ]
+    },
+    {
+      "brand": "Somethinc",
+      "category": "skincare",
+      "concerns": [
+        "concern-aging",
+        "concern-pores",
+        "concern-dull"
+      ],
+      "description": "Serum malam dengan retinol terenkapsulasi 1% untuk perawatan tampilan garis halus, tekstur, dan pori-pori.",
+      "how_to_use": "Gunakan secukupnya pada wajah dan leher di malam hari, mulai perlahan dan selalu gunakan sunscreen pada pagi hari.",
+      "id": "local-somethinc-level-1-encapsulated-retinol",
+      "image_url": "https://images.somethinc.com/uploads/products/thumbs/500x500/Skincare_-_Serum_-_Retinol.jpg",
+      "ingredient_ids": [
+        "ing-retinol",
+        "ing-hyaluronic-acid",
+        "ing-squalane"
+      ],
+      "key_ingredients": [
+        "Encapsulated Retinol",
+        "Hyaluronic Acid",
+        "Squalane"
+      ],
+      "name": "Level 1% Encapsulated Retinol",
+      "price_idr": 219000,
+      "product_type": "serum",
+      "source_url": "https://www.somethinc.com/id/product/detail/level-1-encapsulated-retinol",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-combination",
+        "skin-dry"
+      ]
+    },
+    {
+      "brand": "Somethinc",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-aging"
+      ],
+      "description": "Serum vitamin C konsentrasi tinggi dengan ferulic acid untuk membantu tampilan kulit lebih cerah dan noda gelap tampak tersamarkan.",
+      "how_to_use": "Oleskan pada wajah dan leher yang bersih pagi dan malam sebelum moisturizer, lalu gunakan sunscreen di pagi hari.",
+      "id": "local-somethinc-glass-c-vitamin-c-serum",
+      "image_url": "https://images.somethinc.com/uploads/products/thumbs/500x500/Glass-C.jpg",
+      "ingredient_ids": [
+        "ing-vitamin-c"
+      ],
+      "key_ingredients": [
+        "Vitamin C",
+        "GlutaBright",
+        "Ferulic Acid",
+        "Collagen"
+      ],
+      "name": "Glass-C 12% Vitamin C + GlutaBright + Ferulic Serum",
+      "price_idr": 249000,
+      "product_type": "serum",
+      "source_url": "https://www.somethinc.com/id/product/detail/glass-c-12-vitamin-c-glutabright-ferulic-serum",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-combination",
+        "skin-dry"
+      ]
+    },
+    {
+      "brand": "Somethinc",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness",
+        "concern-redness"
+      ],
+      "description": "Moisturizer ringan dengan centella dan ceramide untuk membantu menjaga kelembapan serta kenyamanan kulit sensitif.",
+      "how_to_use": "Oleskan merata ke wajah dan leher sebagai langkah akhir skincare pagi dan malam, lalu gunakan sunscreen di pagi hari.",
+      "id": "local-somethinc-calm-down-skinpair-r-cover-cream",
+      "image_url": "https://images.somethinc.com/uploads/products/thumbs/500x500/CD_Moist.jpg",
+      "ingredient_ids": [
+        "ing-centella",
+        "ing-ceramide"
+      ],
+      "key_ingredients": [
+        "Centella Asiatica",
+        "Encapsulated Ceramide",
+        "Murumuru Butter"
+      ],
+      "name": "Calm Down! Skinpair R-Cover Cream",
+      "price_idr": 162000,
+      "product_type": "moisturizer",
+      "source_url": "https://www.somethinc.com/id/product/detail/calm-down-skinpair-r-cover-cream",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-sensitive",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Somethinc",
+      "category": "skincare",
+      "concerns": [
+        "concern-dark-spots",
+        "concern-aging"
+      ],
+      "description": "Sunscreen gel SPF 50+ PA++++ untuk perlindungan harian dari sinar UV dengan tekstur ringan untuk rutinitas pagi.",
+      "how_to_use": "Oleskan merata sebagai langkah terakhir skincare pagi, sekitar 15 menit sebelum beraktivitas di luar, dan ulangi sesuai kebutuhan.",
+      "id": "local-somethinc-holyshield-watery-sunscreen-gel-spf-50-pa",
+      "image_url": "https://images.somethinc.com/uploads/products/thumbs/500x500/Holyshield_Sunscreen.jpg",
+      "ingredient_ids": [],
+      "key_ingredients": [],
+      "name": "Holyshield Watery Sunscreen Gel SPF 50+ PA++++",
+      "price_idr": 112000,
+      "product_type": "sunscreen",
+      "source_url": "https://www.somethinc.com/id/product/detail/holyshield-watery-sunscreen-gel-spf-50-pa",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-normal",
+        "skin-dry"
+      ]
+    },
+    {
+      "brand": "Somethinc",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dryness",
+        "concern-dark-spots"
+      ],
+      "description": "Sheet mask untuk hidrasi dan tampilan kulit lebih cerah serta halus, cocok sebagai perawatan tambahan atau skin prep.",
+      "how_to_use": "Tempelkan pada wajah bersih selama 10-15 menit, lalu tepuk sisa essence hingga meresap.",
+      "id": "local-somethinc-diamond-glow-brightradiance-phytocell-mask",
+      "image_url": "https://images.somethinc.com/uploads/products/thumbs/500x500/PDP-Diamond-Glow-Sheet-Mask-BG-White1.jpg",
+      "ingredient_ids": [
+        "ing-niacinamide",
+        "ing-centella"
+      ],
+      "key_ingredients": [
+        "Niacinamide",
+        "Tranexamic Acid",
+        "Centella Asiatica Extract",
+        "Diamond Powder"
+      ],
+      "name": "Diamond Glow BrightRadiance PhytoCell Mask",
+      "price_idr": 40000,
+      "product_type": "face mask",
+      "source_url": "https://www.somethinc.com/id/product/detail/diamond-glow-brightradiance-phytocell",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-sensitive",
+        "skin-normal",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "Avoskin",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dryness"
+      ],
+      "description": "Pembersih wajah low pH dengan niacinamide dan ekstrak kale untuk membersihkan kulit tanpa rasa kering berlebihan.",
+      "how_to_use": "Basahi wajah, pijat cleanser secara lembut, lalu bilas; gunakan pagi dan malam.",
+      "id": "local-avoskin-natural-sublime-facial-cleanser",
+      "image_url": "https://avoskin-2023.s3.ap-southeast-3.amazonaws.com/uploads/2020/11/LA_AVO_JUL_PDP-General_Web-New_Natural-Sublime-Facial-Cleanser.jpg",
+      "ingredient_ids": [
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Niacinamide",
+        "Kale Extract",
+        "Marula Oil",
+        "Pentavitin"
+      ],
+      "name": "Natural Sublime Facial Cleanser",
+      "price_idr": 128000,
+      "product_type": "cleanser",
+      "source_url": "https://www.avoskinbeauty.com/product/gentle-facial-wash-avoskin-natural-sublime-facial-cleanser-100-ml",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-normal",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "Avoskin",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-dryness"
+      ],
+      "description": "Toner dengan niacinamide, alpha arbutin, dan kale untuk membantu hidrasi serta tampilan kulit lebih cerah merata.",
+      "how_to_use": "Setelah cleansing, tuang ke telapak tangan lalu usap dan tepuk lembut ke wajah dan leher tanpa dibilas.",
+      "id": "local-avoskin-your-skin-bae-niacinamide-toner",
+      "image_url": "https://avoskin-2023.s3.ap-southeast-3.amazonaws.com/uploads/2020/12/LA_AVO_JUL_PDP_Web-New_Your-Skin-Bae-Niacinamide-7_-Alpha-Arbutin-1_-Kale-Toner-.jpg",
+      "ingredient_ids": [
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Niacinamide",
+        "Alpha Arbutin",
+        "Kale Extract"
+      ],
+      "name": "Your Skin Bae Niacinamide Toner",
+      "price_idr": 160000,
+      "product_type": "toner",
+      "source_url": "https://www.avoskinbeauty.com/product/toner-avoskin-your-skin-bae-niacinamide-100-ml-kulit-lembap-cerah",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-normal",
+        "skin-dry"
+      ]
+    },
+    {
+      "brand": "Avoskin",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness",
+        "concern-dull",
+        "concern-redness"
+      ],
+      "description": "Essence dengan chamomile oil dan ET-VC untuk membantu kelembapan, rasa tenang, dan persiapan kulit sebelum serum.",
+      "how_to_use": "Semprotkan atau tepukkan ke wajah setelah cleansing, lalu lanjutkan dengan serum dan moisturizer.",
+      "id": "local-avoskin-perfect-hydrating-treatment-essence",
+      "image_url": "https://avoskin-2023.s3.ap-southeast-3.amazonaws.com/uploads/2020/04/LA_AVO_JUL_PDP-General_Web-New_Perfect-Hydrating-Treatment-Essence-100ml.jpg",
+      "ingredient_ids": [
+        "ing-vitamin-c"
+      ],
+      "key_ingredients": [
+        "Chamomile Oil",
+        "ET-VC"
+      ],
+      "name": "Perfect Hydrating Treatment Essence",
+      "price_idr": 339000,
+      "product_type": "essence",
+      "source_url": "https://www.avoskinbeauty.com/product/toner-avoskin-perfect-hydrating-treatment-essence-100-ml-kulit-glowing",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-sensitive",
+        "skin-normal",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "Avoskin",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-pores",
+        "concern-acne",
+        "concern-dark-spots"
+      ],
+      "description": "Toner eksfoliasi AHA-BHA-PHA dengan niacinamide untuk membantu menghaluskan tekstur dan menyamarkan tampilan pori.",
+      "how_to_use": "Gunakan setelah cleansing pada malam hari beberapa kali seminggu, hindari area mata dan jangan digabung sembarangan dengan eksfolian lain.",
+      "id": "local-avoskin-miraculous-refining-toner",
+      "image_url": "https://avoskin-2023.s3.ap-southeast-3.amazonaws.com/product-image/1786595064774-nqU7kl4B.jpg",
+      "ingredient_ids": [
+        "ing-glycolic-acid",
+        "ing-salicylic-acid",
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "AHA",
+        "BHA",
+        "PHA",
+        "Niacinamide",
+        "Tea Tree",
+        "Aloe Vera"
+      ],
+      "name": "Miraculous Refining Toner",
+      "price_idr": 201000,
+      "product_type": "exfoliator",
+      "source_url": "https://www.avoskinbeauty.com/product/toner-avoskin-miraculous-refining-100-ml-aha-bha-pha-eksfoliasi-kulit",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Avoskin",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-pores"
+      ],
+      "description": "Serum vitamin C dan niacinamide untuk membantu tampilan kulit lebih cerah serta menyamarkan noda bekas jerawat.",
+      "how_to_use": "Oleskan beberapa tetes setelah toner atau essence pagi dan malam, lalu lanjutkan moisturizer dan sunscreen di pagi hari.",
+      "id": "local-avoskin-your-skin-bae-vitamin-c-serum",
+      "image_url": "https://avoskin-2023.s3.ap-southeast-3.amazonaws.com/uploads/2021/05/LA_AVO_JUL_PDP_Web-New_Your-Skin-Bae-Vitamin-C-3_-Niacinamide-2_-Mandarin-Orange-Fruit-Extract-Serum.jpg",
+      "ingredient_ids": [
+        "ing-vitamin-c",
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Vitamin C",
+        "Niacinamide",
+        "Mandarin Orange Extract"
+      ],
+      "name": "Your Skin Bae Vitamin C Serum",
+      "price_idr": 154000,
+      "product_type": "serum",
+      "source_url": "https://www.avoskinbeauty.com/product/serum-avoskin-untuk-mencerahkan-your-skin-bae-vitamin-c-30-ml",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-combination",
+        "skin-oily",
+        "skin-dry"
+      ]
+    },
+    {
+      "brand": "Avoskin",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-pores"
+      ],
+      "description": "Serum salicylic acid dan zinc untuk perawatan kulit berminyak, berkomedo, dan rentan berjerawat.",
+      "how_to_use": "Oleskan beberapa tetes setelah toner, mulai beberapa kali seminggu pada malam hari sesuai toleransi kulit.",
+      "id": "local-avoskin-your-skin-bae-salicylic-acid-serum",
+      "image_url": "https://avoskin-2023.s3.ap-southeast-3.amazonaws.com/uploads/2021/05/LA_AVO_JUL_PDP_Web-New_Your-Skin-Bae-Salicylic-Acid-2_-Zinc-Serum.jpg",
+      "ingredient_ids": [
+        "ing-salicylic-acid"
+      ],
+      "key_ingredients": [
+        "Salicylic Acid",
+        "Zinc"
+      ],
+      "name": "Your Skin Bae Salicylic Acid Serum",
+      "price_idr": 153000,
+      "product_type": "serum",
+      "source_url": "https://www.avoskinbeauty.com/product/serum-avoskin-your-skin-bae-salicylic-acid-30-ml-untuk-kulit-komedo",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "Avoskin",
+      "category": "skincare",
+      "concerns": [
+        "concern-aging",
+        "concern-dull",
+        "concern-dark-spots"
+      ],
+      "description": "Ampoule retinol dengan peptide untuk perawatan malam tampilan garis halus, elastisitas, dan tekstur kulit.",
+      "how_to_use": "Gunakan pada malam hari setelah toner atau essence, mulai perlahan, dan gunakan sunscreen pada pagi hari.",
+      "id": "local-avoskin-miraculous-retinol-ampoule",
+      "image_url": "https://avoskin-2023.s3.ap-southeast-3.amazonaws.com/product-image/1721129775648-0sB9Zuy1.webp",
+      "ingredient_ids": [
+        "ing-retinol",
+        "ing-peptide"
+      ],
+      "key_ingredients": [
+        "Actosome Retinol",
+        "Peptide",
+        "Vitamin E",
+        "Green Tea Extract"
+      ],
+      "name": "Miraculous Retinol Ampoule",
+      "price_idr": 284000,
+      "product_type": "serum",
+      "source_url": "https://www.avoskinbeauty.com/product/ampoule-avoskin-miraculous-retinol-30-ml-anti-aging-samarkan-kerutan",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-combination",
+        "skin-dry"
+      ]
+    },
+    {
+      "brand": "Avoskin",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness",
+        "concern-redness"
+      ],
+      "description": "Serum panthenol, mugwort, dan cica untuk membantu hidrasi serta kenyamanan kulit yang terasa kering atau sensitif.",
+      "how_to_use": "Oleskan beberapa tetes setelah toner atau essence pagi dan malam sebelum moisturizer.",
+      "id": "local-avoskin-your-skin-bae-panthenol-serum",
+      "image_url": "https://avoskin-2023.s3.ap-southeast-3.amazonaws.com/uploads/2022/02/LA_AVO_JUL_PDP_Web-New_Your-Skin-Bae-Panthenol-5_-Mugwort-Cica-Barrier-Hero-Serum.jpg",
+      "ingredient_ids": [
+        "ing-panthenol",
+        "ing-centella"
+      ],
+      "key_ingredients": [
+        "Panthenol",
+        "Mugwort Extract",
+        "Cica Extract"
+      ],
+      "name": "Your Skin Bae Panthenol Serum",
+      "price_idr": 158000,
+      "product_type": "serum",
+      "source_url": "https://www.avoskinbeauty.com/product/serum-avoskin-your-skin-bae-panthenol-30-ml-merawat-skin-barrier",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-sensitive",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Avoskin",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness",
+        "concern-redness"
+      ],
+      "description": "Moisturizer gel dengan aqua ceramide dan hyaluronic acid untuk membantu menjaga kelembapan kulit kering dan dehidrasi.",
+      "how_to_use": "Oleskan merata sebagai langkah akhir skincare pagi dan malam, lalu gunakan sunscreen di pagi hari.",
+      "id": "local-avoskin-your-skin-bae-gct-aqua-ceramide-moisturizer",
+      "image_url": "https://avoskin-2023.s3.ap-southeast-3.amazonaws.com/uploads/2022/04/LA_AVO_JUL_PDP_Web-New_Your-Skin-Bae-Glow-Concentrate-Treatment-2_-Aqua-Ceramide-Multi-Probiome-Hyaluronic-Acid-15-ml.jpg",
+      "ingredient_ids": [
+        "ing-ceramide",
+        "ing-hyaluronic-acid"
+      ],
+      "key_ingredients": [
+        "Aqua Ceramide",
+        "Hyaluronic Acid",
+        "Multi Probiome"
+      ],
+      "name": "Your Skin Bae GCT Aqua Ceramide Moisturizer",
+      "price_idr": 109000,
+      "product_type": "moisturizer",
+      "source_url": "https://www.avoskinbeauty.com/product/moisturizer-avoskin-your-skin-bae-gct-aqua-ceramide-15-ml-menghidrasi",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-sensitive",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Avoskin",
+      "category": "skincare",
+      "concerns": [
+        "concern-dark-spots",
+        "concern-aging"
+      ],
+      "description": "Sunscreen SPF 50 PA++++ untuk perlindungan harian dari sinar UV sebagai langkah terakhir rutinitas pagi.",
+      "how_to_use": "Oleskan merata sebagai langkah terakhir skincare pagi dan ulangi saat beraktivitas lama di luar ruangan.",
+      "id": "local-avoskin-your-skin-bae-shield-of-sun-spf-50-pa",
+      "image_url": "https://avoskin-2023.s3.ap-southeast-3.amazonaws.com/uploads/2022/07/LA_AVO_JUL_PDP_Web-New_Your-Skin-Bae-Shield-of-Sun-Essence-SPF-50-PA-30-ml.jpg",
+      "ingredient_ids": [],
+      "key_ingredients": [],
+      "name": "Your Skin Bae Shield of Sun SPF 50 PA++++",
+      "price_idr": 175000,
+      "product_type": "sunscreen",
+      "source_url": "https://www.avoskinbeauty.com/product/sunscreen-avoskin-your-skin-bae-shield-of-sun-spf-50-pa-30-ml",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-normal",
+        "skin-dry"
+      ]
+    },
+    {
+      "brand": "Azarine",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-pores"
+      ],
+      "description": "Pembersih wajah berbusa ringan untuk membantu mengangkat minyak berlebih dan kotoran pada kulit yang rentan berjerawat.",
+      "how_to_use": "Basahi wajah, busakan secukupnya di telapak tangan, pijat lembut, lalu bilas hingga bersih pagi dan malam hari.",
+      "id": "local-azarine-acne-gentle-cleansing-foam",
+      "image_url": "https://enviostore.com/media/product/2306/product_image-1754736082.jpg",
+      "ingredient_ids": [
+        "ing-salicylic-acid"
+      ],
+      "key_ingredients": [
+        "Salicylic Acid",
+        "Honey",
+        "Portulaca Oleracea Extract"
+      ],
+      "name": "Acne Gentle Cleansing Foam",
+      "price_idr": 35000,
+      "product_type": "cleanser",
+      "source_url": "https://nihonmart.id/azarine-acne-gentle-cleansing-foam",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "Azarine",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-pores",
+        "concern-redness"
+      ],
+      "description": "Toner ringan untuk membantu menyeimbangkan kulit berminyak dan merawat tampilan pori setelah membersihkan wajah.",
+      "how_to_use": "Tuangkan ke kapas atau telapak tangan lalu usapkan atau tepuk lembut ke wajah setelah cleansing, pagi dan malam hari.",
+      "id": "local-azarine-mild-purifying-toner",
+      "image_url": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full//107/MTA-87591923/oem_azarine_mild_purifying_toner_full03_kk7lu4ho.jpg",
+      "ingredient_ids": [
+        "ing-centella",
+        "ing-hyaluronic-acid"
+      ],
+      "key_ingredients": [
+        "Centella Asiatica Extract",
+        "Succinic Acid",
+        "Bakuchiol",
+        "Sodium Hyaluronate"
+      ],
+      "name": "Mild Purifying Toner",
+      "price_idr": 69000,
+      "product_type": "toner",
+      "source_url": "https://azarinecosmetic.com/product/azarine-toner-for-all-skin-types-%5B90ml%5D-untuk-kulit-kusam-kombinasi-anti-aging-berminyak-berjerawat",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "Azarine",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness",
+        "concern-redness"
+      ],
+      "description": "Serum hidrasi bertekstur ringan untuk membantu menjaga kelembapan dan membuat kulit terasa lebih kenyal.",
+      "how_to_use": "Oleskan 2-3 tetes ke wajah dan leher setelah toner, pagi dan malam hari, lalu lanjutkan dengan moisturizer.",
+      "id": "local-azarine-hydramax-water-bank-serum",
+      "image_url": "https://nihonmart.id/pub/media/catalog/product/cache/8cc0c777b547a72d2fa57eaca3b68497/h/y/hydra_maxwater_bank_serum-min.png",
+      "ingredient_ids": [
+        "ing-hyaluronic-acid",
+        "ing-ceramide",
+        "ing-panthenol"
+      ],
+      "key_ingredients": [
+        "Hyaluronic Acid",
+        "Ceramide 3",
+        "Panthenol"
+      ],
+      "name": "Hydramax Water Bank Serum",
+      "price_idr": 49000,
+      "product_type": "serum",
+      "source_url": "https://shopee.co.id/Azarine-Hydramax-Water-Bank-Serum-20ml-i.80036545.14687972553",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Azarine",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-aging"
+      ],
+      "description": "Serum vitamin C untuk membantu merawat kulit kusam dan menyamarkan tampilan noda hitam.",
+      "how_to_use": "Oleskan 2-3 tetes ke wajah setelah toner pada pagi atau malam hari, lalu gunakan moisturizer dan sunscreen di pagi hari.",
+      "id": "local-azarine-brightening-c-glow-serum",
+      "image_url": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/medium//105/MTA-67229394/brd-44261_azarine-brightening-c-glow-serum_full01.jpg",
+      "ingredient_ids": [
+        "ing-vitamin-c",
+        "ing-centella"
+      ],
+      "key_ingredients": [
+        "Vitamin C",
+        "Tranexamic Acid",
+        "Ferulic Acid",
+        "Centella Asiatica Extract"
+      ],
+      "name": "Brightening C-Glow Serum",
+      "price_idr": 66000,
+      "product_type": "serum",
+      "source_url": "https://www.tokopedia.com/azarinestorejakarta/azarine-brightening-c-glow-serum-20ml-serum-pencerah-wajah-dengan-vitamin-c-3-antioksidan-untuk-mengurangi-flek-hitam-menyamarkan-garis-halus-1729974546409424409?extParam=ivf%3Dfalse%26keyword%3Dazarine+vitamin+c+serum%26search_id%3D20261123110231BCA82E41EE7B081A0A1Q%26src%3Dsearch",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-combination",
+        "skin-oily",
+        "skin-dry"
+      ]
+    },
+    {
+      "brand": "Azarine",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-redness",
+        "concern-dark-spots"
+      ],
+      "description": "Pelembap gel ringan untuk membantu menjaga kelembapan dan kenyamanan kulit berminyak yang rentan berjerawat.",
+      "how_to_use": "Oleskan merata ke wajah dan leher setelah serum pada pagi dan malam hari.",
+      "id": "local-azarine-pure-radiance-barrier-moisturizer",
+      "image_url": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/medium/catalog-image/104/MTA-180550479/no-brand_azarine-pure-radiance-barrier-moisturizer-30gr_full01.jpg",
+      "ingredient_ids": [
+        "ing-ceramide",
+        "ing-panthenol"
+      ],
+      "key_ingredients": [
+        "Ceramide 3",
+        "Panthenol",
+        "Jeju Green Tea Water"
+      ],
+      "name": "Pure Radiance Barrier Moisturizer",
+      "price_idr": 64000,
+      "product_type": "moisturizer",
+      "source_url": "https://www.tokopedia.com/farmaku/azarine-pure-radiance-barrier-moisturizer-30-gr-pelembab-wajah",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "Azarine",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-redness"
+      ],
+      "description": "Sunscreen gel ringan untuk membantu melindungi kulit dari paparan sinar matahari tanpa rasa lengket berlebih.",
+      "how_to_use": "Oleskan secukupnya sebagai langkah terakhir skincare pagi hari, sekitar 15 menit sebelum beraktivitas di luar ruangan, dan ulangi sesuai kebutuhan.",
+      "id": "local-azarine-hydrasoothe-sunscreen-gel-spf-45",
+      "image_url": "https://cdn.beautyhaul.com/assets/uploads/products/thumbs/400x400/AZR-SSC-00072.000_50ml_.webp",
+      "ingredient_ids": [],
+      "key_ingredients": [
+        "Propolis",
+        "Aloe Vera",
+        "Green Tea",
+        "Pomegranate Extract"
+      ],
+      "name": "Hydrasoothe Sunscreen Gel SPF 45 PA++++",
+      "price_idr": 65000,
+      "product_type": "sunscreen",
+      "source_url": "https://azarinecosmetic.com/product/[nailoong-edition]-[gel]-azarine-hydrasoothe-sunscreen-gel-spf45-pa-50ml-[lolos-uji-invivo-invitro]-chemical-sunscreen-all-skin-types",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Azarine",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-pores",
+        "concern-dark-spots",
+        "concern-acne"
+      ],
+      "description": "Toner eksfoliasi lembut untuk pemula yang membantu mengangkat sel kulit mati dan merawat tekstur kulit.",
+      "how_to_use": "Usapkan lembut ke wajah yang sudah dibersihkan pada malam hari, mulai 2-3 kali seminggu, dan gunakan sunscreen keesokan paginya.",
+      "id": "local-azarine-daily-beginner-exfoliating-toner",
+      "image_url": "https://bimg.akulaku.net/goods/spu/d2c473275e51480a8fd2dc39e6d4ceb49721.jpg?w=726&q=80&fit=1",
+      "ingredient_ids": [
+        "ing-salicylic-acid",
+        "ing-hyaluronic-acid"
+      ],
+      "key_ingredients": [
+        "Lactic Acid",
+        "Salicylic Acid",
+        "Potassium Azeloyl Diglycinate",
+        "Sodium Hyaluronate"
+      ],
+      "name": "Daily Beginner Exfoliating Toner",
+      "price_idr": 69000,
+      "product_type": "exfoliator",
+      "source_url": "https://azarinecosmetic.com/product/azarine-toner-for-all-skin-types-%5B90ml%5D-untuk-kulit-kusam-kombinasi-anti-aging-berminyak-berjerawat",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-combination",
+        "skin-oily",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "Azarine",
+      "category": "skincare",
+      "concerns": [
+        "concern-pores",
+        "concern-acne"
+      ],
+      "description": "Masker gel khusus area berkomedo untuk membantu mengangkat kotoran dan komedo dengan bantuan kertas khusus.",
+      "how_to_use": "Oleskan pada area berkomedo, tempelkan kertas khusus, diamkan 3-5 menit, lalu angkat perlahan dan bersihkan sisa produk.",
+      "id": "local-azarine-blackhead-remover-mask",
+      "image_url": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/medium//97/MTA-57801453/azarine_azarine-blackhead-remover-mask-7ml_full01.jpg",
+      "ingredient_ids": [
+        "ing-centella"
+      ],
+      "key_ingredients": [
+        "Centella Asiatica Extract",
+        "Aloe Vera",
+        "Mugwort",
+        "Royal Jelly Extract"
+      ],
+      "name": "Blackhead Remover Mask",
+      "price_idr": 50000,
+      "product_type": "face mask",
+      "source_url": "https://azarinecosmetic.com/products?pages=3",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Azarine",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-redness",
+        "concern-dark-spots"
+      ],
+      "description": "Serum totol untuk membantu merawat area kulit yang sedang berjerawat dan menyamarkan tampilan bekasnya.",
+      "how_to_use": "Totolkan tipis hanya pada area berjerawat setelah membersihkan wajah, gunakan pagi dan/atau malam hari sesuai kebutuhan.",
+      "id": "local-azarine-acne-spot-serum",
+      "image_url": "https://down-id.img.susercontent.com/file/id-11134207-7r98p-lyg5y3ruh2qwbe@resize_w423_nl.webp",
+      "ingredient_ids": [
+        "ing-centella"
+      ],
+      "key_ingredients": [
+        "Succinic Acid",
+        "Cinnamon Bark Extract",
+        "Centella Asiatica Extract",
+        "Arbutin"
+      ],
+      "name": "Acne Spot Serum",
+      "price_idr": 29500,
+      "product_type": "spot treatment",
+      "source_url": "https://guardianindonesia.co.id/azarine-acne-spot-serum-20ml.html",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "Azarine",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness",
+        "concern-dull"
+      ],
+      "description": "Lip balm bening ber-SPF untuk membantu melembapkan bibir sekaligus melindunginya dari paparan sinar matahari.",
+      "how_to_use": "Oleskan merata ke bibir sebelum beraktivitas di luar ruangan dan ulangi setelah makan, minum, atau sesuai kebutuhan.",
+      "id": "local-azarine-glowkiss-sunscreen-lip-balm-spf-35",
+      "image_url": "https://bimg.akulaku.net/goods/spu/3baf7439397147768015dd2dfd0c7a012194.jpeg",
+      "ingredient_ids": [
+        "ing-ceramide",
+        "ing-peptide",
+        "ing-vitamin-c"
+      ],
+      "key_ingredients": [
+        "Ceramide NP",
+        "Peptide",
+        "Vitamin C"
+      ],
+      "name": "Glowkiss Sunscreen Lip Balm SPF 35 PA+++ (01 Sunny Dew)",
+      "price_idr": 69000,
+      "product_type": "lip balm",
+      "source_url": "https://journal.sociolla.com/article/rekomendasi-lip-sunscreen-ugc-2026",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "NPURE",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-redness",
+        "concern-pores"
+      ],
+      "description": "Pembersih wajah gel ringan dengan centella untuk mengangkat kotoran dan minyak sambil menjaga kulit terasa segar.",
+      "how_to_use": "Pijat lembut pada wajah basah lalu bilas hingga bersih, gunakan pagi dan malam.",
+      "id": "local-npure-centella-asiatica-face-wash",
+      "image_url": "https://cdn.shopify.com/s/files/1/0550/8205/7898/files/CICA_Template_SKU-04.jpg?v=1784538410",
+      "ingredient_ids": [
+        "ing-centella",
+        "ing-niacinamide",
+        "ing-salicylic-acid"
+      ],
+      "key_ingredients": [
+        "Centella Asiatica",
+        "Niacinamide",
+        "Salicylic Acid"
+      ],
+      "name": "Centella Asiatica Face Wash",
+      "price_idr": 81000,
+      "product_type": "cleanser",
+      "source_url": "https://npureofficial.id/products/npure-face-wash-foam-centella-asiatica-cica-series",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "NPURE",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-redness",
+        "concern-dark-spots"
+      ],
+      "description": "Toner hidrasi dengan daun centella untuk membantu kulit terasa lembap, segar, dan lebih tenang setelah dibersihkan.",
+      "how_to_use": "Tuang ke kapas atau telapak tangan, lalu tepuk lembut ke wajah dan leher pagi dan malam.",
+      "id": "local-npure-acne-face-toner-centella-asiatica",
+      "image_url": "https://cdn.shopify.com/s/files/1/0550/8205/7898/files/CICA_Template_SKU-02.jpg?v=1784518832",
+      "ingredient_ids": [
+        "ing-centella",
+        "ing-niacinamide",
+        "ing-salicylic-acid"
+      ],
+      "key_ingredients": [
+        "Centella Asiatica",
+        "Niacinamide",
+        "Salicylic Acid",
+        "Tranexamic Acid"
+      ],
+      "name": "Acne Face Toner Centella Asiatica 150ml",
+      "price_idr": 90000,
+      "product_type": "toner",
+      "source_url": "https://npureofficial.id/products/npure-face-toner-centella-asiatica-cica-series",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "NPURE",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-redness",
+        "concern-pores"
+      ],
+      "description": "Serum ringan untuk kulit rentan berjerawat yang membantu merawat tekstur, minyak berlebih, dan tampilan kemerahan.",
+      "how_to_use": "Teteskan secukupnya dan ratakan perlahan ke wajah pagi dan malam setelah toner.",
+      "id": "local-npure-anti-acne-biome-serum",
+      "image_url": "https://cdn.shopify.com/s/files/1/0550/8205/7898/files/CICA_Template_SKU-01.jpg?v=1784190882",
+      "ingredient_ids": [
+        "ing-centella",
+        "ing-salicylic-acid",
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Cica Madecassoside",
+        "Salicylic Acid",
+        "Niacinamide"
+      ],
+      "name": "Anti Acne Biome Serum",
+      "price_idr": 90000,
+      "product_type": "serum",
+      "source_url": "https://npureofficial.id/products/npure-anti-acne-biome-serum-serum-anti-jerawat",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "NPURE",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots"
+      ],
+      "description": "Serum pencerah dengan licorice dan niacinamide untuk membantu kulit kusam tampak lebih cerah dan merata.",
+      "how_to_use": "Aplikasikan pada wajah dan leher setelah toner pada pagi dan malam hari.",
+      "id": "local-npure-licorice-potion-of-light-serum",
+      "image_url": "https://cdn.shopify.com/s/files/1/0550/8205/7898/files/LICORICE_Template_SKU-01.jpg?v=1784278304",
+      "ingredient_ids": [
+        "ing-peptide",
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Licorice Extract",
+        "Crystalide Peptide",
+        "Niacinamide"
+      ],
+      "name": "Licorice Potion of Light Serum",
+      "price_idr": 90000,
+      "product_type": "serum",
+      "source_url": "https://npureofficial.id/products/npure-licorice-potion-of-light-serum",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "NPURE",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-redness",
+        "concern-dryness"
+      ],
+      "description": "Pelembap gel dengan centella dan ceramide untuk menjaga kelembapan kulit rentan berjerawat tanpa terasa berat.",
+      "how_to_use": "Ratakan pada wajah dan leher pagi dan malam setelah toner dan serum.",
+      "id": "local-npure-centella-asiatica-acne-clear-barrier-moisturizer",
+      "image_url": "https://cdn.shopify.com/s/files/1/0550/8205/7898/files/CICA_Template_SKU-03.jpg?v=1784192448",
+      "ingredient_ids": [
+        "ing-centella",
+        "ing-ceramide"
+      ],
+      "key_ingredients": [
+        "Centella Asiatica",
+        "5X Ceramide Complex"
+      ],
+      "name": "Centella Asiatica Acne Clear Barrier Moisturizer",
+      "price_idr": 90000,
+      "product_type": "moisturizer",
+      "source_url": "https://npureofficial.id/products/npure-centella-asiatica-acne-clear-barrier-moisturizer",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "NPURE",
+      "category": "skincare",
+      "concerns": [
+        "concern-aging",
+        "concern-dull",
+        "concern-dryness"
+      ],
+      "description": "Pelembap bertekstur bounce dengan calendula dan peptide untuk membantu kulit terasa lembap, halus, dan kenyal.",
+      "how_to_use": "Oleskan merata pada wajah dan leher pagi dan malam setelah toner dan serum.",
+      "id": "local-npure-marigold-memory-bounce-moisturizer",
+      "image_url": "https://cdn.shopify.com/s/files/1/0550/8205/7898/files/MARIGOLD_Template_SKU-03.jpg?v=1784534810",
+      "ingredient_ids": [
+        "ing-peptide",
+        "ing-vitamin-c",
+        "ing-niacinamide",
+        "ing-panthenol"
+      ],
+      "key_ingredients": [
+        "Calendula Flower Extract",
+        "5X Peptides",
+        "Vitamin C",
+        "Niacinamide",
+        "Panthenol"
+      ],
+      "name": "Marigold Memory Bounce Moisturizer",
+      "price_idr": 90000,
+      "product_type": "moisturizer",
+      "source_url": "https://npureofficial.id/products/npure-marigold-memory-bounce-moisturizer",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "NPURE",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-redness"
+      ],
+      "description": "Tabir surya bertekstur ringan dengan hasil matte dan centella untuk perlindungan harian dari sinar UVA dan UVB.",
+      "how_to_use": "Aplikasikan merata ke wajah dan leher 30 menit sebelum beraktivitas, lalu ulangi tiap 2-3 jam saat dibutuhkan.",
+      "id": "local-npure-cica-beat-the-sun-matte-sunscreen",
+      "image_url": "https://cdn.shopify.com/s/files/1/0550/8205/7898/files/SUNSCREEN_Template_SKU-02.jpg?v=1784193121",
+      "ingredient_ids": [
+        "ing-centella"
+      ],
+      "key_ingredients": [
+        "Centella Asiatica",
+        "Trehalose"
+      ],
+      "name": "Cica Beat The Sun Matte SPF 50+ PA++++",
+      "price_idr": 71000,
+      "product_type": "sunscreen",
+      "source_url": "https://npureofficial.id/products/npure-sunscreen-cica-beat-the-sun-matte-sunscreen-jerawat",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "NPURE",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-redness"
+      ],
+      "description": "Perawatan totol untuk area berjerawat dengan centella, niacinamide, dan salicylic acid yang membantu kulit tampak lebih tenang.",
+      "how_to_use": "Aplikasikan tipis hanya pada area berjerawat di akhir rutinitas pagi atau malam.",
+      "id": "local-npure-acne-spot-treatment",
+      "image_url": "https://cdn.shopify.com/s/files/1/0550/8205/7898/files/CICA_Template_SKU-18.jpg?v=1784538136",
+      "ingredient_ids": [
+        "ing-centella",
+        "ing-niacinamide",
+        "ing-salicylic-acid"
+      ],
+      "key_ingredients": [
+        "Centella Asiatica",
+        "Niacinamide",
+        "Salicylic Acid"
+      ],
+      "name": "Acne Spot Treatment",
+      "price_idr": 62000,
+      "product_type": "spot treatment",
+      "source_url": "https://npureofficial.id/products/npure-dark-spot-treatment",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "NPURE",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-pores",
+        "concern-dull"
+      ],
+      "description": "Masker clay dengan centella dan kaolin untuk membantu mengangkat minyak berlebih serta membuat pori terasa lebih bersih.",
+      "how_to_use": "Oleskan merata, diamkan 10-15 menit hingga setengah kering, lalu bilas; gunakan 2-3 kali seminggu.",
+      "id": "local-npure-centella-asiatica-acne-clear-chocomint-clay-mask",
+      "image_url": "https://cdn.shopify.com/s/files/1/0550/8205/7898/files/CICA_Template_SKU-06.jpg?v=1784538523",
+      "ingredient_ids": [
+        "ing-centella",
+        "ing-niacinamide",
+        "ing-hyaluronic-acid"
+      ],
+      "key_ingredients": [
+        "Centella Asiatica",
+        "Niacinamide",
+        "Sodium Hyaluronate",
+        "Bentonite",
+        "Kaolin"
+      ],
+      "name": "Centella Asiatica Acne Clear Chocomint Clay Mask",
+      "price_idr": 80000,
+      "product_type": "face mask",
+      "source_url": "https://npureofficial.id/products/npure-cica-chocomint-clay-mask",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "NPURE",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-pores"
+      ],
+      "description": "Pad eksfoliasi bertekstur dengan AHA, BHA, dan PHA untuk membantu mengangkat sel kulit mati secara lembut.",
+      "how_to_use": "Usapkan lembut pada wajah dan leher setelah dibersihkan, hindari area mata, dan tidak perlu dibilas.",
+      "id": "local-npure-licorice-light-up-brightening-pad",
+      "image_url": "https://cdn.shopify.com/s/files/1/0550/8205/7898/files/LICORICE_Template_SKU-05.jpg?v=1784534513",
+      "ingredient_ids": [
+        "ing-niacinamide",
+        "ing-peptide"
+      ],
+      "key_ingredients": [
+        "Licorice Extract",
+        "Niacinamide",
+        "AHA",
+        "BHA",
+        "PHA"
+      ],
+      "name": "Licorice Light Up Brightening Pad",
+      "price_idr": 89000,
+      "product_type": "exfoliator",
+      "source_url": "https://npureofficial.id/products/npure-licorice-light-up-brightening-pad",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Whitelab",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-pores",
+        "concern-redness"
+      ],
+      "description": "Pembersih wajah untuk membantu mengangkat minyak berlebih dan kotoran pada kulit yang rentan berjerawat.",
+      "how_to_use": "Basahi wajah, busakan di tangan, pijat lembut ke wajah, lalu bilas hingga bersih pagi dan malam hari.",
+      "id": "local-whitelab-acne-care-facial-wash",
+      "image_url": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/medium/catalog-image/109/MTA-183892654/whitelab_whitelab_acne_care_facial_wash_-_sabun_cuci_muka_untuk_kulit_jerawat_kontrol_minyak_berlebih_anti_bakteri_dengan_mugwort-_tea_tree_full01_sxwutmca.webp",
+      "ingredient_ids": [
+        "ing-salicylic-acid"
+      ],
+      "key_ingredients": [
+        "BHA",
+        "Mugwort",
+        "Tea Tree"
+      ],
+      "name": "Acne Care Facial Wash",
+      "price_idr": 47000,
+      "product_type": "cleanser",
+      "source_url": "https://www.whitelab.co.id/en/all-product/50-whitelab-acne-care-facial-wash.html",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "Whitelab",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-pores",
+        "concern-redness"
+      ],
+      "description": "Toner untuk membantu menyegarkan kulit berminyak dan merawat kulit yang rentan berjerawat setelah cleansing.",
+      "how_to_use": "Tuangkan secukupnya ke telapak tangan atau kapas, lalu usapkan lembut ke wajah dan leher yang sudah dibersihkan.",
+      "id": "local-whitelab-acne-toner",
+      "image_url": "https://images.tokopedia.net/img/cache/700/VqbcmM/2021/9/29/5160e3b2-6fdf-4657-83f5-38f06387f45f.jpg",
+      "ingredient_ids": [
+        "ing-salicylic-acid"
+      ],
+      "key_ingredients": [
+        "BHA",
+        "Mugwort",
+        "Tea Tree"
+      ],
+      "name": "Acne Toner",
+      "price_idr": 58000,
+      "product_type": "toner",
+      "source_url": "https://www.whitelab.co.id/en/all-product/23-whitelab-acne-toner.html",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "Whitelab",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness",
+        "concern-dull"
+      ],
+      "description": "Essence ringan untuk membantu memberi hidrasi ekstra dan membuat kulit terasa lebih lembap serta kenyal.",
+      "how_to_use": "Aplikasikan secukupnya ke wajah dan leher setelah toner dan sebelum serum, pagi dan malam hari, lalu tepuk ringan hingga meresap.",
+      "id": "local-whitelab-hydrating-face-essence",
+      "image_url": "https://akcdn.detik.net.id/community/media/visual/2021/05/18/whitelab-hydrating-face-essensewhitelabcoif.jpeg?w=620&q=90",
+      "ingredient_ids": [
+        "ing-hyaluronic-acid"
+      ],
+      "key_ingredients": [
+        "Galactomyces Ferment Filtrate",
+        "Hyaluronate"
+      ],
+      "name": "Hydrating Face Essence",
+      "price_idr": 68000,
+      "product_type": "essence",
+      "source_url": "https://www.whitelab.co.id/en/all-product/15-whitelab-hydrating-face-essence.html",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Whitelab",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-redness"
+      ],
+      "description": "Serum niacinamide untuk membantu merawat kulit kusam, menjaga kelembapan, dan menyeimbangkan tampilan minyak berlebih.",
+      "how_to_use": "Oleskan 2-4 tetes merata ke wajah setelah toner atau essence, pagi dan malam hari.",
+      "id": "local-whitelab-n5-dose-brightening-serum",
+      "image_url": "https://www.gogobli.com/produk/whitelab/264052_whitelab_n5_dose_brightening_serum_20ml.jpg",
+      "ingredient_ids": [
+        "ing-niacinamide",
+        "ing-hyaluronic-acid"
+      ],
+      "key_ingredients": [
+        "Niacinamide 5%",
+        "HyaluComplex-10",
+        "Marine Collagen"
+      ],
+      "name": "N5-Dose+ Brightening Serum - Niacinamide 5%",
+      "price_idr": 66000,
+      "product_type": "serum",
+      "source_url": "https://www.whitelab.co.id/en/all-product/27-whitelab-n5-dose-brightening-serum-niacinamide.html",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Whitelab",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-aging"
+      ],
+      "description": "Serum turunan vitamin C untuk membantu merawat kulit kusam dan menyamarkan tampilan noda gelap.",
+      "how_to_use": "Oleskan 2-4 tetes merata ke wajah pagi dan malam hari, lalu lanjutkan dengan moisturizer dan sunscreen di pagi hari.",
+      "id": "local-whitelab-glow-booster-c-dose-serum",
+      "image_url": "https://incidecoder-content.storage.googleapis.com/7c517ace-2152-4eaa-a249-999f9f1f4b1e/products/whitelab-glow-booster-c-dose-serum/whitelab-glow-booster-c-dose-serum_front_photo_original.jpeg",
+      "ingredient_ids": [
+        "ing-vitamin-c"
+      ],
+      "key_ingredients": [
+        "EAA 2%",
+        "Nio-VCS 1.5%",
+        "Ferulic Acid"
+      ],
+      "name": "Glow Booster C-Dose+ Serum",
+      "price_idr": 99000,
+      "product_type": "serum",
+      "source_url": "https://guardianindonesia.co.id/whitelab-glow-booster-c-dose-srm-20ml.html",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Whitelab",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness",
+        "concern-redness",
+        "concern-aging"
+      ],
+      "description": "Pelembap gel ringan untuk membantu mengunci kelembapan dan merawat kenyamanan skin barrier.",
+      "how_to_use": "Oleskan ke wajah dan leher pada pagi hari sebelum sunscreen dan pada malam hari sebagai langkah terakhir.",
+      "id": "local-whitelab-cera-mug-barrier-moisturizing-gel",
+      "image_url": "https://akcdn.detik.net.id/community/media/visual/2022/01/11/skincare-lokalfoto-whitelabcoid.jpeg?w=620&q=90",
+      "ingredient_ids": [
+        "ing-ceramide",
+        "ing-hyaluronic-acid"
+      ],
+      "key_ingredients": [
+        "Ceramide-4",
+        "Mugwort",
+        "Marine Collagen",
+        "HyaluComplex-10"
+      ],
+      "name": "Cera-Mug Barrier Moisturizing Gel",
+      "price_idr": 86000,
+      "product_type": "moisturizer",
+      "source_url": "https://www.whitelab.co.id/en/all-product/40-whitelab-cera-mug-barrier-moisturizing-gel.html",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Whitelab",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-redness"
+      ],
+      "description": "Sunscreen gel untuk membantu melindungi kulit dari paparan UVA, UVB, dan blue light dalam aktivitas harian.",
+      "how_to_use": "Oleskan sebanyak dua ruas jari ke wajah dan leher sebagai langkah terakhir skincare pagi, tunggu meresap sebelum terpapar matahari, dan ulangi sesuai kebutuhan.",
+      "id": "local-whitelab-uv-shield-tank-sunscreen-gel-spf-50",
+      "image_url": "https://image.astronauts.cloud/product-images/2024/1/sunscreen1_43a7d495-6dba-4ba8-81e0-15efc2b8e026_900x900.jpg",
+      "ingredient_ids": [
+        "ing-niacinamide",
+        "ing-hyaluronic-acid"
+      ],
+      "key_ingredients": [
+        "Niacinamide 2%",
+        "Hyaluronic Acid",
+        "Raykami"
+      ],
+      "name": "UV Shield Tank Sunscreen Gel SPF 50++ PA++++",
+      "price_idr": 76000,
+      "product_type": "sunscreen",
+      "source_url": "https://www.whitelab.co.id/en/all-product/39-whitelab-uv-shield-tank-sunscreen-gel-spf-50-pa.html",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Whitelab",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-pores",
+        "concern-acne",
+        "concern-dark-spots"
+      ],
+      "description": "Toner eksfoliasi untuk membantu mengangkat sel kulit mati dan membersihkan tampilan pori yang tersumbat.",
+      "how_to_use": "Usapkan lembut ke wajah dan leher yang sudah dibersihkan pada malam hari, maksimal 3-4 kali seminggu, dan gunakan sunscreen keesokan paginya.",
+      "id": "local-whitelab-exfoliating-toner",
+      "image_url": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full//catalog-image/94/MTA-143194503/brd-45022_whitelab-exfoliating-toner_full01-6b6ebf66.jpg",
+      "ingredient_ids": [
+        "ing-glycolic-acid",
+        "ing-salicylic-acid"
+      ],
+      "key_ingredients": [
+        "AHA 6%",
+        "BHA 1%",
+        "PHA 0.1%"
+      ],
+      "name": "Exfoliating Toner",
+      "price_idr": 58000,
+      "product_type": "exfoliator",
+      "source_url": "https://www.whitelab.co.id/en/all-product/24-whitelab-exfoliating-toner.html",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-combination",
+        "skin-oily"
+      ]
+    },
+    {
+      "brand": "Whitelab",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-redness",
+        "concern-pores",
+        "concern-dull"
+      ],
+      "description": "Masker gel bilas untuk membantu menenangkan kulit kemerahan dan membersihkan minyak berlebih hingga ke pori.",
+      "how_to_use": "Oleskan ke wajah bersih menghindari mata dan bibir, diamkan 15 menit, bilas hingga bersih, gunakan 2-3 kali seminggu.",
+      "id": "local-whitelab-heartleaf-skin-purifying-gel-mask",
+      "image_url": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/medium//99/MTA-35803772/whitelab_whitelab_-_heartleaf_skin_purifying_gel_mask_full03_jd6zy4hi.jpg",
+      "ingredient_ids": [
+        "ing-salicylic-acid"
+      ],
+      "key_ingredients": [
+        "Heartleaf",
+        "BHA",
+        "Allantoin"
+      ],
+      "name": "Heartleaf Skin Purifying Gel Mask",
+      "price_idr": 76000,
+      "product_type": "face mask",
+      "source_url": "https://www.whitelab.co.id/en/all-product/32-whitelab-heartleaf-skin-purifying-gel-mask.html",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "Whitelab",
+      "category": "skincare",
+      "concerns": [
+        "concern-aging",
+        "concern-dull",
+        "concern-dryness"
+      ],
+      "description": "Krim mata untuk membantu melembapkan area sekitar mata dan menyamarkan tampilan garis halus serta area gelap.",
+      "how_to_use": "Oleskan tipis dan lembut di area sekitar mata pagi dan malam hari, hindari kontak langsung dengan mata.",
+      "id": "local-whitelab-eye-cream",
+      "image_url": "https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full//99/MTA-40765517/whitelab_whitelab_eye_cream_copper_tripeptide_-_beta_glucan_-10ml-_full01_elgg15ns.jpg",
+      "ingredient_ids": [
+        "ing-peptide",
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "PeptideComplex-9",
+        "Caffeine",
+        "Niacinamide"
+      ],
+      "name": "Eye Cream",
+      "price_idr": 76000,
+      "product_type": "eye cream",
+      "source_url": "https://www.whitelab.co.id/en/all-product/21-whitelab-eye-cream.html",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "True to Skin",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-redness",
+        "concern-dryness"
+      ],
+      "description": "Pembersih wajah gel lembut dengan matcha dan oat untuk mengangkat kotoran tanpa membuat kulit terasa kering.",
+      "how_to_use": "Pijat lembut pada wajah basah lalu bilas hingga bersih, gunakan pagi dan malam.",
+      "id": "local-true-to-skin-matcha-oat-gentle-cleanser",
+      "image_url": "https://akcdn.detik.net.id/community/media/visual/2022/05/23/matcha-oat-gentle-cleanser-foto-instagramcomtruetoskinofficial.jpeg?w=620&q=90",
+      "ingredient_ids": [
+        "ing-panthenol"
+      ],
+      "key_ingredients": [
+        "Matcha",
+        "Oat Extract",
+        "Heartleaf",
+        "Licorice",
+        "Panthenol"
+      ],
+      "name": "Matcha Oat Gentle Cleanser",
+      "price_idr": 95000,
+      "product_type": "cleanser",
+      "source_url": "https://www.truetoskin.com/products/718996/true-to-skin-matcha-oat-gentle-cleanser-__-sabun-cuci-muka-semua-jenis-kulit",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "True to Skin",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-redness",
+        "concern-dryness"
+      ],
+      "description": "Essence toner bertekstur ringan dengan mugwort dan centella untuk memberi hidrasi serta membantu kulit terasa tenang.",
+      "how_to_use": "Tuang beberapa tetes ke telapak tangan lalu tepuk lembut ke wajah dan leher hingga meresap.",
+      "id": "local-true-to-skin-mugwort-cica-essence-toner",
+      "image_url": "https://akcdn.detik.net.id/community/media/visual/2021/09/17/true-to-skin-mugwort-cica-essence-toner-foto-instagramcomtruetoskinofficial.jpeg?w=620&q=90",
+      "ingredient_ids": [
+        "ing-centella",
+        "ing-panthenol",
+        "ing-hyaluronic-acid"
+      ],
+      "key_ingredients": [
+        "Mugwort",
+        "Centella Asiatica",
+        "Panthenol",
+        "Sodium Hyaluronate"
+      ],
+      "name": "Mugwort Cica Essence Toner",
+      "price_idr": 105000,
+      "product_type": "essence",
+      "source_url": "https://reviews.femaledaily.com/products/cleanser/toner/true-to-skin/mugwort-cica-essence-toner",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "True to Skin",
+      "category": "skincare",
+      "concerns": [
+        "concern-aging",
+        "concern-dull"
+      ],
+      "description": "Serum bakuchiol ringan untuk membantu kulit terasa lebih halus dan merawat tampilan garis halus.",
+      "how_to_use": "Aplikasikan 2-3 tetes setelah toner, lalu tepuk lembut hingga meresap sebelum pelembap.",
+      "id": "local-true-to-skin-bakuchiol-skin-smoothing-serum",
+      "image_url": "https://image.popbela.com/post/20251205/upload_dc0c0b68bdd110295188d94fa2ea9428_301d81d2-77cb-4d36-87e9-485595578a41.png",
+      "ingredient_ids": [],
+      "key_ingredients": [
+        "Bakuchiol",
+        "PHA"
+      ],
+      "name": "Bakuchiol Skin Smoothing Serum",
+      "price_idr": 115000,
+      "product_type": "serum",
+      "source_url": "https://nihonmart.id/true-to-skin-bakuchiol-anti-aging-serum-20ml",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "True to Skin",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-pores",
+        "concern-acne"
+      ],
+      "description": "Serum cair dengan niacinamide dan tranexamic acid untuk membantu kulit kusam tampak lebih cerah dan merata.",
+      "how_to_use": "Teteskan secukupnya setelah toner dan ratakan ke wajah pagi atau malam sebelum pelembap.",
+      "id": "local-true-to-skin-niacinamide-txa-brightening-serum",
+      "image_url": "https://image.popbela.com/post/20250211/ab4fdd9ff60a6b949f7a0af372285621.png",
+      "ingredient_ids": [
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Niacinamide",
+        "Tranexamic Acid",
+        "Zinc",
+        "Allantoin"
+      ],
+      "name": "Niacinamide TXA Brightening Serum",
+      "price_idr": 89000,
+      "product_type": "serum",
+      "source_url": "https://nihonmart.id/true-to-skin-niacinamide-brightening-serum-20ml",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "True to Skin",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-aging"
+      ],
+      "description": "Serum vitamin C yang kadarnya dapat disesuaikan untuk membantu kulit tampak cerah, lembap, dan segar.",
+      "how_to_use": "Gunakan 3-4 tetes pada wajah bersih pagi atau malam, lalu lanjutkan pelembap dan tabir surya pada pagi hari.",
+      "id": "local-true-to-skin-glo-c-booster-serum",
+      "image_url": "https://akcdn.detik.net.id/community/media/visual/2022/03/31/serum-vitamin-cfoto-instagramcomtruetoskinofficial.jpeg?w=620&q=90",
+      "ingredient_ids": [
+        "ing-vitamin-c",
+        "ing-hyaluronic-acid"
+      ],
+      "key_ingredients": [
+        "Vitamin C",
+        "Alpha Arbutin",
+        "Hyaluronic Acid",
+        "Calendula"
+      ],
+      "name": "Glo-C Booster Serum",
+      "price_idr": 150500,
+      "product_type": "serum",
+      "source_url": "https://nihonmart.id/true-to-skin-glo-c-booster-serum-15ml",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "True to Skin",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness",
+        "concern-redness",
+        "concern-aging",
+        "concern-acne"
+      ],
+      "description": "Pelembap gel-cream ringan dengan mugwort, hyaluronate, dan peptide untuk menjaga kulit tetap lembap dan halus.",
+      "how_to_use": "Ambil secukupnya dan ratakan ke wajah pagi dan malam sebagai pelembap.",
+      "id": "local-true-to-skin-mugwort-tripeptide-moisturizer-gel-cream",
+      "image_url": "https://akcdn.detik.net.id/community/media/visual/2021/09/17/true-to-skin-mugwort-tripeptide-moisturizer-gel-cream-foto-instagramcomtruetoskinofficial.jpeg?w=620&q=90",
+      "ingredient_ids": [
+        "ing-hyaluronic-acid",
+        "ing-peptide"
+      ],
+      "key_ingredients": [
+        "Mugwort",
+        "Sodium Hyaluronate",
+        "Palmitoyl Pentapeptide-4",
+        "Tetrapeptide-44"
+      ],
+      "name": "Mugwort Tripeptide Moisturizer Gel Cream",
+      "price_idr": 116000,
+      "product_type": "moisturizer",
+      "source_url": "https://nihonmart.id/true-to-skin-mugwort-tripeptide-moisturizer-gel-cream-30g",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "True to Skin",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness",
+        "concern-redness"
+      ],
+      "description": "Krim pelembap dengan azulene, oat, dan ceramide untuk membantu kulit kering terasa lembap dan lebih tenang.",
+      "how_to_use": "Totolkan ke beberapa titik wajah lalu usap lembut hingga merata sampai leher.",
+      "id": "local-true-to-skin-azulene-oat-barrier-cream",
+      "image_url": "https://akcdn.detik.net.id/community/media/visual/2022/10/17/true-to-skin-azulene-oat-barrier-moisturizer-cream-foto-shopeecoid.jpeg?w=620&q=90",
+      "ingredient_ids": [
+        "ing-ceramide"
+      ],
+      "key_ingredients": [
+        "Azulene",
+        "Oat Extract",
+        "Ceramide"
+      ],
+      "name": "Azulene Oat Barrier Cream",
+      "price_idr": 116000,
+      "product_type": "moisturizer",
+      "source_url": "https://reviews.femaledaily.com/products/moisturizer/cream-1/true-to-skin/azulene-oat-barrier-cream",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "True to Skin",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-redness"
+      ],
+      "description": "Tabir surya gel ultra ringan dengan matcha dan cica untuk perlindungan harian tanpa whitecast yang mengganggu.",
+      "how_to_use": "Oleskan merata pada wajah 15 menit sebelum beraktivitas di luar ruangan dan ulangi sesuai kebutuhan.",
+      "id": "local-true-to-skin-sunfriends-sunscreen-gel-spf-50-pa",
+      "image_url": "https://d2kchovjbwl1tk.cloudfront.net/vendor/11744/product/sunscreen_1755681917649.png",
+      "ingredient_ids": [
+        "ing-centella"
+      ],
+      "key_ingredients": [
+        "Matcha",
+        "Centella Asiatica",
+        "Betaine"
+      ],
+      "name": "Sunfriends Sunscreen Gel SPF 50 PA++++",
+      "price_idr": 95000,
+      "product_type": "sunscreen",
+      "source_url": "https://www.truetoskin.com/products/706939/true-to-skin-sunfriends-sunscreen-gel-spf-50-pa%2B%2B%2B%2B",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "True to Skin",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-redness",
+        "concern-dryness",
+        "concern-pores"
+      ],
+      "description": "Masker gel bilas dengan mugwort, teh hijau, dan daun teratai untuk memberi hidrasi dan sensasi sejuk pada kulit.",
+      "how_to_use": "Oleskan merata pada wajah bersih, diamkan 15-20 menit, lalu bilas hingga bersih.",
+      "id": "local-true-to-skin-supple-dream-gel-mask",
+      "image_url": "https://akcdn.detik.net.id/community/media/visual/2023/05/18/true-to-skin-gel-mask-foto-shopeecoid.jpeg?w=620&q=90",
+      "ingredient_ids": [],
+      "key_ingredients": [
+        "Mugwort",
+        "Green Tea",
+        "Lotus Leaf",
+        "Betaine Salicylate",
+        "Allantoin"
+      ],
+      "name": "Supple Dream Gel Mask",
+      "price_idr": 80000,
+      "product_type": "face mask",
+      "source_url": "https://www.tokopedia.com/nihonmart/true-to-skin-supple-dream-gel-mask-50g",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "True to Skin",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-redness"
+      ],
+      "description": "Gel totol transparan dengan centella, propolis, dan salicylic acid untuk merawat area kulit yang berjerawat.",
+      "how_to_use": "Aplikasikan tipis hanya pada titik berjerawat setelah wajah dibersihkan.",
+      "id": "local-true-to-skin-acne-spot-saviour",
+      "image_url": "https://cdn-brilio-net.akamaized.net/webp/real/2023/06/21/2055051/1000xauto-jerawat-minder-balik.jpeg",
+      "ingredient_ids": [
+        "ing-centella",
+        "ing-salicylic-acid"
+      ],
+      "key_ingredients": [
+        "Centella Asiatica Leaf Water",
+        "Propolis Extract",
+        "Salicylic Acid",
+        "Succinic Acid"
+      ],
+      "name": "Acne Spot Saviour",
+      "price_idr": 75000,
+      "product_type": "spot treatment",
+      "source_url": "https://nihonmart.id/true-to-skin-acne-spot-saviour-15ml",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "The Originote",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness",
+        "concern-pores"
+      ],
+      "description": "Pembersih wajah berbusa untuk membantu mengangkat kotoran dan minyak berlebih sambil menjaga kulit terasa lembap.",
+      "how_to_use": "Basahi wajah, pijat lembut busa pembersih ke seluruh wajah, lalu bilas dengan air.",
+      "id": "local-the-originote-micellar-foam-cleanser",
+      "image_url": "https://cdn.shopify.com/s/files/1/0626/4219/2524/files/id-11134207-7qul1-lhmwc3edvv1jef.jpg?format=pjpg&v=1704705040",
+      "ingredient_ids": [
+        "ing-ceramide"
+      ],
+      "key_ingredients": [
+        "Amino Acid",
+        "Ceramide",
+        "Kale",
+        "Blueberry",
+        "Raspberry"
+      ],
+      "name": "Micellar Foam Cleanser",
+      "price_idr": 45000,
+      "product_type": "cleanser",
+      "source_url": "https://www.tokopedia.com/crown-beaute/the-originote-micellar-foam-cleanser-100ml-1729713196945279749?extParam=ivf%3Dfalse%26keyword%3Dthe+originote+micellar%26src%3Dsearch",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-normal",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "The Originote",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-pores",
+        "concern-dull"
+      ],
+      "description": "Toner eksfoliasi ringan untuk membantu membersihkan pori, mengontrol minyak, dan membuat tekstur kulit tampak lebih halus.",
+      "how_to_use": "Usapkan secukupnya pada wajah bersih dengan kapas atau telapak tangan, gunakan bertahap pada malam hari dan hindari menggabungkannya dengan eksfoliator lain.",
+      "id": "local-the-originote-h-llow-clarifying-toner",
+      "image_url": "https://cdn.shopify.com/s/files/1/0626/4219/2524/files/id-11134207-7qul4-lhmur52q3904ca_c26194c2-3698-4a37-a2d7-2070bd89ad91.jpg?format=pjpg&v=1702953248",
+      "ingredient_ids": [
+        "ing-glycolic-acid"
+      ],
+      "key_ingredients": [
+        "AHA",
+        "BHA",
+        "PHA",
+        "Willow Bark"
+      ],
+      "name": "H-llow Clarifying Toner",
+      "price_idr": 65000,
+      "product_type": "toner",
+      "source_url": "https://www.tokopedia.com/theoriginote/special-promo-the-originote-h-llow-clarifying-toner-facial-exfoliating-dan-hydrating-toner-penyegar-wajah-dan-mencerahkan-melembutkan-wajah-dengan-acid-aha-bha-pha-glycolic-1729444705784531400",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "The Originote",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness",
+        "concern-redness"
+      ],
+      "description": "Essence toner pelembap untuk membantu menghidrasi kulit dan menjaga kenyamanan skin barrier setelah mencuci wajah.",
+      "how_to_use": "Tepuk lembut secukupnya pada wajah bersih pagi dan malam sebelum serum atau pelembap.",
+      "id": "local-the-originote-ceraluronic-essence-toner",
+      "image_url": "https://cdn.shopify.com/s/files/1/0626/4219/2524/files/id-11134207-7qukz-lhmur52q7gpgee_fd98c07a-7bd3-4ec9-81ca-f54171cce08e.jpg?format=pjpg&v=1702953069",
+      "ingredient_ids": [
+        "ing-ceramide",
+        "ing-hyaluronic-acid"
+      ],
+      "key_ingredients": [
+        "Ceramide",
+        "Hyaluron",
+        "Heartleaf"
+      ],
+      "name": "Ceraluronic Essence Toner",
+      "price_idr": 62000,
+      "product_type": "essence",
+      "source_url": "https://www.tokopedia.com/theoriginote/the-originote-ceraluronic-essence-toner-80ml?extParam=ivf%3Dfalse&src=topads",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-sensitive",
+        "skin-normal",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "The Originote",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots"
+      ],
+      "description": "Serum pencerah untuk membantu kulit kusam tampak lebih cerah dan warna kulit terlihat lebih merata.",
+      "how_to_use": "Oleskan beberapa tetes pada wajah bersih sebelum pelembap, pagi atau malam hari.",
+      "id": "local-the-originote-bright-b3-serum",
+      "image_url": "https://cdn.shopify.com/s/files/1/0626/4219/2524/files/id-11134207-7qul2-lhmwc3ednfmvc8_b820897f-b455-4b4f-a266-5f077fb1f79c.jpg?format=pjpg&v=1702953224",
+      "ingredient_ids": [
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Niacinamide",
+        "Glutathione",
+        "Citrus Blend"
+      ],
+      "name": "Bright B3 Serum",
+      "price_idr": 42000,
+      "product_type": "serum",
+      "source_url": "https://www.beautyhaul.com/blog/5-rekomendasi-serum-di-bawah-50-ribu-dari-the-originote",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-combination",
+        "skin-oily",
+        "skin-dry"
+      ]
+    },
+    {
+      "brand": "The Originote",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-pores",
+        "concern-dark-spots"
+      ],
+      "description": "Serum perawatan jerawat untuk membantu mengontrol minyak dan merawat area kulit yang mudah berjerawat.",
+      "how_to_use": "Oleskan tipis pada wajah bersih atau area berjerawat pada malam hari, mulai beberapa kali seminggu sesuai toleransi kulit.",
+      "id": "local-the-originote-acne-b5-serum",
+      "image_url": "https://cdn.shopify.com/s/files/1/0626/4219/2524/files/id-11134207-7qukx-lhmur52qa9uc5e_eaae940c-2517-4c27-bc40-10a692cdbac8.jpg?format=pjpg&v=1702952986",
+      "ingredient_ids": [
+        "ing-salicylic-acid",
+        "ing-panthenol"
+      ],
+      "key_ingredients": [
+        "Salicylic Acid",
+        "Panthenol",
+        "Tamanu Oil"
+      ],
+      "name": "Acne B5 Serum",
+      "price_idr": 42000,
+      "product_type": "spot treatment",
+      "source_url": "https://www.beautyhaul.com/blog/5-rekomendasi-serum-di-bawah-50-ribu-dari-the-originote",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "The Originote",
+      "category": "skincare",
+      "concerns": [
+        "concern-aging",
+        "concern-dryness",
+        "concern-dark-spots"
+      ],
+      "description": "Pelembap malam dengan retinol untuk membantu menyamarkan tampilan garis halus dan menjaga kelembapan kulit.",
+      "how_to_use": "Gunakan secukupnya pada malam hari setelah serum, mulai bertahap dan gunakan sunscreen pada pagi berikutnya.",
+      "id": "local-the-originote-ceratinol-moisturizer",
+      "image_url": "https://cdn.shopify.com/s/files/1/0626/4219/2524/files/id-11134207-7qukz-lhyhmvt8cl0bbb_a8fb7a5c-99ab-40e8-bf0d-9494eedbf833.jpg?format=pjpg&v=1702953157",
+      "ingredient_ids": [
+        "ing-retinol",
+        "ing-ceramide"
+      ],
+      "key_ingredients": [
+        "Retinol",
+        "Ceramide",
+        "Aloe Vera Water",
+        "Plant Extract"
+      ],
+      "name": "Ceratinol Moisturizer",
+      "price_idr": 54000,
+      "product_type": "moisturizer",
+      "source_url": "https://www.tokopedia.com/beautynavier/the-originote-ceratinol-moisturizer-retinol-cream-gel-serum?extParam=ivf%3Dfalse%26keyword%3Dceratinol+the+originote%26search_id%3D202610130952044591FE5FFE34BD0013ON%26src%3Dsearch",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-dry",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "The Originote",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-aging"
+      ],
+      "description": "Sunscreen harian bertekstur ringan untuk membantu melindungi kulit dari paparan sinar matahari sambil menjaga kelembapan.",
+      "how_to_use": "Oleskan merata sebagai langkah terakhir perawatan pagi dan ulangi pemakaian saat beraktivitas lama di luar ruangan.",
+      "id": "local-the-originote-ceramella-sunscreen-spf-50-pa",
+      "image_url": "https://cdn.shopify.com/s/files/1/0626/4219/2524/files/id-11134207-7qukw-lhmwc3edj7xj5b_b47534ac-3f1d-489c-982b-a7c352437238.jpg?format=pjpg&v=1702953118",
+      "ingredient_ids": [
+        "ing-ceramide",
+        "ing-vitamin-c"
+      ],
+      "key_ingredients": [
+        "Ceramide",
+        "Tremella",
+        "Vitamin C"
+      ],
+      "name": "Ceramella Sunscreen SPF 50 PA++++",
+      "price_idr": 53000,
+      "product_type": "sunscreen",
+      "source_url": "https://www.watsons.co.id/id/the-originote-ceramella-sunscreen-spf-50-pa-50ml/p/BP_39655",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "The Originote",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-pores",
+        "concern-acne",
+        "concern-dark-spots"
+      ],
+      "description": "Cairan eksfoliasi untuk membantu mengangkat sel kulit mati dan membuat tekstur kulit tampak lebih halus serta cerah.",
+      "how_to_use": "Gunakan tipis pada malam hari sesuai petunjuk kemasan, mulai seminggu sekali dan jangan digabung dengan eksfoliator atau retinol pada malam yang sama.",
+      "id": "local-the-originote-peeling-solution",
+      "image_url": "https://cdn.shopify.com/s/files/1/0626/4219/2524/files/id-11134207-7qul0-lhmur52q0fv896_61e18c23-6379-411f-a6f3-9e0ecd8504b4.jpg?format=pjpg&v=1702953680",
+      "ingredient_ids": [
+        "ing-glycolic-acid"
+      ],
+      "key_ingredients": [
+        "AHA",
+        "BHA",
+        "PHA",
+        "Sugar Cane"
+      ],
+      "name": "Peeling Solution",
+      "price_idr": 75000,
+      "product_type": "exfoliator",
+      "source_url": "https://www.tokopedia.com/theoriginote/special-promo-the-originote-b5-peeling-solution-facial-serum-exfoliating-perawatan-eksfoliasi-wajah-meratakan-mencerahkan-pencerah-muka-dan-memperbaiki-tekstur-wajah-mengurangi-bekas-jerawat-dengan-aha-bha-pha-glycolic-acid-1732465163350738376",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "The Originote",
+      "category": "skincare",
+      "concerns": [
+        "concern-pores",
+        "concern-acne",
+        "concern-dull"
+      ],
+      "description": "Masker clay untuk membantu menyerap minyak berlebih dan membersihkan tampilan pori serta komedo.",
+      "how_to_use": "Oleskan merata pada wajah bersih, diamkan sesuai petunjuk kemasan, lalu bilas dan lanjutkan dengan pelembap.",
+      "id": "local-the-originote-bha-charcoal-clay-mask",
+      "image_url": "https://cdn.shopify.com/s/files/1/0626/4219/2524/files/id-11134207-7qul4-lhmwc3edm12f4c.jpg?format=pjpg&v=1704699734",
+      "ingredient_ids": [],
+      "key_ingredients": [
+        "BHA",
+        "Bamboo Charcoal"
+      ],
+      "name": "BHA Charcoal Clay Mask",
+      "price_idr": 54000,
+      "product_type": "face mask",
+      "source_url": "https://www.tokopedia.com/liyastorecosmetics/the-originote-bha-charcoal-clay-mask",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "The Originote",
+      "category": "skincare",
+      "concerns": [
+        "concern-aging",
+        "concern-dryness",
+        "concern-dark-spots"
+      ],
+      "description": "Serum area mata untuk membantu menjaga kelembapan dan menyamarkan tampilan mata lelah serta lingkaran gelap.",
+      "how_to_use": "Tepuk sangat lembut secukupnya di area bawah mata pagi dan malam tanpa menggosok kulit.",
+      "id": "local-the-originote-eye-serum",
+      "image_url": "https://cdn.shopify.com/s/files/1/0626/4219/2524/files/id-11134207-7qul4-lhop91vqrdm1cc_1a7376ae-7baa-4bab-9ae6-2b05c8234b24.jpg?format=pjpg&v=1702953208",
+      "ingredient_ids": [
+        "ing-peptide"
+      ],
+      "key_ingredients": [
+        "Caffeine",
+        "Peptides",
+        "Licorice"
+      ],
+      "name": "Eye Serum",
+      "price_idr": 41000,
+      "product_type": "eye cream",
+      "source_url": "https://www.tokopedia.com/kosmetik-great-beauty/the-originote-eye-serum-15gr-1729918461342747334?extParam=src%3Dshop%26whid%3D19050747&aff_unique_id=&channel=others&chain_key=",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "Scarlett",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dryness",
+        "concern-dark-spots"
+      ],
+      "description": "Pembersih wajah gel ber-pH rendah untuk membersihkan kulit kusam tanpa membuatnya terasa terlalu kering atau tertarik.",
+      "how_to_use": "Pijat lembut pada wajah basah selama sekitar satu menit, lalu bilas dan keringkan dengan menepuk handuk.",
+      "id": "local-scarlett-low-ph-glow-bright-gel-cleanser",
+      "image_url": "https://cdn.scarlett.id/product/c29a452f-d722-455b-bbfc-de98d615c548_COVER_GLOW.png",
+      "ingredient_ids": [
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Niacinamide",
+        "Peach Extract"
+      ],
+      "name": "Low pH Glow Bright Gel Cleanser",
+      "price_idr": 98000,
+      "product_type": "cleanser",
+      "source_url": "https://scarlettwhitening.com/product/scarlett-low-ph-glow-bright-gel-cleanser-facial-wash-gentle-formula-100ml",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-normal",
+        "skin-combination",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "Scarlett",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-pores",
+        "concern-redness",
+        "concern-dark-spots"
+      ],
+      "description": "Essence toner ringan untuk membantu menenangkan kulit berjerawat, mengontrol minyak, dan menjaga pori tampak bersih.",
+      "how_to_use": "Tepuk lembut pada wajah bersih setelah mencuci muka, lalu lanjutkan dengan serum dan pelembap.",
+      "id": "local-scarlett-acne-essence-toner",
+      "image_url": "https://cdn.scarlett.id/product/7ca04976-6ba4-488b-9ae4-b5a9a0578465_GD_6048_ACNE_ESSENCE_TONER.png",
+      "ingredient_ids": [
+        "ing-vitamin-c"
+      ],
+      "key_ingredients": [
+        "AA2G",
+        "Tea Tree Leaf Water",
+        "Jeju Green Tea Water",
+        "Zinc"
+      ],
+      "name": "Acne Essence Toner",
+      "price_idr": 75000,
+      "product_type": "toner",
+      "source_url": "https://scarlettwhitening.com/product/scarlett-acne-essence-toner",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "Scarlett",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dryness",
+        "concern-dark-spots"
+      ],
+      "description": "Essence toner berbusa lembut untuk membantu menghidrasi kulit dan membuatnya tampak lebih cerah serta segar.",
+      "how_to_use": "Usapkan atau tepuk lembut pada wajah bersih setelah mencuci muka sebelum memakai serum.",
+      "id": "local-scarlett-brightly-ever-after-essence-foam-toner",
+      "image_url": "https://cdn.scarlett.id/product/396765b0-1221-4da1-8ebe-603da13794a7_FT_BRIGHTLY.png",
+      "ingredient_ids": [
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Niacinamide",
+        "Azulene",
+        "Allantoin",
+        "Jeju Aloe"
+      ],
+      "name": "Brightly Ever After Essence Foam Toner",
+      "price_idr": 120000,
+      "product_type": "essence",
+      "source_url": "https://scarlettwhitening.com/product/scarlett-brightly-ever-after-essence-foam-toner---105ml",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "Scarlett",
+      "category": "skincare",
+      "concerns": [
+        "concern-dark-spots",
+        "concern-dull"
+      ],
+      "description": "Serum pencerah untuk membantu menyamarkan tampilan noda hitam dan bekas jerawat serta meratakan warna kulit.",
+      "how_to_use": "Oleskan beberapa tetes pada wajah bersih sebelum pelembap, pagi atau malam hari.",
+      "id": "local-scarlett-brightly-advance-serum",
+      "image_url": "https://cdn.scarlett.id/product/e2737df9-28dc-43d7-bb74-36793b2abf28_PDP_Website_brightly_Serum.jpg",
+      "ingredient_ids": [
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Niacinamide",
+        "Alpha Arbutin",
+        "Synovea"
+      ],
+      "name": "Brightly Advance Serum",
+      "price_idr": 75000,
+      "product_type": "serum",
+      "source_url": "https://scarlettwhitening.com/product/new-formula-scarlett-brightly-advance--serum-10--niacinamide-alpha-arbutin-synovea---serum-brightening%2C-serum-pencerah%2C--membantu-menyamarkan-dark-spot%2C-memperbaiki-warna-kulit-tidak-merata%2C-menyamarkan-bekas-jerawat",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-combination",
+        "skin-oily",
+        "skin-dry"
+      ]
+    },
+    {
+      "brand": "Scarlett",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-pores",
+        "concern-redness",
+        "concern-dark-spots"
+      ],
+      "description": "Serum untuk kulit berjerawat yang membantu membersihkan pori, mengontrol minyak, dan menenangkan tampilan kemerahan.",
+      "how_to_use": "Oleskan tipis pada wajah bersih pada malam hari, mulai bertahap sesuai toleransi kulit.",
+      "id": "local-scarlett-acne-serum",
+      "image_url": "https://cdn.scarlett.id/product/adaeeef1-5b1f-46ab-9a1f-3db31369ebb1_PDP_Website_Acne_Serum.jpg",
+      "ingredient_ids": [
+        "ing-salicylic-acid",
+        "ing-niacinamide",
+        "ing-centella"
+      ],
+      "key_ingredients": [
+        "Azeclair",
+        "Salicylic Acid",
+        "Niacinamide",
+        "Centella Asiatica"
+      ],
+      "name": "Acne Serum",
+      "price_idr": 75000,
+      "product_type": "serum",
+      "source_url": "https://scarlettwhitening.com/product/new-formula-scarlett-acne-serum-azeclair%2C-2--salicylic-acid---niacinamide---serum-jerawat-%2C-melawan-jerawat-%2C-membantu-menyamarkan-tampilan-jerawat%2C-cocok-untuk-kulit-berjerawat",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "Scarlett",
+      "category": "skincare",
+      "concerns": [
+        "concern-aging",
+        "concern-dark-spots",
+        "concern-dull"
+      ],
+      "description": "Serum retinol malam untuk membantu menyamarkan tampilan garis halus dan membuat tekstur kulit terasa lebih halus.",
+      "how_to_use": "Gunakan beberapa tetes pada malam hari mulai dua sampai tiga kali seminggu, lalu gunakan sunscreen pada pagi berikutnya.",
+      "id": "local-scarlett-skin-smoothing-retinol-serum",
+      "image_url": "https://cdn.scarlett.id/product/07b12e76-119f-40fb-b7af-35c0cc8a1af6_Cover_PDP_Website_Serum_smoothing_retinol.jpg",
+      "ingredient_ids": [
+        "ing-retinol",
+        "ing-peptide"
+      ],
+      "key_ingredients": [
+        "Encapsulated Retinol",
+        "Hexapeptide-8",
+        "Allantoin"
+      ],
+      "name": "Skin Smoothing Retinol Serum",
+      "price_idr": 75000,
+      "product_type": "serum",
+      "source_url": "https://scarlettwhitening.com/product/scarlett-skin-smoothing-retinol-serum",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-dry",
+        "skin-combination"
+      ]
+    },
+    {
+      "brand": "Scarlett",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness",
+        "concern-redness",
+        "concern-aging"
+      ],
+      "description": "Pelembap dengan kompleks ceramide untuk membantu menjaga kelembapan dan kenyamanan skin barrier.",
+      "how_to_use": "Oleskan merata pada wajah bersih pagi dan malam sebagai langkah pelembap.",
+      "id": "local-scarlett-7x-ceramide-moisturizer",
+      "image_url": "https://cdn.scarlett.id/product/c5d92f63-6776-4326-8ca4-70e887824b6b_7X_CERAMIDE.png",
+      "ingredient_ids": [
+        "ing-ceramide",
+        "ing-hyaluronic-acid",
+        "ing-peptide"
+      ],
+      "key_ingredients": [
+        "Ceramide Complex",
+        "Hyaluronic Acid",
+        "Acetyl Hexapeptide-8"
+      ],
+      "name": "7X Ceramide Moisturizer",
+      "price_idr": 75000,
+      "product_type": "moisturizer",
+      "source_url": "https://scarlettwhitening.com/product/scarlett-7x-ceramide-moisturizer-20gr---pelembab-wajah-untuk-memperbaiki-skin-barrier-mencerahkan-melembabkan-calming-%7C-kulit-glowing-plumpy-%7C-untuk-kulit-sensitif-jerawat-kering",
+      "suitable_skin_types": [
+        "skin-sensitive",
+        "skin-dry",
+        "skin-oily",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Scarlett",
+      "category": "skincare",
+      "concerns": [
+        "concern-dark-spots",
+        "concern-dull",
+        "concern-aging"
+      ],
+      "description": "Sunscreen harian bertekstur ringan untuk membantu melindungi kulit dari sinar matahari sambil menjaga kelembapan.",
+      "how_to_use": "Oleskan merata sebagai langkah terakhir perawatan pagi dan ulangi pemakaian saat beraktivitas lama di luar ruangan.",
+      "id": "local-scarlett-ultra-light-daily-sunscreen",
+      "image_url": "https://cdn.scarlett.id/product/32fc3f88-7213-4aa2-a975-bd5f30d90d0f_Cover_PDP_Website_Sunscreen_Ultra_Light.jpg",
+      "ingredient_ids": [
+        "ing-panthenol",
+        "ing-ceramide",
+        "ing-hyaluronic-acid"
+      ],
+      "key_ingredients": [
+        "D-Panthenol",
+        "Ceramide",
+        "Hyaluronic Acid"
+      ],
+      "name": "Ultra Light Daily Sunscreen SPF 50+ PA++++",
+      "price_idr": 75000,
+      "product_type": "sunscreen",
+      "source_url": "https://scarlettwhitening.com/product/scarlett-ultra-light-daily-sunscreen-50ml",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-combination",
+        "skin-oily",
+        "skin-dry"
+      ]
+    },
+    {
+      "brand": "Scarlett",
+      "category": "skincare",
+      "concerns": [
+        "concern-pores",
+        "concern-acne",
+        "concern-dull",
+        "concern-dark-spots"
+      ],
+      "description": "Masker clay untuk membantu menyerap minyak berlebih, membersihkan pori, dan membuat kulit terasa lebih halus.",
+      "how_to_use": "Oleskan merata pada wajah bersih, diamkan sesuai petunjuk kemasan, lalu bilas dan gunakan pelembap.",
+      "id": "local-scarlett-herbalism-mugwort-mask",
+      "image_url": "https://cdn.scarlett.id/product/f1fc438c-0a33-4d16-9e1a-69d0a9819ad9_Cover_PDP_Website_Masker_mugwort.jpg",
+      "ingredient_ids": [
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Niacinamide",
+        "Mugwort",
+        "Green Tea Powder",
+        "Glutathione",
+        "Bamboo Charcoal"
+      ],
+      "name": "Herbalism Mugwort Mask",
+      "price_idr": 75000,
+      "product_type": "face mask",
+      "source_url": "https://scarlettwhitening.com/product/scarlett-herbalism-mugwort-mask",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Scarlett",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-pores",
+        "concern-dark-spots",
+        "concern-aging"
+      ],
+      "description": "Gel eksfoliasi untuk membantu mengangkat sel kulit mati dan membuat kulit tampak lebih halus serta cerah.",
+      "how_to_use": "Gunakan sesuai petunjuk kemasan pada malam hari mulai seminggu sekali dan hindari eksfoliator atau retinol lain pada malam yang sama.",
+      "id": "local-scarlett-peeling-so-good",
+      "image_url": "https://cdn.scarlett.id/product/03443d99-ddc7-48d8-8e03-03d294e0004c_PEELING.png",
+      "ingredient_ids": [
+        "ing-centella"
+      ],
+      "key_ingredients": [
+        "AHA",
+        "BHA",
+        "PHA",
+        "Galactomyces",
+        "Centella Asiatica",
+        "Aloe Vera"
+      ],
+      "name": "Peeling So Good",
+      "price_idr": 75000,
+      "product_type": "exfoliator",
+      "source_url": "https://scarlettwhitening.com/product/scarlett-peeling-so-good",
+      "suitable_skin_types": [
+        "skin-normal",
+        "skin-combination",
+        "skin-oily"
+      ]
+    }
+  ],
   "makeup_guide": [
     {
       "category": "Wajah",
@@ -352,6 +3545,197 @@
       "shade_tip": "Cocok untuk tampilan natural; lapisi lip balm agar bibir tidak kering."
     }
   ],
+  "skin_profiles": [
+    {
+      "avoid_ingredients": [
+        "ing-glycolic-acid"
+      ],
+      "brand_note": "Brand di atas diambil dari Makeup API berdasarkan ketersediaan produknya, bukan klaim medis.",
+      "characteristics": [
+        "Cepat mengilap setelah cuci muka",
+        "Pori tampak besar",
+        "Rentan komedo dan jerawat"
+      ],
+      "description": "Kulit cepat mengilap, terutama di T-zone, dan pori tampak lebih besar.",
+      "id": "skin-oily",
+      "makeup_tips": "Pilih finish matte, foundation oil-free, dan kunci dengan bedak. Hindari produk terlalu dewy.",
+      "name": "Berminyak",
+      "recommended_brands": [
+        "clinique",
+        "nyx",
+        "maybelline"
+      ],
+      "recommended_ingredients": [
+        "ing-niacinamide",
+        "ing-salicylic-acid",
+        "ing-azelaic-acid",
+        "ing-squalane"
+      ],
+      "recommended_product_types": [
+        "foundation",
+        "powder",
+        "blush",
+        "lipstick"
+      ],
+      "skincare_focus": [
+        "Cleanser lembut 2x sehari",
+        "Exfoliator BHA 2-3x seminggu",
+        "Moisturizer gel ringan",
+        "Sunscreen matte"
+      ]
+    },
+    {
+      "avoid_ingredients": [
+        "ing-salicylic-acid",
+        "ing-glycolic-acid"
+      ],
+      "brand_note": "Brand di atas diambil dari Makeup API berdasarkan ketersediaan produknya, bukan klaim medis.",
+      "characteristics": [
+        "Terasa kencang setelah cuci muka",
+        "Mudah mengelupas",
+        "Garis halus lebih terlihat"
+      ],
+      "description": "Kulit terasa kencang, mudah mengelupas, dan tampak kusam.",
+      "id": "skin-dry",
+      "makeup_tips": "Pilih finish dewy/satin, foundation hydrating, dan cream blush. Hindari bedak berlebihan.",
+      "name": "Kering",
+      "recommended_brands": [
+        "clinique",
+        "l'oreal",
+        "revlon"
+      ],
+      "recommended_ingredients": [
+        "ing-hyaluronic-acid",
+        "ing-ceramide",
+        "ing-panthenol",
+        "ing-squalane",
+        "ing-peptide"
+      ],
+      "recommended_product_types": [
+        "foundation",
+        "blush",
+        "lipstick",
+        "eyeshadow"
+      ],
+      "skincare_focus": [
+        "Cleanser hydrating",
+        "Essence dan serum hydrating",
+        "Moisturizer kaya",
+        "Sunscreen hydrating"
+      ]
+    },
+    {
+      "avoid_ingredients": [],
+      "brand_note": "Brand di atas diambil dari Makeup API berdasarkan ketersediaan produknya, bukan klaim medis.",
+      "characteristics": [
+        "T-zone mengilap",
+        "Pipi normal atau kering",
+        "Pori besar di hidung"
+      ],
+      "description": "T-zone berminyak, pipi normal atau kering.",
+      "id": "skin-combination",
+      "makeup_tips": "Matte di T-zone, dewy di pipi. Bedak hanya di area yang mengilap.",
+      "name": "Kombinasi",
+      "recommended_brands": [
+        "nyx",
+        "maybelline",
+        "covergirl"
+      ],
+      "recommended_ingredients": [
+        "ing-niacinamide",
+        "ing-hyaluronic-acid",
+        "ing-ceramide"
+      ],
+      "recommended_product_types": [
+        "foundation",
+        "powder",
+        "blush",
+        "lipstick"
+      ],
+      "skincare_focus": [
+        "Cleanser seimbang",
+        "Serum sesuai area",
+        "Moisturizer ringan di T-zone, lebih kaya di pipi"
+      ]
+    },
+    {
+      "avoid_ingredients": [
+        "ing-retinol",
+        "ing-glycolic-acid",
+        "ing-salicylic-acid"
+      ],
+      "brand_note": "Brand di atas diambil dari Makeup API berdasarkan ketersediaan produknya, bukan klaim medis.",
+      "characteristics": [
+        "Mudah kemerahan",
+        "Terasa perih saat pakai produk baru",
+        "Rentan iritasi"
+      ],
+      "description": "Kulit mudah merah, perih, atau bereaksi terhadap produk baru.",
+      "id": "skin-sensitive",
+      "makeup_tips": "Pilih produk hypoallergenic dan fragrance-free. Hindari makeup dengan alkohol dan pewangi kuat.",
+      "name": "Sensitif",
+      "recommended_brands": [
+        "clinique",
+        "covergirl",
+        "e.l.f."
+      ],
+      "recommended_ingredients": [
+        "ing-centella",
+        "ing-panthenol",
+        "ing-ceramide",
+        "ing-azelaic-acid"
+      ],
+      "recommended_product_types": [
+        "foundation",
+        "powder",
+        "blush",
+        "lipstick"
+      ],
+      "skincare_focus": [
+        "Cleanser sangat lembut",
+        "Produk fragrance-free",
+        "Patch test sebelum pakai produk baru",
+        "Sunscreen mineral"
+      ]
+    },
+    {
+      "avoid_ingredients": [],
+      "brand_note": "Brand di atas diambil dari Makeup API berdasarkan ketersediaan produknya, bukan klaim medis.",
+      "characteristics": [
+        "Jarang berjerawat",
+        "Tidak terlalu berminyak atau kering",
+        "Tekstur halus"
+      ],
+      "description": "Kulit seimbang, jarang bermasalah, dan terasa nyaman.",
+      "id": "skin-normal",
+      "makeup_tips": "Hampir semua finish cocok. Pilih sesuai hasil akhir yang diinginkan: matte untuk formal, dewy untuk natural.",
+      "name": "Normal",
+      "recommended_brands": [
+        "nyx",
+        "maybelline",
+        "clinique",
+        "revlon"
+      ],
+      "recommended_ingredients": [
+        "ing-niacinamide",
+        "ing-hyaluronic-acid",
+        "ing-vitamin-c",
+        "ing-peptide"
+      ],
+      "recommended_product_types": [
+        "foundation",
+        "blush",
+        "eyeshadow",
+        "lipstick",
+        "mascara"
+      ],
+      "skincare_focus": [
+        "Rutinitas dasar yang konsisten",
+        "Sunscreen setiap pagi",
+        "Hidrasi cukup"
+      ]
+    }
+  ],
   "skincare_guide": [
     {
       "function": "Membersihkan kotoran, minyak, dan sisa makeup.",
@@ -444,587 +3828,7 @@
       "step_pm": 7
     }
   ],
-  "source_note": "Konten kurasi Glowpedia (Bahasa Indonesia) untuk Makeup Guide, Skincare Guide, Ingredient Library, Skin Profiles, Concerns, dan 10 produk skincare brand lokal Indonesia (local_products). Product Reference menggabungkan Makeup API untuk produk makeup dan local_products untuk skincare lokal. Harga produk lokal adalah harga referensi dan dapat berubah. Rekomendasi bersifat edukasi, bukan diagnosis medis.",
-  "updated": "2026-12-10",
-  "version": 4,
-  "skin_profiles": [
-    {
-      "id": "skin-oily",
-      "name": "Berminyak",
-      "description": "Kulit cepat mengilap, terutama di T-zone, dan pori tampak lebih besar.",
-      "characteristics": [
-        "Cepat mengilap setelah cuci muka",
-        "Pori tampak besar",
-        "Rentan komedo dan jerawat"
-      ],
-      "recommended_ingredients": [
-        "ing-niacinamide",
-        "ing-salicylic-acid",
-        "ing-azelaic-acid",
-        "ing-squalane"
-      ],
-      "avoid_ingredients": [
-        "ing-glycolic-acid"
-      ],
-      "skincare_focus": [
-        "Cleanser lembut 2x sehari",
-        "Exfoliator BHA 2-3x seminggu",
-        "Moisturizer gel ringan",
-        "Sunscreen matte"
-      ],
-      "makeup_tips": "Pilih finish matte, foundation oil-free, dan kunci dengan bedak. Hindari produk terlalu dewy.",
-      "recommended_product_types": [
-        "foundation",
-        "powder",
-        "blush",
-        "lipstick"
-      ],
-      "recommended_brands": [
-        "clinique",
-        "nyx",
-        "maybelline"
-      ],
-      "brand_note": "Brand di atas diambil dari Makeup API berdasarkan ketersediaan produknya, bukan klaim medis."
-    },
-    {
-      "id": "skin-dry",
-      "name": "Kering",
-      "description": "Kulit terasa kencang, mudah mengelupas, dan tampak kusam.",
-      "characteristics": [
-        "Terasa kencang setelah cuci muka",
-        "Mudah mengelupas",
-        "Garis halus lebih terlihat"
-      ],
-      "recommended_ingredients": [
-        "ing-hyaluronic-acid",
-        "ing-ceramide",
-        "ing-panthenol",
-        "ing-squalane",
-        "ing-peptide"
-      ],
-      "avoid_ingredients": [
-        "ing-salicylic-acid",
-        "ing-glycolic-acid"
-      ],
-      "skincare_focus": [
-        "Cleanser hydrating",
-        "Essence dan serum hydrating",
-        "Moisturizer kaya",
-        "Sunscreen hydrating"
-      ],
-      "makeup_tips": "Pilih finish dewy/satin, foundation hydrating, dan cream blush. Hindari bedak berlebihan.",
-      "recommended_product_types": [
-        "foundation",
-        "blush",
-        "lipstick",
-        "eyeshadow"
-      ],
-      "recommended_brands": [
-        "clinique",
-        "l'oreal",
-        "revlon"
-      ],
-      "brand_note": "Brand di atas diambil dari Makeup API berdasarkan ketersediaan produknya, bukan klaim medis."
-    },
-    {
-      "id": "skin-combination",
-      "name": "Kombinasi",
-      "description": "T-zone berminyak, pipi normal atau kering.",
-      "characteristics": [
-        "T-zone mengilap",
-        "Pipi normal atau kering",
-        "Pori besar di hidung"
-      ],
-      "recommended_ingredients": [
-        "ing-niacinamide",
-        "ing-hyaluronic-acid",
-        "ing-ceramide"
-      ],
-      "avoid_ingredients": [],
-      "skincare_focus": [
-        "Cleanser seimbang",
-        "Serum sesuai area",
-        "Moisturizer ringan di T-zone, lebih kaya di pipi"
-      ],
-      "makeup_tips": "Matte di T-zone, dewy di pipi. Bedak hanya di area yang mengilap.",
-      "recommended_product_types": [
-        "foundation",
-        "powder",
-        "blush",
-        "lipstick"
-      ],
-      "recommended_brands": [
-        "nyx",
-        "maybelline",
-        "covergirl"
-      ],
-      "brand_note": "Brand di atas diambil dari Makeup API berdasarkan ketersediaan produknya, bukan klaim medis."
-    },
-    {
-      "id": "skin-sensitive",
-      "name": "Sensitif",
-      "description": "Kulit mudah merah, perih, atau bereaksi terhadap produk baru.",
-      "characteristics": [
-        "Mudah kemerahan",
-        "Terasa perih saat pakai produk baru",
-        "Rentan iritasi"
-      ],
-      "recommended_ingredients": [
-        "ing-centella",
-        "ing-panthenol",
-        "ing-ceramide",
-        "ing-azelaic-acid"
-      ],
-      "avoid_ingredients": [
-        "ing-retinol",
-        "ing-glycolic-acid",
-        "ing-salicylic-acid"
-      ],
-      "skincare_focus": [
-        "Cleanser sangat lembut",
-        "Produk fragrance-free",
-        "Patch test sebelum pakai produk baru",
-        "Sunscreen mineral"
-      ],
-      "makeup_tips": "Pilih produk hypoallergenic dan fragrance-free. Hindari makeup dengan alkohol dan pewangi kuat.",
-      "recommended_product_types": [
-        "foundation",
-        "powder",
-        "blush",
-        "lipstick"
-      ],
-      "recommended_brands": [
-        "clinique",
-        "covergirl",
-        "e.l.f."
-      ],
-      "brand_note": "Brand di atas diambil dari Makeup API berdasarkan ketersediaan produknya, bukan klaim medis."
-    },
-    {
-      "id": "skin-normal",
-      "name": "Normal",
-      "description": "Kulit seimbang, jarang bermasalah, dan terasa nyaman.",
-      "characteristics": [
-        "Jarang berjerawat",
-        "Tidak terlalu berminyak atau kering",
-        "Tekstur halus"
-      ],
-      "recommended_ingredients": [
-        "ing-niacinamide",
-        "ing-hyaluronic-acid",
-        "ing-vitamin-c",
-        "ing-peptide"
-      ],
-      "avoid_ingredients": [],
-      "skincare_focus": [
-        "Rutinitas dasar yang konsisten",
-        "Sunscreen setiap pagi",
-        "Hidrasi cukup"
-      ],
-      "makeup_tips": "Hampir semua finish cocok. Pilih sesuai hasil akhir yang diinginkan: matte untuk formal, dewy untuk natural.",
-      "recommended_product_types": [
-        "foundation",
-        "blush",
-        "eyeshadow",
-        "lipstick",
-        "mascara"
-      ],
-      "recommended_brands": [
-        "nyx",
-        "maybelline",
-        "clinique",
-        "revlon"
-      ],
-      "brand_note": "Brand di atas diambil dari Makeup API berdasarkan ketersediaan produknya, bukan klaim medis."
-    }
-  ],
-  "concerns": [
-    {
-      "id": "concern-acne",
-      "name": "Jerawat",
-      "recommended_ingredients": [
-        "ing-salicylic-acid",
-        "ing-niacinamide",
-        "ing-azelaic-acid"
-      ],
-      "avoid_ingredients": [
-        "ing-glycolic-acid"
-      ],
-      "note": "Fokus ke pembersih pori dan anti-inflamasi, jangan eksfoliasi berlebihan."
-    },
-    {
-      "id": "concern-dull",
-      "name": "Kulit kusam",
-      "recommended_ingredients": [
-        "ing-vitamin-c",
-        "ing-niacinamide",
-        "ing-glycolic-acid"
-      ],
-      "avoid_ingredients": [],
-      "note": "Fokus ke pencerah dan eksfoliasi ringan."
-    },
-    {
-      "id": "concern-dryness",
-      "name": "Kering / dehidrasi",
-      "recommended_ingredients": [
-        "ing-hyaluronic-acid",
-        "ing-ceramide",
-        "ing-squalane"
-      ],
-      "avoid_ingredients": [
-        "ing-salicylic-acid"
-      ],
-      "note": "Fokus ke hidrasi berlapis dan kunci dengan moisturizer."
-    },
-    {
-      "id": "concern-aging",
-      "name": "Penuaan / garis halus",
-      "recommended_ingredients": [
-        "ing-retinol",
-        "ing-peptide",
-        "ing-vitamin-c"
-      ],
-      "avoid_ingredients": [],
-      "note": "Retinol hanya malam hari, wajib sunscreen di pagi hari."
-    },
-    {
-      "id": "concern-redness",
-      "name": "Kemerahan / sensitif",
-      "recommended_ingredients": [
-        "ing-centella",
-        "ing-panthenol",
-        "ing-azelaic-acid"
-      ],
-      "avoid_ingredients": [
-        "ing-retinol"
-      ],
-      "note": "Fokus ke penenang kulit, hindari bahan aktif keras."
-    },
-    {
-      "id": "concern-pores",
-      "name": "Pori besar",
-      "recommended_ingredients": [
-        "ing-niacinamide",
-        "ing-salicylic-acid"
-      ],
-      "avoid_ingredients": [],
-      "note": "Niacinamide dan BHA membantu tampilan pori."
-    },
-    {
-      "id": "concern-dark-spots",
-      "name": "Noda hitam / bekas jerawat",
-      "recommended_ingredients": [
-        "ing-niacinamide",
-        "ing-vitamin-c",
-        "ing-azelaic-acid"
-      ],
-      "avoid_ingredients": [],
-      "note": "Fokus ke pencerah dan sunscreen agar noda tidak makin gelap."
-    }
-  ],
-  "local_products": [
-    {
-      "brand": "Emina",
-      "category": "skincare",
-      "concerns": [
-        "concern-dull",
-        "concern-pores"
-      ],
-      "description": "Pembersih wajah brand lokal untuk pemakaian harian yang membantu mengangkat kotoran dan minyak berlebih tanpa membuat kulit terasa terlalu kering.",
-      "how_to_use": "Basahi wajah, pijat lembut selama 30-60 detik, lalu bilas. Pakai pagi dan malam sebagai langkah pertama.",
-      "id": "local-emina-bright-stuff-face-wash",
-      "image_url": "https://cdn.beautyhaul.com/assets/uploads/products/thumbs/800x800/EMI-FAW-00100_%281%29.webp",
-      "ingredient_ids": [
-        "ing-niacinamide"
-      ],
-      "key_ingredients": [
-        "Summer Plum Extract",
-        "Niacinamide"
-      ],
-      "name": "Bright Stuff Face Wash",
-      "price_idr": 19000,
-      "product_type": "cleanser",
-      "source_url": "https://www.beautyhaul.com/product/detail/bright-stuff-face-wash",
-      "suitable_skin_types": [
-        "skin-oily",
-        "skin-combination",
-        "skin-normal"
-      ]
-    },
-    {
-      "brand": "NPURE",
-      "category": "skincare",
-      "concerns": [
-        "concern-acne",
-        "concern-redness"
-      ],
-      "description": "Toner brand lokal dengan centella asiatica untuk membantu menenangkan kulit, memberi hidrasi ringan, dan menyiapkan kulit sebelum serum.",
-      "how_to_use": "Tuang ke kapas atau telapak tangan, tepuk lembut ke wajah setelah cleansing. Pakai pagi dan malam.",
-      "id": "local-npure-centella-face-toner",
-      "image_url": "https://image.popbela.com/post/20220822/cdcd8a3a8e19913a128801aa3ce7bb2a.png",
-      "ingredient_ids": [
-        "ing-centella",
-        "ing-niacinamide"
-      ],
-      "key_ingredients": [
-        "Centella Asiatica",
-        "Niacinamide"
-      ],
-      "name": "Centella Asiatica Face Toner",
-      "price_idr": 95000,
-      "product_type": "toner",
-      "source_url": "https://www.popbela.com/beauty/skin/skincare-untuk-menghilangkan-bekas-jerawat-2-00-m97rq-gf5rky",
-      "suitable_skin_types": [
-        "skin-oily",
-        "skin-combination",
-        "skin-sensitive"
-      ]
-    },
-    {
-      "brand": "Avoskin",
-      "category": "skincare",
-      "concerns": [
-        "concern-acne",
-        "concern-pores",
-        "concern-dull"
-      ],
-      "description": "Toner eksfoliasi brand lokal Yogyakarta dengan AHA, BHA, dan PHA untuk membantu mengangkat sel kulit mati dan menghaluskan tekstur kulit.",
-      "how_to_use": "Pakai malam hari 2-3 kali seminggu setelah cleansing. Jangan digabung dengan retinol pada malam yang sama, dan pakai sunscreen keesokan paginya.",
-      "id": "local-avoskin-miraculous-refining-toner",
-      "image_url": "https://blog-admin.avoskinbeauty.com/wp-content/uploads/2025/05/Blog-Banner-Artikel_Refining-Toner_Thumbnail_020625-516x516.jpg",
-      "ingredient_ids": [
-        "ing-glycolic-acid",
-        "ing-salicylic-acid",
-        "ing-niacinamide"
-      ],
-      "key_ingredients": [
-        "AHA",
-        "BHA",
-        "PHA",
-        "Niacinamide",
-        "Tea Tree"
-      ],
-      "name": "Miraculous Refining Toner",
-      "price_idr": 169000,
-      "product_type": "exfoliator",
-      "source_url": "https://avoskinbeauty.com/avo-stories",
-      "suitable_skin_types": [
-        "skin-oily",
-        "skin-combination",
-        "skin-normal"
-      ]
-    },
-    {
-      "brand": "Somethinc",
-      "category": "skincare",
-      "concerns": [
-        "concern-dull",
-        "concern-dark-spots",
-        "concern-pores"
-      ],
-      "description": "Serum niacinamide brand lokal untuk membantu mencerahkan kulit kusam, menyamarkan noda, dan menjaga kelembapan skin barrier.",
-      "how_to_use": "Oleskan 2-3 tetes setelah toner, pagi dan/atau malam, lalu lanjutkan dengan moisturizer.",
-      "id": "local-somethinc-niacinamide-serum",
-      "image_url": "https://cf.shopee.co.id/file/id-11134201-23020-8prb6fq87wnvbc",
-      "ingredient_ids": [
-        "ing-niacinamide",
-        "ing-centella"
-      ],
-      "key_ingredients": [
-        "Niacinamide 5%",
-        "Centella Asiatica",
-        "Beet Extract"
-      ],
-      "name": "5% Niacinamide + Moisture Sabi Beet Serum",
-      "price_idr": 89000,
-      "product_type": "serum",
-      "source_url": "https://skinsort.com/compare/somethinc-gentle-bright-niacinamide-alpha-arbutin-serum-vs-somethinc-5-niacinamide-moisture-sabi-beet-serum",
-      "suitable_skin_types": [
-        "skin-oily",
-        "skin-dry",
-        "skin-combination",
-        "skin-sensitive",
-        "skin-normal"
-      ]
-    },
-    {
-      "brand": "Whitelab",
-      "category": "skincare",
-      "concerns": [
-        "concern-dull",
-        "concern-dark-spots"
-      ],
-      "description": "Serum pencerah brand lokal dengan niacinamide dan hyaluronic complex untuk membantu meratakan warna kulit dan menjaga hidrasi.",
-      "how_to_use": "Pakai 2-3 tetes setelah toner pada pagi atau malam hari. Mulai dari frekuensi rendah bila kulit mudah sensitif.",
-      "id": "local-whitelab-intense-brightening-serum",
-      "image_url": "https://cdns.diadona.id/diadona.id/resources//real/2023/11/21/542006/serum-untuk-mencerahkan-wajah-whitelab-intense-brightening-face-serum.jpg",
-      "ingredient_ids": [
-        "ing-niacinamide",
-        "ing-hyaluronic-acid"
-      ],
-      "key_ingredients": [
-        "Niacinamide 10%",
-        "Hyaluronic Complex",
-        "Marine Collagen"
-      ],
-      "name": "Intense Brightening Serum",
-      "price_idr": 78000,
-      "product_type": "serum",
-      "source_url": "https://www.diadona.id/beauty/serum-untuk-mencerahkan-wajah-231121m.html",
-      "suitable_skin_types": [
-        "skin-oily",
-        "skin-combination",
-        "skin-normal"
-      ]
-    },
-    {
-      "brand": "Avoskin",
-      "category": "skincare",
-      "concerns": [
-        "concern-aging",
-        "concern-acne"
-      ],
-      "description": "Ampoule retinol brand lokal untuk perawatan malam yang membantu menghaluskan tekstur kulit dan menyamarkan garis halus.",
-      "how_to_use": "Pakai malam hari saja, mulai 2 kali seminggu lalu naikkan perlahan. Hindari saat hamil/menyusui dan wajib sunscreen di pagi hari.",
-      "id": "local-avoskin-miraculous-retinol-ampoule",
-      "image_url": "https://blog-admin.avoskinbeauty.com/wp-content/uploads/2025/02/PRODUK-RETINOL-516x516.jpg",
-      "ingredient_ids": [
-        "ing-retinol",
-        "ing-peptide"
-      ],
-      "key_ingredients": [
-        "Retinol",
-        "Peptide",
-        "Vitamin E"
-      ],
-      "name": "Miraculous Retinol Ampoule",
-      "price_idr": 239000,
-      "product_type": "serum",
-      "source_url": "https://blog.avoskinbeauty.com/jerawat-papula-dan-pustula",
-      "suitable_skin_types": [
-        "skin-dry",
-        "skin-combination",
-        "skin-normal"
-      ]
-    },
-    {
-      "brand": "True to Skin",
-      "category": "skincare",
-      "concerns": [
-        "concern-aging",
-        "concern-dryness"
-      ],
-      "description": "Serum bakuchiol brand lokal sebagai alternatif perawatan anti-aging yang lebih lembut untuk membantu kulit tampak lebih kenyal dan halus.",
-      "how_to_use": "Oleskan setelah toner pada malam hari, lalu kunci dengan moisturizer. Lakukan patch test dulu bila kulit sensitif.",
-      "id": "local-true-to-skin-bakuchiol-serum",
-      "image_url": "https://editorial.femaledaily.com/wp-content/uploads/2021/08/SERUM-LOKAL-UNTUK-BIKIN-KULIT-KENYAL-DAN-AWET-MUDA-TRUE-TO-SKIN-BAKUCHIOL-ANTI-AGING-SERUM.jpg",
-      "ingredient_ids": [
-        "ing-peptide"
-      ],
-      "key_ingredients": [
-        "Bakuchiol",
-        "PHA"
-      ],
-      "name": "Bakuchiol Anti-Aging Serum",
-      "price_idr": 155000,
-      "product_type": "serum",
-      "source_url": "https://editorial.femaledaily.com/blog/2021/08/14/7-serum-lokal-ini-ampuh-untuk-bikin-kulit-awet-muda",
-      "suitable_skin_types": [
-        "skin-dry",
-        "skin-sensitive",
-        "skin-normal"
-      ]
-    },
-    {
-      "brand": "Somethinc",
-      "category": "skincare",
-      "concerns": [
-        "concern-dryness",
-        "concern-redness"
-      ],
-      "description": "Moisturizer gel brand lokal dengan ceramide untuk membantu memperkuat skin barrier dan menjaga kelembapan tanpa terasa berat.",
-      "how_to_use": "Oleskan secukupnya sebagai langkah pelembap setelah serum, pagi dan malam. Di pagi hari lanjutkan dengan sunscreen.",
-      "id": "local-somethinc-ceramic-skin-saviour",
-      "image_url": "https://editorial.femaledaily.com/wp-content/uploads/2021/03/ceramic1-1.png",
-      "ingredient_ids": [
-        "ing-ceramide",
-        "ing-peptide"
-      ],
-      "key_ingredients": [
-        "Ceramide",
-        "Marine Collagen",
-        "Peptide"
-      ],
-      "name": "Ceramic Skin Saviour Moisturizer Gel",
-      "price_idr": 169000,
-      "product_type": "moisturizer",
-      "source_url": "https://editorial.femaledaily.com/blog/2021/03/16/perkuat-skin-barrier-dengan-somethinc-ceramic-skin-saviour-moisture-gel",
-      "suitable_skin_types": [
-        "skin-dry",
-        "skin-combination",
-        "skin-sensitive",
-        "skin-normal"
-      ]
-    },
-    {
-      "brand": "Azarine",
-      "category": "skincare",
-      "concerns": [
-        "concern-dark-spots",
-        "concern-dull"
-      ],
-      "description": "Sunscreen gel brand lokal bertekstur ringan untuk perlindungan harian dari sinar UV, dirancang agar nyaman dipakai dan minim whitecast.",
-      "how_to_use": "Pakai sebagai langkah terakhir skincare pagi, sekitar dua ruas jari untuk wajah dan leher. Ulangi tiap 2-3 jam bila beraktivitas di luar.",
-      "id": "local-azarine-hydrasoothe-sunscreen",
-      "image_url": "https://cdn.beautyhaul.com/assets/uploads/products/thumbs/800x800/Azarine_Hydrasoothe_Sunscreen_Gel_SPF45%2B%2B%2B1.jpeg",
-      "ingredient_ids": [
-        "ing-niacinamide",
-        "ing-panthenol"
-      ],
-      "key_ingredients": [
-        "Aloe Vera",
-        "Green Tea Extract",
-        "Niacinamide"
-      ],
-      "name": "Hydrasoothe Sunscreen Gel SPF 45 PA++++",
-      "price_idr": 65000,
-      "product_type": "sunscreen",
-      "source_url": "https://www.beautyhaul.com/product/detail/clearance-sale-hydrasoothe-sunscreen-gel-spf45",
-      "suitable_skin_types": [
-        "skin-oily",
-        "skin-combination",
-        "skin-normal"
-      ]
-    },
-    {
-      "brand": "Wardah",
-      "category": "skincare",
-      "concerns": [
-        "concern-dark-spots",
-        "concern-redness"
-      ],
-      "description": "Sunscreen essence brand lokal halal dengan tekstur segar untuk perlindungan UV harian sekaligus membantu menjaga hidrasi kulit.",
-      "how_to_use": "Pakai di pagi hari sebagai langkah terakhir, sekitar dua ruas jari untuk wajah dan leher. Ulangi setelah berkeringat atau berenang.",
-      "id": "local-wardah-uv-shield-aqua-fresh",
-      "image_url": "https://cf.shopee.tw/file/tw-11134207-7r98z-m03wkgc414o746",
-      "ingredient_ids": [
-        "ing-hyaluronic-acid",
-        "ing-panthenol"
-      ],
-      "key_ingredients": [
-        "Bisabolol",
-        "Hyaluronic Acid"
-      ],
-      "name": "UV Shield Aqua Fresh Essence SPF 50 PA++++",
-      "price_idr": 58000,
-      "product_type": "sunscreen",
-      "source_url": "https://biggo.com.tw/s/wardah%2Bspf%2B50/",
-      "suitable_skin_types": [
-        "skin-dry",
-        "skin-combination",
-        "skin-sensitive",
-        "skin-normal"
-      ]
-    }
-  ]
+  "source_note": "Konten kurasi Glowpedia (Bahasa Indonesia) untuk Makeup Guide, Skincare Guide, Ingredient Library, Skin Profiles, Concerns, dan 100 produk skincare dari 10 brand lokal Indonesia (Wardah, Emina, Somethinc, Avoskin, Azarine, NPURE, Whitelab, True to Skin, The Originote, dan Scarlett; masing-masing 10 produk) pada local_products. Product Reference menggabungkan Makeup API untuk produk makeup dan local_products untuk skincare lokal. Harga produk lokal adalah harga referensi dari situs resmi/retailer dan dapat berubah. Rekomendasi bersifat edukasi, bukan diagnosis medis.",
+  "updated": "2026-12-11",
+  "version": 5
 }
