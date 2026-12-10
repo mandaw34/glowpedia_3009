@@ -82,11 +82,14 @@ class HomePage extends StatelessWidget {
           _SectionCard(
             icon: Icons.shopping_bag,
             title: 'Product Reference',
-            subtitle: 'Referensi produk dari berbagai brand.',
+            subtitle: 'Produk makeup dan skincare brand lokal Indonesia.',
             onTap: () {
               Navigator.of(context).push(
                 MaterialPageRoute<void>(
-                  builder: (context) => ProductListPage(apiService: apiService),
+                  builder: (context) => ProductListPage(
+                    apiService: apiService,
+                    contentService: contentService,
+                  ),
                 ),
               );
             },

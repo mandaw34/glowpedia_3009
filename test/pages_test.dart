@@ -5,6 +5,7 @@ import 'package:http/testing.dart';
 
 import 'package:glowpedia_3009/pages/home_page.dart';
 import 'package:glowpedia_3009/pages/product_list_page.dart';
+import 'package:glowpedia_3009/services/content_service.dart';
 import 'package:glowpedia_3009/services/makeup_api_service.dart';
 
 const _fakeProductsJson = '''
@@ -29,6 +30,43 @@ const _fakeProductsJson = '''
 ]
 ''';
 
+const _fakeContentJson = '''
+{
+  "version": 4,
+  "updated": "2026-12-10",
+  "ingredients": [],
+  "makeup_guide": [],
+  "skincare_guide": [],
+  "skin_profiles": [],
+  "concerns": [],
+  "local_products": [
+    {
+      "id": "local-azarine-hydrasoothe-sunscreen",
+      "name": "Hydrasoothe Sunscreen Gel SPF 45 PA++++",
+      "brand": "Azarine",
+      "category": "skincare",
+      "product_type": "sunscreen",
+      "description": "Sunscreen gel brand lokal.",
+      "image_url": "https://example.com/azarine.jpg",
+      "price_idr": 65000,
+      "key_ingredients": ["Niacinamide"],
+      "ingredient_ids": ["ing-niacinamide"],
+      "suitable_skin_types": ["skin-oily"],
+      "concerns": ["concern-dark-spots"],
+      "how_to_use": "Pakai di pagi hari.",
+      "source_url": "https://example.com/azarine"
+    }
+  ]
+}
+''';
+
+ContentService _fakeContentService() {
+  final client = MockClient(
+    (http.Request request) async => http.Response(_fakeContentJson, 200),
+  );
+  return ContentService(client: client);
+}
+
 void main() {
   testWidgets('Beranda menampilkan tagline dan 4 bagian Glowpedia',
       (tester) async {
@@ -51,6 +89,7 @@ void main() {
       MaterialApp(
         home: ProductListPage(
           apiService: MakeupApiService(client: client),
+          contentService: _fakeContentService(),
         ),
       ),
     );
@@ -60,7 +99,13 @@ void main() {
       find.text('Maybelline Color Sensational Lipstick'),
       findsOneWidget,
     );
-    expect(find.text('maybelline • lipstick'), findsOneWidget);
+    expect(find.text('maybelline • lipstick • makeup'), findsOneWidget);
+    expect(
+      find.text('Hydrasoothe Sunscreen Gel SPF 45 PA++++'),
+      findsOneWidget,
+    );
+    expect(find.text('Azarine • sunscreen • skincare lokal'), findsOneWidget);
+    expect(find.text('Rp65.000'), findsOneWidget);
     expect(find.text('Rp214.335'), findsOneWidget);
   });
 
@@ -73,6 +118,7 @@ void main() {
       MaterialApp(
         home: ProductListPage(
           apiService: MakeupApiService(client: client),
+          contentService: _fakeContentService(),
         ),
       ),
     );

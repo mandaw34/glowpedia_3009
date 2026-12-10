@@ -7,7 +7,6 @@ import 'package:http/testing.dart';
 import 'package:glowpedia_3009/services/content_service.dart';
 import 'package:glowpedia_3009/services/makeup_api_service.dart';
 
-
 const _fakeProductsJson = '''
 [
   {
@@ -49,8 +48,8 @@ const _fakeProductsJson = '''
 
 const _fakeContentJson = '''
 {
-  "version": 3,
-  "updated": "2026-12-02",
+  "version": 4,
+  "updated": "2026-12-10",
   "ingredients": [
     {
       "id": "ing-niacinamide",
@@ -89,7 +88,25 @@ const _fakeContentJson = '''
     }
   ],
   "skin_profiles": [],
-  "concerns": []
+  "concerns": [],
+  "local_products": [
+    {
+      "id": "local-azarine-hydrasoothe-sunscreen",
+      "name": "Hydrasoothe Sunscreen Gel SPF 45 PA++++",
+      "brand": "Azarine",
+      "category": "skincare",
+      "product_type": "sunscreen",
+      "description": "Sunscreen gel brand lokal.",
+      "image_url": "https://example.com/azarine.jpg",
+      "price_idr": 65000,
+      "key_ingredients": ["Niacinamide"],
+      "ingredient_ids": ["ing-niacinamide"],
+      "suitable_skin_types": ["skin-oily"],
+      "concerns": ["concern-dark-spots"],
+      "how_to_use": "Pakai di pagi hari.",
+      "source_url": "https://example.com/azarine"
+    }
+  ]
 }
 ''';
 
@@ -103,8 +120,8 @@ void main() {
         return http.Response(_fakeProductsJson, 200);
       });
 
-      final products =
-          await MakeupApiService(client: client).fetchProducts(brand: 'maybelline');
+      final products = await MakeupApiService(client: client)
+          .fetchProducts(brand: 'maybelline');
 
       expect(products, hasLength(2));
       expect(products.first.name, contains('Lipstick'));
@@ -129,18 +146,19 @@ void main() {
         (http.Request request) async => http.Response(_fakeContentJson, 200),
       );
 
-      final content =
-          await ContentService(client: client).fetchContent();
+      final content = await ContentService(client: client).fetchContent();
 
-      expect(content.version, 3);
+      expect(content.version, 4);
       expect(content.makeupGuide, hasLength(1));
       expect(content.makeupGuide.first.name, 'Foundation');
       expect(content.skincareGuide.first.name, 'Cleanser');
       expect(content.ingredients.first.name, 'Niacinamide');
+      expect(content.localProducts, hasLength(1));
+      expect(content.localProducts.first.brand, 'Azarine');
+      expect(content.localProducts.first.displayPriceIdr, 'Rp65.000');
     });
 
-    test('fetchContent melempar Exception saat file belum ada (404)',
-        () async {
+    test('fetchContent melempar Exception saat file belum ada (404)', () async {
       final client = MockClient(
         (http.Request request) async => http.Response('Not Found', 404),
       );

@@ -444,9 +444,9 @@
       "step_pm": 7
     }
   ],
-  "source_note": "Konten kurasi Glowpedia (Bahasa Indonesia) untuk Makeup Guide, Skincare Guide, Ingredient Library, Skin Profiles, dan Concerns. Product Reference memakai Makeup API, bukan file ini. Rekomendasi bersifat edukasi, bukan diagnosis medis.",
-  "updated": "2026-12-02",
-  "version": 3,
+  "source_note": "Konten kurasi Glowpedia (Bahasa Indonesia) untuk Makeup Guide, Skincare Guide, Ingredient Library, Skin Profiles, Concerns, dan 10 produk skincare brand lokal Indonesia (local_products). Product Reference menggabungkan Makeup API untuk produk makeup dan local_products untuk skincare lokal. Harga produk lokal adalah harga referensi dan dapat berubah. Rekomendasi bersifat edukasi, bukan diagnosis medis.",
+  "updated": "2026-12-10",
+  "version": 4,
   "skin_profiles": [
     {
       "id": "skin-oily",
@@ -720,6 +720,311 @@
       ],
       "avoid_ingredients": [],
       "note": "Fokus ke pencerah dan sunscreen agar noda tidak makin gelap."
+    }
+  ],
+  "local_products": [
+    {
+      "brand": "Emina",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-pores"
+      ],
+      "description": "Pembersih wajah brand lokal untuk pemakaian harian yang membantu mengangkat kotoran dan minyak berlebih tanpa membuat kulit terasa terlalu kering.",
+      "how_to_use": "Basahi wajah, pijat lembut selama 30-60 detik, lalu bilas. Pakai pagi dan malam sebagai langkah pertama.",
+      "id": "local-emina-bright-stuff-face-wash",
+      "image_url": "https://cdn.beautyhaul.com/assets/uploads/products/thumbs/800x800/EMI-FAW-00100_%281%29.webp",
+      "ingredient_ids": [
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Summer Plum Extract",
+        "Niacinamide"
+      ],
+      "name": "Bright Stuff Face Wash",
+      "price_idr": 19000,
+      "product_type": "cleanser",
+      "source_url": "https://www.beautyhaul.com/product/detail/bright-stuff-face-wash",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "NPURE",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-redness"
+      ],
+      "description": "Toner brand lokal dengan centella asiatica untuk membantu menenangkan kulit, memberi hidrasi ringan, dan menyiapkan kulit sebelum serum.",
+      "how_to_use": "Tuang ke kapas atau telapak tangan, tepuk lembut ke wajah setelah cleansing. Pakai pagi dan malam.",
+      "id": "local-npure-centella-face-toner",
+      "image_url": "https://image.popbela.com/post/20220822/cdcd8a3a8e19913a128801aa3ce7bb2a.png",
+      "ingredient_ids": [
+        "ing-centella",
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "Centella Asiatica",
+        "Niacinamide"
+      ],
+      "name": "Centella Asiatica Face Toner",
+      "price_idr": 95000,
+      "product_type": "toner",
+      "source_url": "https://www.popbela.com/beauty/skin/skincare-untuk-menghilangkan-bekas-jerawat-2-00-m97rq-gf5rky",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-sensitive"
+      ]
+    },
+    {
+      "brand": "Avoskin",
+      "category": "skincare",
+      "concerns": [
+        "concern-acne",
+        "concern-pores",
+        "concern-dull"
+      ],
+      "description": "Toner eksfoliasi brand lokal Yogyakarta dengan AHA, BHA, dan PHA untuk membantu mengangkat sel kulit mati dan menghaluskan tekstur kulit.",
+      "how_to_use": "Pakai malam hari 2-3 kali seminggu setelah cleansing. Jangan digabung dengan retinol pada malam yang sama, dan pakai sunscreen keesokan paginya.",
+      "id": "local-avoskin-miraculous-refining-toner",
+      "image_url": "https://blog-admin.avoskinbeauty.com/wp-content/uploads/2025/05/Blog-Banner-Artikel_Refining-Toner_Thumbnail_020625-516x516.jpg",
+      "ingredient_ids": [
+        "ing-glycolic-acid",
+        "ing-salicylic-acid",
+        "ing-niacinamide"
+      ],
+      "key_ingredients": [
+        "AHA",
+        "BHA",
+        "PHA",
+        "Niacinamide",
+        "Tea Tree"
+      ],
+      "name": "Miraculous Refining Toner",
+      "price_idr": 169000,
+      "product_type": "exfoliator",
+      "source_url": "https://avoskinbeauty.com/avo-stories",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Somethinc",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots",
+        "concern-pores"
+      ],
+      "description": "Serum niacinamide brand lokal untuk membantu mencerahkan kulit kusam, menyamarkan noda, dan menjaga kelembapan skin barrier.",
+      "how_to_use": "Oleskan 2-3 tetes setelah toner, pagi dan/atau malam, lalu lanjutkan dengan moisturizer.",
+      "id": "local-somethinc-niacinamide-serum",
+      "image_url": "https://cf.shopee.co.id/file/id-11134201-23020-8prb6fq87wnvbc",
+      "ingredient_ids": [
+        "ing-niacinamide",
+        "ing-centella"
+      ],
+      "key_ingredients": [
+        "Niacinamide 5%",
+        "Centella Asiatica",
+        "Beet Extract"
+      ],
+      "name": "5% Niacinamide + Moisture Sabi Beet Serum",
+      "price_idr": 89000,
+      "product_type": "serum",
+      "source_url": "https://skinsort.com/compare/somethinc-gentle-bright-niacinamide-alpha-arbutin-serum-vs-somethinc-5-niacinamide-moisture-sabi-beet-serum",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Whitelab",
+      "category": "skincare",
+      "concerns": [
+        "concern-dull",
+        "concern-dark-spots"
+      ],
+      "description": "Serum pencerah brand lokal dengan niacinamide dan hyaluronic complex untuk membantu meratakan warna kulit dan menjaga hidrasi.",
+      "how_to_use": "Pakai 2-3 tetes setelah toner pada pagi atau malam hari. Mulai dari frekuensi rendah bila kulit mudah sensitif.",
+      "id": "local-whitelab-intense-brightening-serum",
+      "image_url": "https://cdns.diadona.id/diadona.id/resources//real/2023/11/21/542006/serum-untuk-mencerahkan-wajah-whitelab-intense-brightening-face-serum.jpg",
+      "ingredient_ids": [
+        "ing-niacinamide",
+        "ing-hyaluronic-acid"
+      ],
+      "key_ingredients": [
+        "Niacinamide 10%",
+        "Hyaluronic Complex",
+        "Marine Collagen"
+      ],
+      "name": "Intense Brightening Serum",
+      "price_idr": 78000,
+      "product_type": "serum",
+      "source_url": "https://www.diadona.id/beauty/serum-untuk-mencerahkan-wajah-231121m.html",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Avoskin",
+      "category": "skincare",
+      "concerns": [
+        "concern-aging",
+        "concern-acne"
+      ],
+      "description": "Ampoule retinol brand lokal untuk perawatan malam yang membantu menghaluskan tekstur kulit dan menyamarkan garis halus.",
+      "how_to_use": "Pakai malam hari saja, mulai 2 kali seminggu lalu naikkan perlahan. Hindari saat hamil/menyusui dan wajib sunscreen di pagi hari.",
+      "id": "local-avoskin-miraculous-retinol-ampoule",
+      "image_url": "https://blog-admin.avoskinbeauty.com/wp-content/uploads/2025/02/PRODUK-RETINOL-516x516.jpg",
+      "ingredient_ids": [
+        "ing-retinol",
+        "ing-peptide"
+      ],
+      "key_ingredients": [
+        "Retinol",
+        "Peptide",
+        "Vitamin E"
+      ],
+      "name": "Miraculous Retinol Ampoule",
+      "price_idr": 239000,
+      "product_type": "serum",
+      "source_url": "https://blog.avoskinbeauty.com/jerawat-papula-dan-pustula",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "True to Skin",
+      "category": "skincare",
+      "concerns": [
+        "concern-aging",
+        "concern-dryness"
+      ],
+      "description": "Serum bakuchiol brand lokal sebagai alternatif perawatan anti-aging yang lebih lembut untuk membantu kulit tampak lebih kenyal dan halus.",
+      "how_to_use": "Oleskan setelah toner pada malam hari, lalu kunci dengan moisturizer. Lakukan patch test dulu bila kulit sensitif.",
+      "id": "local-true-to-skin-bakuchiol-serum",
+      "image_url": "https://editorial.femaledaily.com/wp-content/uploads/2021/08/SERUM-LOKAL-UNTUK-BIKIN-KULIT-KENYAL-DAN-AWET-MUDA-TRUE-TO-SKIN-BAKUCHIOL-ANTI-AGING-SERUM.jpg",
+      "ingredient_ids": [
+        "ing-peptide"
+      ],
+      "key_ingredients": [
+        "Bakuchiol",
+        "PHA"
+      ],
+      "name": "Bakuchiol Anti-Aging Serum",
+      "price_idr": 155000,
+      "product_type": "serum",
+      "source_url": "https://editorial.femaledaily.com/blog/2021/08/14/7-serum-lokal-ini-ampuh-untuk-bikin-kulit-awet-muda",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Somethinc",
+      "category": "skincare",
+      "concerns": [
+        "concern-dryness",
+        "concern-redness"
+      ],
+      "description": "Moisturizer gel brand lokal dengan ceramide untuk membantu memperkuat skin barrier dan menjaga kelembapan tanpa terasa berat.",
+      "how_to_use": "Oleskan secukupnya sebagai langkah pelembap setelah serum, pagi dan malam. Di pagi hari lanjutkan dengan sunscreen.",
+      "id": "local-somethinc-ceramic-skin-saviour",
+      "image_url": "https://editorial.femaledaily.com/wp-content/uploads/2021/03/ceramic1-1.png",
+      "ingredient_ids": [
+        "ing-ceramide",
+        "ing-peptide"
+      ],
+      "key_ingredients": [
+        "Ceramide",
+        "Marine Collagen",
+        "Peptide"
+      ],
+      "name": "Ceramic Skin Saviour Moisturizer Gel",
+      "price_idr": 169000,
+      "product_type": "moisturizer",
+      "source_url": "https://editorial.femaledaily.com/blog/2021/03/16/perkuat-skin-barrier-dengan-somethinc-ceramic-skin-saviour-moisture-gel",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Azarine",
+      "category": "skincare",
+      "concerns": [
+        "concern-dark-spots",
+        "concern-dull"
+      ],
+      "description": "Sunscreen gel brand lokal bertekstur ringan untuk perlindungan harian dari sinar UV, dirancang agar nyaman dipakai dan minim whitecast.",
+      "how_to_use": "Pakai sebagai langkah terakhir skincare pagi, sekitar dua ruas jari untuk wajah dan leher. Ulangi tiap 2-3 jam bila beraktivitas di luar.",
+      "id": "local-azarine-hydrasoothe-sunscreen",
+      "image_url": "https://cdn.beautyhaul.com/assets/uploads/products/thumbs/800x800/Azarine_Hydrasoothe_Sunscreen_Gel_SPF45%2B%2B%2B1.jpeg",
+      "ingredient_ids": [
+        "ing-niacinamide",
+        "ing-panthenol"
+      ],
+      "key_ingredients": [
+        "Aloe Vera",
+        "Green Tea Extract",
+        "Niacinamide"
+      ],
+      "name": "Hydrasoothe Sunscreen Gel SPF 45 PA++++",
+      "price_idr": 65000,
+      "product_type": "sunscreen",
+      "source_url": "https://www.beautyhaul.com/product/detail/clearance-sale-hydrasoothe-sunscreen-gel-spf45",
+      "suitable_skin_types": [
+        "skin-oily",
+        "skin-combination",
+        "skin-normal"
+      ]
+    },
+    {
+      "brand": "Wardah",
+      "category": "skincare",
+      "concerns": [
+        "concern-dark-spots",
+        "concern-redness"
+      ],
+      "description": "Sunscreen essence brand lokal halal dengan tekstur segar untuk perlindungan UV harian sekaligus membantu menjaga hidrasi kulit.",
+      "how_to_use": "Pakai di pagi hari sebagai langkah terakhir, sekitar dua ruas jari untuk wajah dan leher. Ulangi setelah berkeringat atau berenang.",
+      "id": "local-wardah-uv-shield-aqua-fresh",
+      "image_url": "https://cf.shopee.tw/file/tw-11134207-7r98z-m03wkgc414o746",
+      "ingredient_ids": [
+        "ing-hyaluronic-acid",
+        "ing-panthenol"
+      ],
+      "key_ingredients": [
+        "Bisabolol",
+        "Hyaluronic Acid"
+      ],
+      "name": "UV Shield Aqua Fresh Essence SPF 50 PA++++",
+      "price_idr": 58000,
+      "product_type": "sunscreen",
+      "source_url": "https://biggo.com.tw/s/wardah%2Bspf%2B50/",
+      "suitable_skin_types": [
+        "skin-dry",
+        "skin-combination",
+        "skin-sensitive",
+        "skin-normal"
+      ]
     }
   ]
 }

@@ -168,7 +168,7 @@ void main() {
 
     test('GlowpediaContent mem-parse satu item tiap bagian', () {
       const json = <String, dynamic>{
-        'version': 3,
+        'version': 4,
         'updated': '2026-12-02',
         'ingredients': <Map<String, dynamic>>[
           {
@@ -208,6 +208,24 @@ void main() {
           }
         ],
         'skin_profiles': <Map<String, dynamic>>[],
+        'local_products': <Map<String, dynamic>>[
+          {
+            'id': 'local-somethinc-niacinamide-serum',
+            'name': '5% Niacinamide + Moisture Sabi Beet Serum',
+            'brand': 'Somethinc',
+            'category': 'skincare',
+            'product_type': 'serum',
+            'description': 'Serum niacinamide brand lokal.',
+            'image_url': 'https://example.com/somethinc.jpg',
+            'price_idr': 89000,
+            'key_ingredients': <String>['Niacinamide 5%'],
+            'ingredient_ids': <String>['ing-niacinamide'],
+            'suitable_skin_types': <String>['skin-oily'],
+            'concerns': <String>['concern-dull'],
+            'how_to_use': 'Oleskan setelah toner.',
+            'source_url': 'https://example.com/somethinc',
+          }
+        ],
         'concerns': <Map<String, dynamic>>[
           {
             'id': 'concern-acne',
@@ -219,12 +237,37 @@ void main() {
         ],
       };
       final content = GlowpediaContent.fromJson(json);
-      expect(content.version, 3);
+      expect(content.version, 4);
       expect(content.ingredients.length, 1);
       expect(content.makeupGuide.first.name, 'Foundation');
       expect(content.skincareGuide.first.stepAm, 1);
       expect(content.skinProfiles, isEmpty);
       expect(content.concerns.first.name, 'Jerawat');
+      expect(content.localProducts.first.brand, 'Somethinc');
+      expect(content.localProducts.first.displayPriceIdr, 'Rp89.000');
+    });
+    test('LocalProduct ter-parse lengkap dengan harga rupiah', () {
+      const json = <String, dynamic>{
+        'id': 'local-wardah-uv-shield-aqua-fresh',
+        'name': 'UV Shield Aqua Fresh Essence SPF 50 PA++++',
+        'brand': 'Wardah',
+        'category': 'skincare',
+        'product_type': 'sunscreen',
+        'description': 'Sunscreen brand lokal halal.',
+        'image_url': 'https://example.com/wardah.jpg',
+        'price_idr': 58000,
+        'key_ingredients': <String>['Bisabolol'],
+        'ingredient_ids': <String>['ing-panthenol'],
+        'suitable_skin_types': <String>['skin-sensitive'],
+        'concerns': <String>['concern-dark-spots'],
+        'how_to_use': 'Pakai di pagi hari.',
+        'source_url': 'https://example.com/wardah',
+      };
+      final product = LocalProduct.fromJson(json);
+      expect(product.brand, 'Wardah');
+      expect(product.category, 'skincare');
+      expect(product.displayPriceIdr, 'Rp58.000');
+      expect(product.suitableSkinTypes, contains('skin-sensitive'));
     });
   });
 }

@@ -6,9 +6,11 @@ import 'package:http/testing.dart';
 import 'package:glowpedia_3009/models/makeup_product.dart';
 import 'package:glowpedia_3009/pages/product_detail_page.dart';
 import 'package:glowpedia_3009/pages/product_list_page.dart';
+import 'package:glowpedia_3009/services/content_service.dart';
 import 'package:glowpedia_3009/services/makeup_api_service.dart';
 
-MakeupProduct _fakeProduct({double? rating = 4.5, String description = 'Bold color.'}) {
+MakeupProduct _fakeProduct(
+    {double? rating = 4.5, String description = 'Bold color.'}) {
   return MakeupProduct(
     id: 97,
     brand: 'maybelline',
@@ -87,10 +89,19 @@ void main() {
     final client = MockClient(
       (http.Request request) async => http.Response(oneProductJson, 200),
     );
+    final contentClient = MockClient(
+      (http.Request request) async => http.Response(
+        '{"version":4,"ingredients":[],"makeup_guide":[],'
+        '"skincare_guide":[],"skin_profiles":[],"concerns":[],'
+        '"local_products":[]}',
+        200,
+      ),
+    );
     await tester.pumpWidget(
       MaterialApp(
         home: ProductListPage(
           apiService: MakeupApiService(client: client),
+          contentService: ContentService(client: contentClient),
         ),
       ),
     );
