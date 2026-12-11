@@ -1,9 +1,13 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 
 import '../services/content_service.dart';
+import '../providers/favorites_provider.dart';
 import '../services/makeup_api_service.dart';
 import 'content_list_page.dart';
+import 'favorites_page.dart';
 import 'product_list_page.dart';
+import 'settings_page.dart';
 
 class HomePage extends StatelessWidget {
   HomePage({
@@ -21,6 +25,36 @@ class HomePage extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Glowpedia 3009'),
+        actions: <Widget>[
+          IconButton(
+            // context.watch: badge berubah sendiri saat favorit
+            // ditambah atau dihapus dari halaman detail.
+            icon: Badge(
+              isLabelVisible: context.watch<FavoritesProvider>().count > 0,
+              label: Text('${context.watch<FavoritesProvider>().count}'),
+              child: const Icon(Icons.favorite),
+            ),
+            tooltip: 'Favorit',
+            onPressed: () {
+              Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (context) => const FavoritesPage(),
+                ),
+              );
+            },
+          ),
+          IconButton(
+            icon: const Icon(Icons.settings),
+            tooltip: 'Pengaturan',
+            onPressed: () {
+              Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (context) => const SettingsPage(),
+                ),
+              );
+            },
+          ),
+        ],
       ),
       body: ListView(
         padding: const EdgeInsets.all(16),

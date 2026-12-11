@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 
+import '../models/favorite_item.dart';
 import '../models/makeup_product.dart';
+import '../providers/favorites_provider.dart';
 import '../widgets/product_hero.dart';
 import '../widgets/product_image.dart';
 
@@ -12,7 +15,40 @@ class ProductDetailPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text(product.name)),
+      appBar: AppBar(
+        title: Text(product.name),
+        actions: <Widget>[
+          IconButton(
+            icon: Icon(
+              context.watch<FavoritesProvider>().isFavorite(
+                        'product:${product.id}',
+                      )
+                  ? Icons.favorite
+                  : Icons.favorite_border,
+              color: const Color(0xFFE87AA8),
+            ),
+            tooltip: 'Favorit',
+            onPressed: () {
+              final added = context.read<FavoritesProvider>().toggle(
+                    FavoriteItem(
+                      id: 'product:${product.id}',
+                      kind: 'product',
+                      title: product.name,
+                      subtitle: '${product.brand} • ${product.productType}',
+                      imageUrl: product.imageLink,
+                    ),
+                  );
+              ScaffoldMessenger.of(context).showSnackBar(
+                SnackBar(
+                  content: Text(
+                    added ? 'Ditambahkan ke favorit' : 'Dihapus dari favorit',
+                  ),
+                ),
+              );
+            },
+          ),
+        ],
+      ),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: <Widget>[
@@ -94,7 +130,9 @@ class ProductDetailPage extends StatelessWidget {
                       ? null
                       : CircleAvatar(backgroundColor: parsed, radius: 10),
                   label: Text(
-                    color.colourName.isEmpty ? color.hexValue : color.colourName,
+                    color.colourName.isEmpty
+                        ? color.hexValue
+                        : color.colourName,
                   ),
                 );
               }).toList(),
@@ -113,9 +151,8 @@ class ProductDetailPage extends StatelessWidget {
             const SizedBox(height: 8),
             Wrap(
               spacing: 8,
-              children: product.tagList
-                  .map((tag) => Chip(label: Text(tag)))
-                  .toList(),
+              children:
+                  product.tagList.map((tag) => Chip(label: Text(tag))).toList(),
             ),
           ],
         ],

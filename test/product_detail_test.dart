@@ -2,10 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
+import 'package:provider/provider.dart';
 
 import 'package:glowpedia_3009/models/makeup_product.dart';
 import 'package:glowpedia_3009/pages/product_detail_page.dart';
 import 'package:glowpedia_3009/pages/product_list_page.dart';
+import 'package:glowpedia_3009/providers/favorites_provider.dart';
+import 'package:glowpedia_3009/providers/settings_provider.dart';
 import 'package:glowpedia_3009/services/content_service.dart';
 import 'package:glowpedia_3009/services/makeup_api_service.dart';
 
@@ -31,12 +34,21 @@ MakeupProduct _fakeProduct(
   );
 }
 
+/// Membungkus halaman dengan provider yang sama seperti di main.dart.
+Widget _wrap(Widget home) {
+  return MultiProvider(
+    providers: [
+      ChangeNotifierProvider(create: (_) => FavoritesProvider()),
+      ChangeNotifierProvider(create: (_) => SettingsProvider()),
+    ],
+    child: MaterialApp(home: home),
+  );
+}
+
 void main() {
   testWidgets('Detail menampilkan nama, harga, rating, deskripsi, dan shade',
       (tester) async {
-    await tester.pumpWidget(
-      MaterialApp(home: ProductDetailPage(product: _fakeProduct())),
-    );
+    await tester.pumpWidget(_wrap(ProductDetailPage(product: _fakeProduct())));
     expect(
       find.text('Maybelline Color Sensational Lipstick'),
       findsNWidgets(2),
@@ -51,11 +63,9 @@ void main() {
   testWidgets('Detail menampilkan "Belum ada rating" bila rating null',
       (tester) async {
     await tester.pumpWidget(
-      MaterialApp(
-        home: ProductDetailPage(
-          product: _fakeProduct(rating: null, description: ''),
-        ),
-      ),
+      _wrap(ProductDetailPage(
+        product: _fakeProduct(rating: null, description: ''),
+      )),
     );
     expect(find.text('Belum ada rating'), findsOneWidget);
     expect(find.text('Tidak ada deskripsi untuk produk ini.'), findsOneWidget);
@@ -98,12 +108,10 @@ void main() {
       ),
     );
     await tester.pumpWidget(
-      MaterialApp(
-        home: ProductListPage(
-          apiService: MakeupApiService(client: client),
-          contentService: ContentService(client: contentClient),
-        ),
-      ),
+      _wrap(ProductListPage(
+        apiService: MakeupApiService(client: client),
+        contentService: ContentService(client: contentClient),
+      )),
     );
     await tester.pumpAndSettle();
     await tester.tap(find.text('Maybelline Color Sensational Lipstick'));

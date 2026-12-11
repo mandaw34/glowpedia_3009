@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
 
 import '../models/content_models.dart';
+import '../models/favorite_item.dart';
+import '../providers/favorites_provider.dart';
 import '../widgets/product_hero.dart';
 import '../widgets/product_image.dart';
 
@@ -19,7 +22,40 @@ class LocalProductDetailPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text(product.name)),
+      appBar: AppBar(
+        title: Text(product.name),
+        actions: <Widget>[
+          IconButton(
+            icon: Icon(
+              context.watch<FavoritesProvider>().isFavorite(
+                        'local_product:${product.id}',
+                      )
+                  ? Icons.favorite
+                  : Icons.favorite_border,
+              color: const Color(0xFFE87AA8),
+            ),
+            tooltip: 'Favorit',
+            onPressed: () {
+              final added = context.read<FavoritesProvider>().toggle(
+                    FavoriteItem(
+                      id: 'local_product:${product.id}',
+                      kind: 'local_product',
+                      title: product.name,
+                      subtitle: '${product.brand} • ${product.productType}',
+                      imageUrl: product.imageUrl,
+                    ),
+                  );
+              ScaffoldMessenger.of(context).showSnackBar(
+                SnackBar(
+                  content: Text(
+                    added ? 'Ditambahkan ke favorit' : 'Dihapus dari favorit',
+                  ),
+                ),
+              );
+            },
+          ),
+        ],
+      ),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: <Widget>[

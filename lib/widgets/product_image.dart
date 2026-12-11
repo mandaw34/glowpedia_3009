@@ -12,28 +12,75 @@ class ProductImage extends StatelessWidget {
   final double? height;
   final int? cacheWidth;
 
+  static const Map<String, String> _headers = <String, String>{
+    'User-Agent':
+        'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 '
+            '(KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36',
+    'Accept': 'image/jpeg,image/png,image/webp,image/*;q=0.8',
+  };
+
+  String get _fallbackUrl {
+    final width = cacheWidth == null
+        ? 1000
+        : (cacheWidth! * 2).clamp(168, 800).toInt();
+    final params = <String, String>{
+      'url': url,
+      'w': '$width',
+      'output': 'jpg',
+      'q': '80',
+    };
+    if (cacheWidth != null) {
+      params['h'] = '$width';
+      params['fit'] = 'cover';
+    }
+    return Uri.https('images.weserv.nl', '/', params).toString();
+  }
+
+  Widget _placeholder() {
+    return const ColoredBox(
+      color: Color(0xFFF9C5D5),
+      child: Center(
+        child: Icon(Icons.image, color: Color(0xFFE87AA8), size: 32),
+      ),
+    );
+  }
+
+  Widget _loading(
+    BuildContext context,
+    Widget child,
+    ImageChunkEvent? loadingProgress,
+  ) {
+    if (loadingProgress == null) return child;
+    return const ColoredBox(
+      color: Color(0xFFF9C5D5),
+      child: Center(
+        child: CircularProgressIndicator(color: Color(0xFFF7A8C4)),
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
+    if (url.trim().isEmpty) return _placeholder();
+
     return Image.network(
       url,
       height: height,
       fit: BoxFit.cover,
       cacheWidth: cacheWidth,
-      loadingBuilder: (context, child, loadingProgress) {
-        if (loadingProgress == null) return child;
-        return const ColoredBox(
-          color: Color(0xFFF9C5D5),
-          child: Center(
-            child: CircularProgressIndicator(color: Color(0xFFF7A8C4)),
-          ),
+      headers: _headers,
+      loadingBuilder: _loading,
+      errorBuilder: (context, error, stackTrace) {
+        return Image.network(
+          _fallbackUrl,
+          height: height,
+          fit: BoxFit.cover,
+          cacheWidth: cacheWidth,
+          headers: _headers,
+          loadingBuilder: _loading,
+          errorBuilder: (context, error, stackTrace) => _placeholder(),
         );
       },
-      errorBuilder: (context, error, stackTrace) => const ColoredBox(
-        color: Color(0xFFF9C5D5),
-        child: Center(
-          child: Icon(Icons.image, color: Color(0xFFE87AA8), size: 32),
-        ),
-      ),
     );
   }
 }

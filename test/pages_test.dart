@@ -2,8 +2,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
+import 'package:provider/provider.dart';
 
 import 'package:glowpedia_3009/pages/home_page.dart';
+import 'package:glowpedia_3009/providers/favorites_provider.dart';
+import 'package:glowpedia_3009/providers/settings_provider.dart';
 import 'package:glowpedia_3009/pages/product_list_page.dart';
 import 'package:glowpedia_3009/services/content_service.dart';
 import 'package:glowpedia_3009/services/makeup_api_service.dart';
@@ -67,16 +70,28 @@ ContentService _fakeContentService() {
   return ContentService(client: client);
 }
 
+/// Membungkus halaman dengan provider yang sama seperti di main.dart.
+Widget _wrap(Widget home) {
+  return MultiProvider(
+    providers: [
+      ChangeNotifierProvider(create: (_) => FavoritesProvider()),
+      ChangeNotifierProvider(create: (_) => SettingsProvider()),
+    ],
+    child: MaterialApp(home: home),
+  );
+}
+
 void main() {
-  testWidgets('Beranda menampilkan tagline dan 4 bagian Glowpedia',
+  testWidgets('Beranda menampilkan tagline dan bagian Glowpedia',
       (tester) async {
-    await tester.pumpWidget(
-      MaterialApp(home: HomePage()),
-    );
+    await tester.pumpWidget(_wrap(HomePage()));
     expect(find.text('Your Makeup & Skincare Companion'), findsOneWidget);
     expect(find.text('Makeup Guide'), findsOneWidget);
     expect(find.text('Skincare Guide'), findsOneWidget);
     expect(find.text('Ingredient Library'), findsOneWidget);
+    expect(find.byIcon(Icons.favorite), findsOneWidget);
+    expect(find.byIcon(Icons.settings), findsOneWidget);
+    expect(find.byIcon(Icons.dark_mode), findsNothing);
     expect(find.text('Product Reference'), findsOneWidget);
   });
 
@@ -86,8 +101,8 @@ void main() {
       (http.Request request) async => http.Response(_fakeProductsJson, 200),
     );
     await tester.pumpWidget(
-      MaterialApp(
-        home: ProductListPage(
+      _wrap(
+        ProductListPage(
           apiService: MakeupApiService(client: client),
           contentService: _fakeContentService(),
         ),
@@ -115,8 +130,8 @@ void main() {
       (http.Request request) async => http.Response('error', 500),
     );
     await tester.pumpWidget(
-      MaterialApp(
-        home: ProductListPage(
+      _wrap(
+        ProductListPage(
           apiService: MakeupApiService(client: client),
           contentService: _fakeContentService(),
         ),
@@ -124,5 +139,42 @@ void main() {
     );
     await tester.pumpAndSettle();
     expect(find.text('Coba lagi'), findsOneWidget);
+  });
+
+  testWidgets('Pengaturan berisi mode gelap dan tampilan grid/list',
+      (tester) async {
+    await tester.pumpWidget(_wrap(HomePage()));
+    await tester.tap(find.byIcon(Icons.settings));
+    await tester.pumpAndSettle();
+    expect(find.text('Pengaturan'), findsOneWidget);
+    expect(find.text('Mode gelap'), findsOneWidget);
+    expect(find.text('List'), findsOneWidget);
+    expect(find.text('Grid'), findsOneWidget);
+  });
+
+  testWidgets('Product Reference bisa dicari dan diubah ke grid',
+      (tester) async {
+    final client = MockClient(
+      (http.Request request) async => http.Response(_fakeProductsJson, 200),
+    );
+    await tester.pumpWidget(
+      _wrap(
+        ProductListPage(
+          apiService: MakeupApiService(client: client),
+          contentService: _fakeContentService(),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.byIcon(Icons.search));
+    await tester.pumpAndSettle();
+    await tester.enterText(find.byType(TextField), 'azarine');
+    await tester.pumpAndSettle();
+    expect(
+        find.text('Hydrasoothe Sunscreen Gel SPF 45 PA++++'), findsOneWidget);
+    expect(find.text('Maybelline Color Sensational Lipstick'), findsNothing);
+    await tester.tap(find.byIcon(Icons.grid_view));
+    await tester.pumpAndSettle();
+    expect(find.byType(GridView), findsOneWidget);
   });
 }
