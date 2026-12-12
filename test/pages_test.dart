@@ -181,4 +181,39 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byType(GridView), findsOneWidget);
   });
+
+  testWidgets('Product Reference bisa difilter jenis dan brand',
+      (tester) async {
+    final client = MockClient(
+      (http.Request request) async => http.Response(_fakeProductsJson, 200),
+    );
+    await tester.pumpWidget(
+      _wrap(
+        ProductListPage(
+          apiService: MakeupApiService(client: client),
+          contentService: _fakeContentService(),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    // filter jenis Skincare: produk makeup hilang, skincare lokal tetap.
+    await tester.tap(find.text('Skincare'));
+    await tester.pumpAndSettle();
+    expect(
+        find.text('Hydrasoothe Sunscreen Gel SPF 45 PA++++'), findsOneWidget);
+    expect(find.text('Maybelline Color Sensational Lipstick'), findsNothing);
+    // filter brand Azarine dari dropdown.
+    await tester.tap(find.text('Semua brand'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Azarine').last);
+    await tester.pumpAndSettle();
+    expect(
+        find.text('Hydrasoothe Sunscreen Gel SPF 45 PA++++'), findsOneWidget);
+    // kembali ke semua: brand ikut ter-reset, kedua produk tampil lagi.
+    await tester.tap(find.text('Semua'));
+    await tester.pumpAndSettle();
+    expect(find.text('Maybelline Color Sensational Lipstick'), findsOneWidget);
+    expect(
+        find.text('Hydrasoothe Sunscreen Gel SPF 45 PA++++'), findsOneWidget);
+  });
 }

@@ -11,6 +11,7 @@ import '../widgets/product_image.dart';
 import 'local_product_detail_page.dart';
 import 'product_detail_page.dart';
 
+
 class ProductListPage extends StatefulWidget {
   const ProductListPage({
     super.key,
@@ -30,6 +31,10 @@ class _ProductListPageState extends State<ProductListPage> {
   final TextEditingController _searchController = TextEditingController();
   bool _searching = false;
   String _query = '';
+  // Filter jenis: 'semua', 'makeup', atau 'skincare'.
+  String _category = 'semua';
+  // Filter brand; null berarti semua brand.
+  String? _brand;
 
   @override
   void dispose() {
@@ -146,125 +151,212 @@ class _ProductListPageState extends State<ProductListPage> {
           if (allProducts.isEmpty) {
             return const Center(child: Text('Belum ada produk.'));
           }
-          final products = _query.isEmpty
-              ? allProducts
-              : allProducts
-                  .where(
-                    (item) =>
-                        item.name.toLowerCase().contains(_query) ||
-                        item.subtitle.toLowerCase().contains(_query),
-                  )
-                  .toList();
-          if (products.isEmpty) {
-            return Center(
-              child: Padding(
-                padding: const EdgeInsets.all(24),
-                child: Text(
-                  'Tidak ada produk yang cocok dengan '
-                  '"${_searchController.text}".',
-                  textAlign: TextAlign.center,
+          // Daftar brand untuk dropdown mengikuti filter jenis yang aktif.
+          final brands = <String>{
+            for (final item in allProducts)
+              if ((_category == 'semua' || item.category == _category) &&
+                  item.brand.isNotEmpty)
+                item.brand,
+          }.toList()
+            ..sort(
+              (a, b) => a.toLowerCase().compareTo(b.toLowerCase()),
+            );
+          final products = allProducts.where((item) {
+            final matchesQuery = _query.isEmpty ||
+                item.name.toLowerCase().contains(_query) ||
+                item.subtitle.toLowerCase().contains(_query);
+            final matchesCategory =
+                _category == 'semua' || item.category == _category;
+            final matchesBrand = _brand == null || item.brand == _brand;
+            return matchesQuery && matchesCategory && matchesBrand;
+          }).toList();
+          return Column(
+            children: <Widget>[
+              Padding(
+                padding: const EdgeInsets.fromLTRB(12, 8, 12, 0),
+                child: Row(
+                  children: <Widget>[
+                    ChoiceChip(
+                      label: const Text('Semua'),
+                      selected: _category == 'semua',
+                      onSelected: (_) => setState(() {
+                        _category = 'semua';
+                        _brand = null;
+                      }),
+                    ),
+                    const SizedBox(width: 6),
+                    ChoiceChip(
+                      label: const Text('Makeup'),
+                      selected: _category == 'makeup',
+                      onSelected: (_) => setState(() {
+                        _category = 'makeup';
+                        _brand = null;
+                      }),
+                    ),
+                    const SizedBox(width: 6),
+                    ChoiceChip(
+                      label: const Text('Skincare'),
+                      selected: _category == 'skincare',
+                      onSelected: (_) => setState(() {
+                        _category = 'skincare';
+                        _brand = null;
+                      }),
+                    ),
+                    const Spacer(),
+                    DropdownButton<String?>(
+                      value: _brand,
+                      hint: const Text('Brand'),
+                      underline: const SizedBox.shrink(),
+                      items: <DropdownMenuItem<String?>>[
+                        const DropdownMenuItem<String?>(
+                          value: null,
+                          child: Text('Semua brand'),
+                        ),
+                        for (final brand in brands)
+                          DropdownMenuItem<String?>(
+                            value: brand,
+                            child: Text(brand),
+                          ),
+                      ],
+                      onChanged: (value) => setState(() {
+                        _brand = value;
+                      }),
+                    ),
+                  ],
                 ),
               ),
-            );
-          }
-          return RefreshIndicator(
-            onRefresh: _refresh,
-            child: isGridView
-                ? GridView.builder(
-                    padding: const EdgeInsets.all(12),
-                    gridDelegate:
-                        const SliverGridDelegateWithFixedCrossAxisCount(
-                      crossAxisCount: 2,
-                      crossAxisSpacing: 12,
-                      mainAxisSpacing: 12,
-                      childAspectRatio: 0.72,
-                    ),
-                    itemCount: products.length,
-                    itemBuilder: (context, index) {
-                      final item = products[index];
-                      return Card(
-                        clipBehavior: Clip.antiAlias,
-                        child: InkWell(
-                          onTap: () => item.openDetail(context),
+              Expanded(
+                child: products.isEmpty
+                    ? Center(
+                        child: Padding(
+                          padding: const EdgeInsets.all(24),
                           child: Column(
-                            crossAxisAlignment: CrossAxisAlignment.start,
+                            mainAxisSize: MainAxisSize.min,
                             children: <Widget>[
-                              Expanded(
-                                child: ProductHero(
-                                  productId: item.heroId,
-                                  child: SizedBox.expand(
-                                    child: ProductImage(
-                                      url: item.imageUrl,
-                                      cacheWidth: 400,
-                                    ),
-                                  ),
-                                ),
+                              const Text(
+                                'Tidak ada produk yang cocok dengan '
+                                'pencarian dan filter ini.',
+                                textAlign: TextAlign.center,
                               ),
-                              Padding(
-                                padding: const EdgeInsets.all(10),
-                                child: Column(
-                                  crossAxisAlignment: CrossAxisAlignment.start,
-                                  children: <Widget>[
-                                    Text(
-                                      item.name,
-                                      maxLines: 2,
-                                      overflow: TextOverflow.ellipsis,
-                                      style: const TextStyle(
-                                        fontWeight: FontWeight.bold,
+                              const SizedBox(height: 12),
+                              FilledButton(
+                                onPressed: () => setState(() {
+                                  _category = 'semua';
+                                  _brand = null;
+                                  _query = '';
+                                  _searchController.clear();
+                                }),
+                                child: const Text('Reset filter'),
+                              ),
+                            ],
+                          ),
+                        ),
+                      )
+                    : RefreshIndicator(
+                        onRefresh: _refresh,
+                        child: isGridView
+                            ? GridView.builder(
+                                padding: const EdgeInsets.all(12),
+                                gridDelegate:
+                                    const SliverGridDelegateWithFixedCrossAxisCount(
+                                  crossAxisCount: 2,
+                                  crossAxisSpacing: 12,
+                                  mainAxisSpacing: 12,
+                                  childAspectRatio: 0.72,
+                                ),
+                                itemCount: products.length,
+                                itemBuilder: (context, index) {
+                                  final item = products[index];
+                                  return Card(
+                                    clipBehavior: Clip.antiAlias,
+                                    child: InkWell(
+                                      onTap: () => item.openDetail(context),
+                                      child: Column(
+                                        crossAxisAlignment:
+                                            CrossAxisAlignment.start,
+                                        children: <Widget>[
+                                          Expanded(
+                                            child: ProductHero(
+                                              productId: item.heroId,
+                                              child: SizedBox.expand(
+                                                child: ProductImage(
+                                                  url: item.imageUrl,
+                                                  cacheWidth: 400,
+                                                ),
+                                              ),
+                                            ),
+                                          ),
+                                          Padding(
+                                            padding: const EdgeInsets.all(10),
+                                            child: Column(
+                                              crossAxisAlignment:
+                                                  CrossAxisAlignment.start,
+                                              children: <Widget>[
+                                                Text(
+                                                  item.name,
+                                                  maxLines: 2,
+                                                  overflow:
+                                                      TextOverflow.ellipsis,
+                                                  style: const TextStyle(
+                                                    fontWeight: FontWeight.bold,
+                                                  ),
+                                                ),
+                                                const SizedBox(height: 4),
+                                                Text(
+                                                  item.subtitle,
+                                                  maxLines: 2,
+                                                  overflow:
+                                                      TextOverflow.ellipsis,
+                                                ),
+                                                const SizedBox(height: 6),
+                                                Text(
+                                                  item.priceLabel,
+                                                  style: const TextStyle(
+                                                    color: Color(0xFFE87AA8),
+                                                    fontWeight: FontWeight.bold,
+                                                  ),
+                                                ),
+                                              ],
+                                            ),
+                                          ),
+                                        ],
                                       ),
                                     ),
-                                    const SizedBox(height: 4),
-                                    Text(
-                                      item.subtitle,
-                                      maxLines: 2,
-                                      overflow: TextOverflow.ellipsis,
+                                  );
+                                },
+                              )
+                            : ListView.builder(
+                                itemCount: products.length,
+                                itemBuilder: (context, index) {
+                                  final item = products[index];
+                                  return ListTile(
+                                    leading: ProductHero(
+                                      productId: item.heroId,
+                                      child: SizedBox(
+                                        width: 56,
+                                        height: 56,
+                                        child: ProductImage(
+                                          url: item.imageUrl,
+                                          cacheWidth: 168,
+                                        ),
+                                      ),
                                     ),
-                                    const SizedBox(height: 6),
-                                    Text(
+                                    title: Text(item.name),
+                                    subtitle: Text(item.subtitle),
+                                    trailing: Text(
                                       item.priceLabel,
                                       style: const TextStyle(
                                         color: Color(0xFFE87AA8),
                                         fontWeight: FontWeight.bold,
                                       ),
                                     ),
-                                  ],
-                                ),
+                                    onTap: () => item.openDetail(context),
+                                  );
+                                },
                               ),
-                            ],
-                          ),
-                        ),
-                      );
-                    },
-                  )
-                : ListView.builder(
-                    itemCount: products.length,
-                    itemBuilder: (context, index) {
-                      final item = products[index];
-                      return ListTile(
-                        leading: ProductHero(
-                          productId: item.heroId,
-                          child: SizedBox(
-                            width: 56,
-                            height: 56,
-                            child: ProductImage(
-                              url: item.imageUrl,
-                              cacheWidth: 168,
-                            ),
-                          ),
-                        ),
-                        title: Text(item.name),
-                        subtitle: Text(item.subtitle),
-                        trailing: Text(
-                          item.priceLabel,
-                          style: const TextStyle(
-                            color: Color(0xFFE87AA8),
-                            fontWeight: FontWeight.bold,
-                          ),
-                        ),
-                        onTap: () => item.openDetail(context),
-                      );
-                    },
-                  ),
+                      ),
+              ),
+            ],
           );
         },
       ),
@@ -277,6 +369,8 @@ class _ProductItem {
   const _ProductItem({
     required this.heroId,
     required this.name,
+    required this.brand,
+    required this.category,
     required this.subtitle,
     required this.priceLabel,
     required this.imageUrl,
@@ -287,6 +381,8 @@ class _ProductItem {
     return _ProductItem(
       heroId: product.id,
       name: product.name,
+      brand: product.brand,
+      category: 'makeup',
       subtitle: '${product.brand} • ${product.productType} • makeup',
       priceLabel: product.displayPriceIdr,
       imageUrl: product.imageLink,
@@ -304,6 +400,8 @@ class _ProductItem {
     return _ProductItem(
       heroId: heroId,
       name: product.name,
+      brand: product.brand,
+      category: 'skincare',
       subtitle: '${product.brand} • ${product.productType} • skincare lokal',
       priceLabel: product.displayPriceIdr,
       imageUrl: product.imageUrl,
@@ -322,6 +420,10 @@ class _ProductItem {
 
   final int heroId;
   final String name;
+  final String brand;
+
+  /// 'makeup' dari Makeup API atau 'skincare' dari produk lokal.
+  final String category;
   final String subtitle;
   final String priceLabel;
   final String imageUrl;
