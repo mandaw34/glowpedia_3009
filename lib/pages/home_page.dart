@@ -8,6 +8,7 @@ import 'content_list_page.dart';
 import 'favorites_page.dart';
 import 'product_list_page.dart';
 import 'settings_page.dart';
+import 'skin_quiz_page.dart';
 
 class HomePage extends StatelessWidget {
   HomePage({
@@ -112,6 +113,20 @@ class HomePage extends StatelessWidget {
             title: 'Ingredient Library',
             subtitle: 'Niacinamide, Retinol, Hyaluronic Acid, dan lainnya.',
             onTap: () => _openContent(context, ContentSection.ingredients),
+          ),
+          _SectionCard(
+            icon: Icons.quiz,
+            title: 'Skin Quiz',
+            subtitle: 'Pilih tipe kulit dan permasalahan, dapat rekomendasi.',
+            onTap: () {
+              Navigator.of(context).push(
+                MaterialPageRoute<void>(
+                  builder: (context) => SkinQuizPage(
+                    contentService: contentService,
+                  ),
+                ),
+              );
+            },
           ),
           _SectionCard(
             icon: Icons.shopping_bag,

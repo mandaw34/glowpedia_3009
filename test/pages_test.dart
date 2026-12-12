@@ -92,6 +92,10 @@ void main() {
     expect(find.byIcon(Icons.favorite), findsOneWidget);
     expect(find.byIcon(Icons.settings), findsOneWidget);
     expect(find.byIcon(Icons.dark_mode), findsNothing);
+    expect(find.text('Skin Quiz'), findsOneWidget);
+    // Product Reference sekarang di bawah lipatan layar, jadi geser dulu.
+    await tester.drag(find.byType(ListView), const Offset(0, -300));
+    await tester.pumpAndSettle();
     expect(find.text('Product Reference'), findsOneWidget);
   });
 
