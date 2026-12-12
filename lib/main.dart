@@ -5,19 +5,38 @@ import 'pages/home_page.dart';
 import 'providers/favorites_provider.dart';
 import 'providers/settings_provider.dart';
 
-void main() {
-  runApp(const GlowpediaApp());
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+
+  final favorites = FavoritesProvider();
+  final settings = SettingsProvider();
+  await Future.wait<void>(<Future<void>>[
+    favorites.load(),
+    settings.load(),
+  ]);
+
+  runApp(GlowpediaApp(favorites: favorites, settings: settings));
 }
 
 class GlowpediaApp extends StatelessWidget {
-  const GlowpediaApp({super.key});
+  const GlowpediaApp({super.key, this.favorites, this.settings});
+
+  final FavoritesProvider? favorites;
+  final SettingsProvider? settings;
 
   @override
   Widget build(BuildContext context) {
+    // MultiProvider memasang state bersama di atas MaterialApp supaya semua halaman di bawahnya bisa membaca provider yg sama
     return MultiProvider(
       providers: [
-        ChangeNotifierProvider(create: (_) => FavoritesProvider()),
-        ChangeNotifierProvider(create: (_) => SettingsProvider()),
+        if (favorites != null)
+          ChangeNotifierProvider<FavoritesProvider>.value(value: favorites!)
+        else
+          ChangeNotifierProvider(create: (_) => FavoritesProvider()),
+        if (settings != null)
+          ChangeNotifierProvider<SettingsProvider>.value(value: settings!)
+        else
+          ChangeNotifierProvider(create: (_) => SettingsProvider()),
       ],
       child: Builder(
         builder: (context) {
