@@ -26,7 +26,7 @@ class GlowpediaApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    // MultiProvider memasang state bersama di atas MaterialApp supaya semua halaman di bawahnya bisa membaca provider yg sama
+
     return MultiProvider(
       providers: [
         if (favorites != null)
@@ -48,6 +48,8 @@ class GlowpediaApp extends StatelessWidget {
             themeMode: settings.isDarkMode ? ThemeMode.dark : ThemeMode.light,
             theme: ThemeData(
               useMaterial3: true,
+              // Font kustom Poppins dari assets/fonts (lihat pubspec.yaml).
+              fontFamily: 'Poppins',
               colorScheme: ColorScheme.fromSeed(
                 seedColor: const Color(0xFFF7A8C4),
                 brightness: Brightness.light,
@@ -61,6 +63,7 @@ class GlowpediaApp extends StatelessWidget {
             ),
             darkTheme: ThemeData(
               useMaterial3: true,
+              fontFamily: 'Poppins',
               colorScheme: ColorScheme.fromSeed(
                 seedColor: const Color(0xFFF7A8C4),
                 brightness: Brightness.dark,

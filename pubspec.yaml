@@ -67,6 +67,21 @@ flutter:
   # the material Icons class.
   uses-material-design: true
 
+  # Logo Glowpedia yang ditampilkan di beranda.
+  assets:
+    - assets/images/glowpedia_logo.png
+
+  # Font kustom Poppins (lisensi SIL OFL 1.1, lihat assets/fonts/OFL.txt).
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: assets/fonts/Poppins-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Poppins-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Poppins-Bold.ttf
+          weight: 700
+
   # To add assets to your application, add an assets section, like this:
   # assets:
   #   - images/a_dot_burr.jpeg

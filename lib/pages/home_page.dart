@@ -66,18 +66,40 @@ class HomePage extends StatelessWidget {
               gradient: const LinearGradient(
                 colors: <Color>[
                   Color(0xFFFFFFFF),
-                  Color(0xFFE8E8E8),
-                  Color(0xFFC0C0C0),
+                  Color(0xFFF9C5D5),
+                  Color(0xFFF7A8C4),
                 ],
                 begin: Alignment.topLeft,
                 end: Alignment.bottomRight,
               ),
               borderRadius: BorderRadius.circular(16),
-              border: Border.all(color: const Color(0xFFE0E0E0)),
+              border: Border.all(color: const Color(0xFFF7A8C4)),
             ),
-            child: const Column(
+            child: Column(
               children: <Widget>[
-                Text(
+                // logo muncul halus sekali saat beranda dibuka, (fade-in + naik sedikit), ga berulang.
+                TweenAnimationBuilder<double>(
+                  tween: Tween<double>(begin: 0, end: 1),
+                  duration: const Duration(milliseconds: 600),
+                  curve: Curves.easeOut,
+                  builder: (context, value, child) {
+                    return Opacity(
+                      opacity: value,
+                      child: Transform.translate(
+                        offset: Offset(0, (1 - value) * 12),
+                        child: child,
+                      ),
+                    );
+                  },
+                  child: Image.asset(
+                    'assets/images/glowpedia_logo.png',
+                    width: 76,
+                    height: 76,
+                    semanticLabel: 'Logo Glowpedia',
+                  ),
+                ),
+                const SizedBox(height: 8),
+                const Text(
                   'Your Makeup & Skincare Companion',
                   textAlign: TextAlign.center,
                   style: TextStyle(
@@ -86,8 +108,8 @@ class HomePage extends StatelessWidget {
                     color: Color(0xFF2B2B2B),
                   ),
                 ),
-                SizedBox(height: 4),
-                Text(
+                const SizedBox(height: 4),
+                const Text(
                   'Panduan makeup, skincare, ingredients, dan referensi produk.',
                   textAlign: TextAlign.center,
                   style: TextStyle(color: Color(0xFF555555)),
