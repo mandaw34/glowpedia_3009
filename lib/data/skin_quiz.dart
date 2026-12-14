@@ -1,5 +1,9 @@
+// Logika hitung rekomendasi Skin Quiz dipisah di sini,
+// biar halaman kuis fokus menampilkan pilihan dan hasil saja.
+
 import '../models/content_models.dart';
 
+// Hasil akhir kuis: ingredient, urutan pakai, tips, dan produk.
 class SkinQuizResult {
   const SkinQuizResult({
     required this.profile,

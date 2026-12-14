@@ -1,3 +1,6 @@
+// Urusan simpan favorit ke SQLite ada di file ini.
+// Jadi favorit tidak hilang waktu aplikasi ditutup.
+
 import 'package:path/path.dart' as p;
 import 'package:sqflite/sqflite.dart';
 
@@ -7,6 +10,7 @@ import '../models/favorite_item.dart';
 abstract class FavoritesStore {
   Future<List<FavoriteItem>> loadAll();
 
+  // Simpan favorit baru, kalau sudah ada datanya diperbarui.
   Future<void> insert(FavoriteItem item);
 
   Future<void> delete(String id);
@@ -19,6 +23,7 @@ class FavoritesDatabase implements FavoritesStore {
 
   Database? _database;
 
+  // Database dibuka sekali saja, tabel favorit dibuat kalau belum ada.
   Future<Database> _open() async {
     final existing = _database;
     if (existing != null) return existing;

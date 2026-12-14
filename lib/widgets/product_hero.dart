@@ -1,3 +1,5 @@
+// Pembungkus animasi Hero gambar produk dari daftar ke detail.
+
 import 'package:flutter/material.dart';
 
 class ProductHero extends StatelessWidget {

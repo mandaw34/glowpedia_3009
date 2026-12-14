@@ -1,3 +1,6 @@
+// Halaman semua item favorit yang tersimpan.
+// Bisa dihapus satu-satu pakai swipe atau dihapus semua sekaligus.
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
@@ -83,6 +86,7 @@ class FavoritesPage extends StatelessWidget {
               itemCount: favorites.count,
               itemBuilder: (context, index) {
                 final item = favorites.items[index];
+                // Geser item ke samping untuk menghapus favorit.
                 return Dismissible(
                   key: ValueKey<String>(item.id),
                   direction: DismissDirection.endToStart,

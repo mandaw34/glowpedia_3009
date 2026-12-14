@@ -1,3 +1,6 @@
+// Halaman masuk dan daftar akun pakai email dan kata sandi.
+// Di sini juga ada lupa kata sandi.
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

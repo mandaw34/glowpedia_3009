@@ -1,3 +1,6 @@
+// Bentuk data satu item favorit.
+// Dipakai sama untuk produk makeup, skincare, panduan, dan ingredient.
+
 class FavoriteItem {
   const FavoriteItem({
     required this.id,

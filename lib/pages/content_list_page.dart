@@ -1,3 +1,6 @@
+// Halaman daftar untuk panduan dan Ingredient Library.
+// Isinya diambil dari JSON kurasi, lalu item bisa dibuka ke detail.
+
 import 'package:flutter/material.dart';
 
 import '../models/content_models.dart';

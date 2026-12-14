@@ -1,3 +1,6 @@
+// Detail produk skincare lokal, lengkap dengan kandungan dan cara pakai.
+// Double tap gambar juga bisa untuk tambah atau hapus favorit.
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

@@ -1,3 +1,6 @@
+// Provider autentikasi, jembatan antara halaman login dan Firebase.
+// Status loading dan pesan error juga diatur dari sini.
+
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';

@@ -1,3 +1,6 @@
+// Provider favorit: data favorit dipakai bersama di detail, beranda,
+// dan halaman Favorit, jadi semuanya selalu sinkron.
+
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
@@ -43,6 +46,7 @@ class FavoritesProvider extends ChangeNotifier {
       _items
         ..clear()
         ..addAll(stored);
+      // Kasih tahu halaman lain supaya tampilannya ikut berubah.
       notifyListeners();
     } catch (error) {
       // Database gagal dibuka: aplikasi tetap jalan dengan daftar
@@ -51,6 +55,7 @@ class FavoritesProvider extends ChangeNotifier {
   }
 
   /// menambah favorit kalau belum ada, menghapusnya kalau sudah ada.
+  // Kalau sudah favorit dihapus, kalau belum ditambahkan.
   bool toggle(FavoriteItem item) {
     if (isFavorite(item.id)) {
       remove(item.id);

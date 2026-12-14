@@ -1,3 +1,6 @@
+// Widget gambar produk dengan loading dan gambar pengganti kalau gagal.
+// Sekalian ada double tap favorit dengan animasi hati besar.
+
 import 'package:flutter/material.dart';
 
 class ProductImage extends StatelessWidget {
@@ -68,6 +71,7 @@ class ProductImage extends StatelessWidget {
       cacheWidth: cacheWidth,
       headers: _headers,
       loadingBuilder: _loading,
+      // Kalau gambar asli gagal, coba jalur cadangan dulu.
       errorBuilder: (context, error, stackTrace) {
         return Image.network(
           _fallbackUrl,
@@ -88,6 +92,7 @@ class DoubleTapFavoriteImage extends StatefulWidget {
   const DoubleTapFavoriteImage({
     super.key,
     required this.child,
+    // Double tap gambar untuk favorit, sekalian muncul animasi hati.
     required this.onDoubleTap,
   });
 

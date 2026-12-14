@@ -1,3 +1,6 @@
+// Halaman Skin Quiz: pilih tipe kulit dan masalah kulit,
+// lalu hasilnya berupa rekomendasi ingredient dan produk lokal.
+
 import 'package:flutter/material.dart';
 
 import '../data/skin_quiz.dart';

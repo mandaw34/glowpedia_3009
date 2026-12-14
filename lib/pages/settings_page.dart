@@ -1,3 +1,5 @@
+// Pengaturan mode gelap, tampilan list/grid, info akun, dan logout.
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

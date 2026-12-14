@@ -1,3 +1,6 @@
+// Semua urusan Firebase Authentication dikumpulkan di sini:
+// daftar, login, lupa kata sandi, dan logout.
+
 import 'package:firebase_auth/firebase_auth.dart';
 
 /// Layanan autentikasi Glowpedia.
@@ -42,6 +45,7 @@ class FirebaseAuthService implements AuthService {
         email: email.trim(),
         password: kataSandi,
       );
+    // Pesan error Firebase diterjemahkan biar gampang dipahami.
     } on FirebaseAuthException catch (e) {
       throw AuthException(pesanGalat(e.code));
     }

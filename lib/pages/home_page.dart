@@ -1,3 +1,6 @@
+// Beranda Glowpedia: logo, menu utama, favorit, dan pengaturan.
+// Dari sini pengguna memilih mau belajar bagian yang mana.
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
@@ -79,6 +82,7 @@ class HomePage extends StatelessWidget {
               children: <Widget>[
                 // Logo muncul halus sekali saat beranda dibuka
                 // (fade-in + naik sedikit), tidak berulang.
+                // Logo muncul pelan-pelan waktu beranda pertama dibuka.
                 TweenAnimationBuilder<double>(
                   tween: Tween<double>(begin: 0, end: 1),
                   duration: const Duration(milliseconds: 600),
@@ -100,21 +104,20 @@ class HomePage extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 8),
-                Text(
+                const Text(
                   'Your Makeup & Skincare Companion',
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontSize: 18,
                     fontWeight: FontWeight.bold,
-                    color: Theme.of(context).colorScheme.onSurface,
+                    color: Color(0xFF4A2C3A),
                   ),
                 ),
                 const SizedBox(height: 4),
-                Text(
+                const Text(
                   'Panduan makeup, skincare, ingredients, dan referensi produk.',
                   textAlign: TextAlign.center,
-                  style: TextStyle(
-                      color: Theme.of(context).colorScheme.onSurfaceVariant),
+                  style: TextStyle(color: Color(0xFF6D4C5E)),
                 ),
               ],
             ),
@@ -200,17 +203,17 @@ class _SectionCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Card(
-      color: Colors.white,
+      color: Theme.of(context).colorScheme.surface,
       margin: const EdgeInsets.only(bottom: 12),
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(16),
-        side: const BorderSide(color: Color(0xFFE0E0E0)),
+        side: BorderSide(color: Theme.of(context).colorScheme.outlineVariant),
       ),
       child: ListTile(
         leading: CircleAvatar(
           backgroundColor: const Color(0xFFF9C5D5),
           child: Icon(icon,
-              size: 24, color: Theme.of(context).colorScheme.onSurface),
+              size: 24, color: const Color(0xFF4A2C3A)),
         ),
         title: Text(
           title,

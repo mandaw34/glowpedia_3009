@@ -1,3 +1,6 @@
+// Titik mulai aplikasi. Di sini Firebase disiapkan, provider dipasang,
+// lalu AuthGate menentukan pengguna masuk ke login atau beranda.
+
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
@@ -10,6 +13,8 @@ import 'providers/favorites_provider.dart';
 import 'providers/settings_provider.dart';
 import 'services/auth_service.dart';
 
+// Provider dibaca dulu sebelum tampilan pertama muncul,
+// supaya tema dan favorit langsung benar dari awal.
 Future<void> main() async {
   // Wajib sebelum memakai plugin (SQLite, SharedPreferences)
   // di luar runApp.

@@ -1,3 +1,6 @@
+// Penjaga pintu aplikasi: sudah login masuk beranda,
+// belum login diarahkan ke halaman login.
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

@@ -1,3 +1,6 @@
+// Model produk makeup dari Makeup API.
+// Di sini juga harga dolar diubah jadi tampilan rupiah.
+
 class ProductColor {
   const ProductColor({
     required this.hexValue,
@@ -40,6 +43,7 @@ class MakeupProduct {
     required this.productColors,
   });
 
+  // Ubah satu item JSON dari API jadi objek produk.
   factory MakeupProduct.fromJson(Map<String, dynamic> json) {
     return MakeupProduct(
       id: _asInt(json['id']),

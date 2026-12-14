@@ -1,3 +1,6 @@
+// Product Reference: gabungan produk makeup dari API dan skincare lokal.
+// Ada pencarian, filter kategori dan brand, plus tampilan list/grid.
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
@@ -48,6 +51,7 @@ class _ProductListPageState extends State<ProductListPage> {
   }
 
   Future<List<_ProductItem>> _loadProducts() async {
+    // Data makeup dan skincare lokal diambil bersamaan biar tidak lama.
     final results = await Future.wait<Object>(<Future<Object>>[
       widget.apiService.fetchProducts(),
       widget.contentService.fetchContent(),
@@ -259,6 +263,7 @@ class _ProductListPageState extends State<ProductListPage> {
                     : RefreshIndicator(
                         onRefresh: _refresh,
                         child: isGridView
+                            // Tampilan grid dua kolom untuk Product Reference.
                             ? GridView.builder(
                                 padding: const EdgeInsets.all(12),
                                 gridDelegate:
@@ -329,6 +334,7 @@ class _ProductListPageState extends State<ProductListPage> {
                                   );
                                 },
                               )
+                            // Tampilan daftar biasa, dipakai kalau mode list dipilih.
                             : ListView.builder(
                                 itemCount: products.length,
                                 itemBuilder: (context, index) {

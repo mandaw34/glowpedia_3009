@@ -1,3 +1,6 @@
+// Mengambil produk makeup dari Makeup API.
+// Kalau server bermasalah, error-nya dilempar ke halaman untuk ditampilkan.
+
 import 'dart:convert';
 
 import 'package:http/http.dart' as http;
@@ -41,6 +44,7 @@ class MakeupApiService {
     final response = await _client
         .get(uri)
         .timeout(const Duration(seconds: 20));
+    // Cek dulu jawaban servernya berhasil atau tidak.
     if (response.statusCode != 200) {
       throw Exception(
         'Gagal memuat produk (HTTP ${response.statusCode})',

@@ -1,3 +1,6 @@
+// Detail produk makeup dari API, termasuk harga, rating, shade, dan tag.
+// Gambarnya nyambung dari daftar pakai animasi Hero.
+
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 

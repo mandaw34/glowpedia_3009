@@ -1,8 +1,12 @@
+// Provider pengaturan: mode gelap dan pilihan list/grid.
+// Pilihannya disimpan supaya tidak berubah setelah aplikasi dibuka lagi.
+
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+// Pengaturan disimpan di HP pakai SharedPreferences.
 /// pengaturan disimpan permanen dengan SharedPreferences
 class SettingsProvider extends ChangeNotifier {
   static const String _darkModeKey = 'is_dark_mode';

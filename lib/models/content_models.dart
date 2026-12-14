@@ -1,3 +1,6 @@
+// Model untuk data panduan, ingredient, dan produk skincare lokal.
+// fromJson mengubah data JSON dari GitHub jadi objek Dart.
+
 class Ingredient {
   const Ingredient({
     required this.id,

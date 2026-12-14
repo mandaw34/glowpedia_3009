@@ -1,3 +1,6 @@
+// Mengambil JSON kurasi Glowpedia dari GitHub.
+// Isinya panduan, ingredient, dan katalog skincare lokal.
+
 import 'dart:convert';
 
 import 'package:http/http.dart' as http;
@@ -17,6 +20,7 @@ class ContentService {
     final response = await _client
         .get(Uri.parse(contentUrl))
         .timeout(const Duration(seconds: 20));
+    // Cek dulu jawaban servernya berhasil atau tidak.
     if (response.statusCode != 200) {
       throw Exception(
         'Gagal memuat konten Glowpedia (HTTP ${response.statusCode})',
