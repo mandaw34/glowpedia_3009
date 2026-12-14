@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "976537892715",
+    "project_id": "glowpedia-3009",
+    "storage_bucket": "glowpedia-3009.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:976537892715:android:b81c6cdb36f19c61fc7e2e",
+        "android_client_info": {
+          "package_name": "dev.appmob.devina.glowpedia_3009"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8AkCE0csnJOtU-phl_gvgjOLgRRNThH8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

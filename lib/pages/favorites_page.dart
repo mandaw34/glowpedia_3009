@@ -12,7 +12,46 @@ class FavoritesPage extends StatelessWidget {
     final favorites = context.watch<FavoritesProvider>();
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Favorit')),
+      appBar: AppBar(
+        title: const Text('Favorit'),
+        actions: <Widget>[
+          if (!favorites.isEmpty)
+            IconButton(
+              icon: const Icon(Icons.delete_sweep),
+              tooltip: 'Hapus semua favorit',
+              onPressed: () async {
+                final yakin = await showDialog<bool>(
+                  context: context,
+                  builder: (context) => AlertDialog(
+                    title: const Text('Hapus semua favorit?'),
+                    content: Text(
+                      '${favorites.count} produk akan dihapus dari '
+                      'daftar favorit.',
+                    ),
+                    actions: <Widget>[
+                      TextButton(
+                        onPressed: () => Navigator.pop(context, false),
+                        child: const Text('Batal'),
+                      ),
+                      FilledButton(
+                        onPressed: () => Navigator.pop(context, true),
+                        child: const Text('Hapus semua'),
+                      ),
+                    ],
+                  ),
+                );
+                if (yakin == true && context.mounted) {
+                  context.read<FavoritesProvider>().clear();
+                  ScaffoldMessenger.of(context).showSnackBar(
+                    const SnackBar(
+                      content: Text('Semua favorit dihapus'),
+                    ),
+                  );
+                }
+              },
+            ),
+        ],
+      ),
       body: favorites.isEmpty
           ? const Center(
               child: Padding(

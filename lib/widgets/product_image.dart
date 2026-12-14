@@ -13,16 +13,14 @@ class ProductImage extends StatelessWidget {
   final int? cacheWidth;
 
   static const Map<String, String> _headers = <String, String>{
-    'User-Agent':
-        'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 '
-            '(KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36',
+    'User-Agent': 'Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36 '
+        '(KHTML, like Gecko) Chrome/120.0 Mobile Safari/537.36',
     'Accept': 'image/jpeg,image/png,image/webp,image/*;q=0.8',
   };
 
   String get _fallbackUrl {
-    final width = cacheWidth == null
-        ? 1000
-        : (cacheWidth! * 2).clamp(168, 800).toInt();
+    final width =
+        cacheWidth == null ? 1000 : (cacheWidth! * 2).clamp(168, 800).toInt();
     final params = <String, String>{
       'url': url,
       'w': '$width',
@@ -81,6 +79,67 @@ class ProductImage extends StatelessWidget {
           errorBuilder: (context, error, stackTrace) => _placeholder(),
         );
       },
+    );
+  }
+}
+
+/// ketuk 2x un add fav 
+class DoubleTapFavoriteImage extends StatefulWidget {
+  const DoubleTapFavoriteImage({
+    super.key,
+    required this.child,
+    required this.onDoubleTap,
+  });
+
+  final Widget child;
+
+  final bool Function() onDoubleTap;
+
+  @override
+  State<DoubleTapFavoriteImage> createState() => _DoubleTapFavoriteImageState();
+}
+
+class _DoubleTapFavoriteImageState extends State<DoubleTapFavoriteImage> {
+  bool _showHeart = false;
+  bool _added = true;
+
+  Future<void> _handleDoubleTap() async {
+    final added = widget.onDoubleTap();
+    setState(() {
+      _added = added;
+      _showHeart = true;
+    });
+    await Future<void>.delayed(const Duration(milliseconds: 650));
+    if (mounted) setState(() => _showHeart = false);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      onDoubleTap: _handleDoubleTap,
+      child: Stack(
+        alignment: Alignment.center,
+        children: <Widget>[
+          widget.child,
+          AnimatedScale(
+            scale: _showHeart ? 1 : 0.4,
+            duration: const Duration(milliseconds: 220),
+            curve: Curves.easeOutBack,
+            child: AnimatedOpacity(
+              opacity: _showHeart ? 1 : 0,
+              duration: const Duration(milliseconds: 180),
+              child: Icon(
+                _added ? Icons.favorite : Icons.favorite_border,
+                size: 96,
+                color: const Color(0xFFE87AA8),
+                shadows: const <Shadow>[
+                  Shadow(color: Colors.black38, blurRadius: 16),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

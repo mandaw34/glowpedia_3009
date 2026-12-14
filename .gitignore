@@ -41,3 +41,8 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Kunci rilis Android: jangan pernah di-commit.
+/android/key.properties
+*.jks
+*.keystore

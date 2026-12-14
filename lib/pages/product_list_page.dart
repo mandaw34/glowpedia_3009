@@ -11,7 +11,6 @@ import '../widgets/product_image.dart';
 import 'local_product_detail_page.dart';
 import 'product_detail_page.dart';
 
-
 class ProductListPage extends StatefulWidget {
   const ProductListPage({
     super.key,
@@ -151,7 +150,7 @@ class _ProductListPageState extends State<ProductListPage> {
           if (allProducts.isEmpty) {
             return const Center(child: Text('Belum ada produk.'));
           }
-          // Daftar brand untuk dropdown mengikuti filter jenis yang aktif.
+          // daftar brand untuk dropdown mengikuti filter jenis yang aktif.
           final brands = <String>{
             for (final item in allProducts)
               if ((_category == 'semua' || item.category == _category) &&
@@ -174,36 +173,41 @@ class _ProductListPageState extends State<ProductListPage> {
             children: <Widget>[
               Padding(
                 padding: const EdgeInsets.fromLTRB(12, 8, 12, 0),
-                child: Row(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
                   children: <Widget>[
-                    ChoiceChip(
-                      label: const Text('Semua'),
-                      selected: _category == 'semua',
-                      onSelected: (_) => setState(() {
-                        _category = 'semua';
-                        _brand = null;
-                      }),
+                    Row(
+                      children: <Widget>[
+                        ChoiceChip(
+                          label: const Text('Semua'),
+                          selected: _category == 'semua',
+                          onSelected: (_) => setState(() {
+                            _category = 'semua';
+                            _brand = null;
+                          }),
+                        ),
+                        const SizedBox(width: 6),
+                        ChoiceChip(
+                          label: const Text('Makeup'),
+                          selected: _category == 'makeup',
+                          onSelected: (_) => setState(() {
+                            _category = 'makeup';
+                            _brand = null;
+                          }),
+                        ),
+                        const SizedBox(width: 6),
+                        ChoiceChip(
+                          label: const Text('Skincare'),
+                          selected: _category == 'skincare',
+                          onSelected: (_) => setState(() {
+                            _category = 'skincare';
+                            _brand = null;
+                          }),
+                        ),
+                      ],
                     ),
-                    const SizedBox(width: 6),
-                    ChoiceChip(
-                      label: const Text('Makeup'),
-                      selected: _category == 'makeup',
-                      onSelected: (_) => setState(() {
-                        _category = 'makeup';
-                        _brand = null;
-                      }),
-                    ),
-                    const SizedBox(width: 6),
-                    ChoiceChip(
-                      label: const Text('Skincare'),
-                      selected: _category == 'skincare',
-                      onSelected: (_) => setState(() {
-                        _category = 'skincare';
-                        _brand = null;
-                      }),
-                    ),
-                    const Spacer(),
                     DropdownButton<String?>(
+                      isExpanded: true,
                       value: _brand,
                       hint: const Text('Brand'),
                       underline: const SizedBox.shrink(),

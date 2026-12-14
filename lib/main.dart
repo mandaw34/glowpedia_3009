@@ -1,13 +1,23 @@
+import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import 'firebase_options.dart';
+import 'pages/auth_gate.dart';
 import 'pages/home_page.dart';
+import 'providers/auth_provider.dart';
 import 'providers/favorites_provider.dart';
 import 'providers/settings_provider.dart';
+import 'services/auth_service.dart';
 
 Future<void> main() async {
+  // Wajib sebelum memakai plugin (SQLite, SharedPreferences)
+  // di luar runApp.
   WidgetsFlutterBinding.ensureInitialized();
 
+  // Favorit dan pengaturan dimuat dulu sebelum frame pertama,
+  // supaya daftar favorit langsung terisi dan tema tidak berkedip
+  // dari terang ke gelap saat aplikasi dibuka.
   final favorites = FavoritesProvider();
   final settings = SettingsProvider();
   await Future.wait<void>(<Future<void>>[
@@ -15,18 +25,57 @@ Future<void> main() async {
     settings.load(),
   ]);
 
-  runApp(GlowpediaApp(favorites: favorites, settings: settings));
+  // Konfigurasi Firebase asli dihasilkan oleh flutterfire configure
+  // ke lib/firebase_options.dart, lalu dipakai di sini.
+  // Di iOS, GoogleService-Info.plist membuat Firebase terinisialisasi
+  // otomatis secara native, jadi inisialisasi Dart hanya dijalankan
+  // bila belum ada aplikasi Firebase (misalnya di Android).
+  try {
+    await Firebase.initializeApp(
+      options: DefaultFirebaseOptions.currentPlatform,
+    );
+  } on FirebaseException catch (e) {
+    // Di iOS aplikasi Firebase bawaan bisa sudah dibuat native dari
+    // GoogleService-Info.plist; itu bukan kegagalan, lanjut saja.
+    if (e.code != 'duplicate-app') rethrow;
+  }
+  final auth = AuthProvider(FirebaseAuthService());
+
+  runApp(GlowpediaApp(
+    favorites: favorites,
+    settings: settings,
+    auth: auth,
+    cekFirebase: true,
+  ));
 }
 
 class GlowpediaApp extends StatelessWidget {
-  const GlowpediaApp({super.key, this.favorites, this.settings});
+  const GlowpediaApp({
+    super.key,
+    this.favorites,
+    this.settings,
+    this.auth,
+    this.cekFirebase = false,
+  });
 
+  /// Provider yang sudah dimuat di `main()`. Kalau kosong (misalnya
+  /// di widget test), provider baru dibuat di dalam aplikasi.
   final FavoritesProvider? favorites;
   final SettingsProvider? settings;
 
+  /// Provider autentikasi dari `main()`. Di widget test boleh
+  /// diisi AuthProvider dengan layanan palsu.
+  final AuthProvider? auth;
+
+  /// True hanya dari `main()`: bila Firebase belum dikonfigurasi,
+  /// tampilkan halaman petunjuk. Widget test membiarkannya false
+  /// supaya beranda bisa diuji tanpa Firebase.
+  final bool cekFirebase;
+
   @override
   Widget build(BuildContext context) {
-
+    // MultiProvider memasang state bersama di atas MaterialApp supaya
+    // semua halaman di bawahnya bisa membaca provider yang sama.
     return MultiProvider(
       providers: [
         if (favorites != null)
@@ -37,6 +86,8 @@ class GlowpediaApp extends StatelessWidget {
           ChangeNotifierProvider<SettingsProvider>.value(value: settings!)
         else
           ChangeNotifierProvider(create: (_) => SettingsProvider()),
+        if (auth != null)
+          ChangeNotifierProvider<AuthProvider>.value(value: auth!),
       ],
       child: Builder(
         builder: (context) {
@@ -70,7 +121,14 @@ class GlowpediaApp extends StatelessWidget {
               ),
               appBarTheme: const AppBarTheme(centerTitle: true),
             ),
-            home: HomePage(),
+            // Gerbang masuk: belum login -> halaman login,
+            // sudah login -> beranda. Tanpa AuthProvider (widget
+            // test lama) beranda langsung ditampilkan.
+            home: auth != null
+                ? const AuthGate()
+                : (cekFirebase
+                    ? const FirebaseBelumDikonfigurasiPage()
+                    : HomePage()),
           );
         },
       ),

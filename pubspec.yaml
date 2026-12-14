@@ -40,6 +40,9 @@ dependencies:
   # Database lokal (favorit) — dipakai di commit berikutnya.
   sqflite: 2.3.3+1
   path: 1.9.0
+  # Firebase Authentication (masuk/daftar email & kata sandi).
+  firebase_core: ^3.6.0
+  firebase_auth: ^5.3.1
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.

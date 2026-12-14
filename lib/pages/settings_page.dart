@@ -1,19 +1,21 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 
+import '../providers/auth_provider.dart';
 import '../providers/settings_provider.dart';
 
-/// Halaman Pengaturan: mode gelap dan tampilan daftar produk.
-///
-/// Nilai dibaca dengan context.watch supaya switch dan pilihan
-/// tampilan langsung berubah, sedangkan perubahan nilai dilakukan
-/// dengan context.read karena callback tidak perlu mendengarkan.
 class SettingsPage extends StatelessWidget {
   const SettingsPage({super.key});
 
   @override
   Widget build(BuildContext context) {
     final settings = context.watch<SettingsProvider>();
+    AuthProvider? auth;
+    try {
+      auth = context.watch<AuthProvider>();
+    } on ProviderNotFoundException {
+      auth = null;
+    }
 
     return Scaffold(
       appBar: AppBar(title: const Text('Pengaturan')),
@@ -65,6 +67,25 @@ class SettingsPage extends StatelessWidget {
                   context.read<SettingsProvider>().setGridView(selection.first),
             ),
           ),
+          if (auth != null && auth.sudahMasuk) ...<Widget>[
+            const Divider(),
+            ListTile(
+              leading: const Icon(Icons.account_circle_outlined),
+              title: const Text('Akun'),
+              subtitle: Text(auth.email ?? ''),
+            ),
+            ListTile(
+              leading: const Icon(Icons.logout),
+              title: const Text('Keluar'),
+              onTap: () async {
+                await auth!.keluar();
+                if (context.mounted) {
+                  // Kembali ke halaman login tampil lagi.
+                  Navigator.of(context).popUntil((route) => route.isFirst);
+                }
+              },
+            ),
+          ],
         ],
       ),
     );

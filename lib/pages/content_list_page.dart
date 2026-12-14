@@ -99,11 +99,13 @@ class _ContentListPageState extends State<ContentListPage> {
                 child: ListTile(
                   title: Text(
                     item.$1,
-                    style: const TextStyle(color: Color(0xFF2B2B2B)),
+                    style: TextStyle(
+                        color: Theme.of(context).colorScheme.onSurface),
                   ),
                   subtitle: Text(
                     item.$2,
-                    style: const TextStyle(color: Color(0xFF555555)),
+                    style: TextStyle(
+                        color: Theme.of(context).colorScheme.onSurfaceVariant),
                   ),
                 ),
               );
@@ -121,13 +123,9 @@ class _ContentListPageState extends State<ContentListPage> {
             .map((e) => (e.name, '${e.function} Finish: ${e.finish}.'))
             .toList();
       case ContentSection.skincareGuide:
-        return content.skincareGuide
-            .map((e) => (e.name, e.function))
-            .toList();
+        return content.skincareGuide.map((e) => (e.name, e.function)).toList();
       case ContentSection.ingredients:
-        return content.ingredients
-            .map((e) => (e.name, e.function))
-            .toList();
+        return content.ingredients.map((e) => (e.name, e.function)).toList();
     }
   }
 }

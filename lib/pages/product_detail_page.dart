@@ -54,24 +54,36 @@ class ProductDetailPage extends StatelessWidget {
         children: <Widget>[
           ProductHero(
             productId: product.id,
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(12),
-              child: ProductImage(url: product.imageLink, height: 240),
+            child: DoubleTapFavoriteImage(
+              onDoubleTap: () => context.read<FavoritesProvider>().toggle(
+                    FavoriteItem(
+                      id: 'product:${product.id}',
+                      kind: 'product',
+                      title: product.name,
+                      subtitle: '${product.brand} • ${product.productType}',
+                      imageUrl: product.imageLink,
+                    ),
+                  ),
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(12),
+                child: ProductImage(url: product.imageLink, height: 240),
+              ),
             ),
           ),
           const SizedBox(height: 16),
           Text(
             product.name,
-            style: const TextStyle(
+            style: TextStyle(
               fontSize: 20,
               fontWeight: FontWeight.bold,
-              color: Color(0xFF2B2B2B),
+              color: Theme.of(context).colorScheme.onSurface,
             ),
           ),
           const SizedBox(height: 4),
           Text(
             '${product.brand} • ${product.productType}',
-            style: const TextStyle(color: Color(0xFF555555)),
+            style: TextStyle(
+                color: Theme.of(context).colorScheme.onSurfaceVariant),
           ),
           const SizedBox(height: 8),
           Row(
@@ -95,12 +107,12 @@ class ProductDetailPage extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 16),
-          const Text(
+          Text(
             'Deskripsi',
             style: TextStyle(
               fontSize: 16,
               fontWeight: FontWeight.bold,
-              color: Color(0xFF2B2B2B),
+              color: Theme.of(context).colorScheme.onSurface,
             ),
           ),
           const SizedBox(height: 4),
@@ -111,12 +123,12 @@ class ProductDetailPage extends StatelessWidget {
           ),
           if (product.productColors.isNotEmpty) ...<Widget>[
             const SizedBox(height: 16),
-            const Text(
+            Text(
               'Shade',
               style: TextStyle(
                 fontSize: 16,
                 fontWeight: FontWeight.bold,
-                color: Color(0xFF2B2B2B),
+                color: Theme.of(context).colorScheme.onSurface,
               ),
             ),
             const SizedBox(height: 8),
@@ -140,12 +152,12 @@ class ProductDetailPage extends StatelessWidget {
           ],
           if (product.tagList.isNotEmpty) ...<Widget>[
             const SizedBox(height: 16),
-            const Text(
+            Text(
               'Tag',
               style: TextStyle(
                 fontSize: 16,
                 fontWeight: FontWeight.bold,
-                color: Color(0xFF2B2B2B),
+                color: Theme.of(context).colorScheme.onSurface,
               ),
             ),
             const SizedBox(height: 8),

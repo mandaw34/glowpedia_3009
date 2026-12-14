@@ -61,24 +61,36 @@ class LocalProductDetailPage extends StatelessWidget {
         children: <Widget>[
           ProductHero(
             productId: heroId,
-            child: ClipRRect(
-              borderRadius: BorderRadius.circular(12),
-              child: ProductImage(url: product.imageUrl, height: 240),
+            child: DoubleTapFavoriteImage(
+              onDoubleTap: () => context.read<FavoritesProvider>().toggle(
+                    FavoriteItem(
+                      id: 'local_product:${product.id}',
+                      kind: 'local_product',
+                      title: product.name,
+                      subtitle: '${product.brand} • ${product.productType}',
+                      imageUrl: product.imageUrl,
+                    ),
+                  ),
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(12),
+                child: ProductImage(url: product.imageUrl, height: 240),
+              ),
             ),
           ),
           const SizedBox(height: 16),
           Text(
             product.name,
-            style: const TextStyle(
+            style: TextStyle(
               fontSize: 20,
               fontWeight: FontWeight.bold,
-              color: Color(0xFF2B2B2B),
+              color: Theme.of(context).colorScheme.onSurface,
             ),
           ),
           const SizedBox(height: 4),
           Text(
             '${product.brand} • ${product.productType} • brand lokal Indonesia',
-            style: const TextStyle(color: Color(0xFF555555)),
+            style: TextStyle(
+                color: Theme.of(context).colorScheme.onSurfaceVariant),
           ),
           const SizedBox(height: 8),
           Text(
@@ -89,9 +101,11 @@ class LocalProductDetailPage extends StatelessWidget {
               color: Color(0xFFE87AA8),
             ),
           ),
-          const Text(
+          Text(
             'Harga referensi, dapat berubah.',
-            style: TextStyle(color: Color(0xFF555555), fontSize: 12),
+            style: TextStyle(
+                color: Theme.of(context).colorScheme.onSurfaceVariant,
+                fontSize: 12),
           ),
           const SizedBox(height: 16),
           const _SectionTitle('Deskripsi'),
@@ -128,10 +142,10 @@ class _SectionTitle extends StatelessWidget {
       padding: const EdgeInsets.only(bottom: 4),
       child: Text(
         text,
-        style: const TextStyle(
+        style: TextStyle(
           fontSize: 16,
           fontWeight: FontWeight.bold,
-          color: Color(0xFF2B2B2B),
+          color: Theme.of(context).colorScheme.onSurface,
         ),
       ),
     );

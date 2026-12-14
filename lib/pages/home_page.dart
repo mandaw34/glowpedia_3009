@@ -77,7 +77,8 @@ class HomePage extends StatelessWidget {
             ),
             child: Column(
               children: <Widget>[
-                // logo muncul halus sekali saat beranda dibuka, (fade-in + naik sedikit), ga berulang.
+                // Logo muncul halus sekali saat beranda dibuka
+                // (fade-in + naik sedikit), tidak berulang.
                 TweenAnimationBuilder<double>(
                   tween: Tween<double>(begin: 0, end: 1),
                   duration: const Duration(milliseconds: 600),
@@ -99,20 +100,21 @@ class HomePage extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 8),
-                const Text(
+                Text(
                   'Your Makeup & Skincare Companion',
                   textAlign: TextAlign.center,
                   style: TextStyle(
                     fontSize: 18,
                     fontWeight: FontWeight.bold,
-                    color: Color(0xFF2B2B2B),
+                    color: Theme.of(context).colorScheme.onSurface,
                   ),
                 ),
                 const SizedBox(height: 4),
-                const Text(
+                Text(
                   'Panduan makeup, skincare, ingredients, dan referensi produk.',
                   textAlign: TextAlign.center,
-                  style: TextStyle(color: Color(0xFF555555)),
+                  style: TextStyle(
+                      color: Theme.of(context).colorScheme.onSurfaceVariant),
                 ),
               ],
             ),
@@ -207,19 +209,21 @@ class _SectionCard extends StatelessWidget {
       child: ListTile(
         leading: CircleAvatar(
           backgroundColor: const Color(0xFFF9C5D5),
-          child: Icon(icon, size: 24, color: const Color(0xFF2B2B2B)),
+          child: Icon(icon,
+              size: 24, color: Theme.of(context).colorScheme.onSurface),
         ),
         title: Text(
           title,
-          style: const TextStyle(color: Color(0xFF2B2B2B)),
+          style: TextStyle(color: Theme.of(context).colorScheme.onSurface),
         ),
         subtitle: Text(
           subtitle,
-          style: const TextStyle(color: Color(0xFF555555)),
+          style:
+              TextStyle(color: Theme.of(context).colorScheme.onSurfaceVariant),
         ),
-        trailing: const Icon(
+        trailing: Icon(
           Icons.chevron_right,
-          color: Color(0xFF2B2B2B),
+          color: Theme.of(context).colorScheme.onSurface,
         ),
         onTap: onTap,
       ),
